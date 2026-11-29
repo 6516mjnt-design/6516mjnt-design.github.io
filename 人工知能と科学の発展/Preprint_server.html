@@ -157,6 +157,22 @@
             white-space: nowrap;
         }
 
+        td a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        td a:hover {
+            text-decoration: underline;
+            color: var(--primary-color);
+        }
+
+        .url-cell {
+            word-break: break-all;
+            font-weight: normal;
+        }
+
         .notes-section {
             background-color: var(--card-bg);
             border: 1px dashed var(--accent-color);
@@ -252,29 +268,45 @@
         <thead>
             <tr>
                 <th>サーバー名</th>
-                <th>対象分野・特徴</th>
+                <th>主な対象分野・特徴</th>
+                <th>公式URL</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <td>arXiv</td>
+                <td><a href="https://arxiv.org/" target="_blank" rel="noopener noreferrer">arXiv</a></td>
                 <td>1991年開設。物理学・数学・情報科学などの分野で広く使われている。</td>
+                <td class="url-cell"><a href="https://arxiv.org/" target="_blank" rel="noopener noreferrer">https://arxiv.org/</a></td>
             </tr>
             <tr>
-                <td>bioRxiv / medRxiv</td>
-                <td>生物学・生命科学（bioRxiv）や医学・健康科学（medRxiv）向けの主要サーバー。</td>
+                <td><a href="https://www.biorxiv.org/" target="_blank" rel="noopener noreferrer">bioRxiv</a></td>
+                <td>生物学・生命科学向けの主要サーバー。</td>
+                <td class="url-cell"><a href="https://www.biorxiv.org/" target="_blank" rel="noopener noreferrer">https://www.biorxiv.org/</a></td>
             </tr>
             <tr>
-                <td>ChemRxiv</td>
+                <td><a href="https://www.medrxiv.org/" target="_blank" rel="noopener noreferrer">medRxiv</a></td>
+                <td>医学・健康科学向けの主要サーバー。</td>
+                <td class="url-cell"><a href="https://www.medrxiv.org/" target="_blank" rel="noopener noreferrer">https://www.medrxiv.org/</a></td>
+            </tr>
+            <tr>
+                <td><a href="https://chemrxiv.org/" target="_blank" rel="noopener noreferrer">ChemRxiv</a></td>
                 <td>化学分野向けのサーバー。</td>
+                <td class="url-cell"><a href="https://chemrxiv.org/" target="_blank" rel="noopener noreferrer">https://chemrxiv.org/</a></td>
             </tr>
             <tr>
-                <td>SSRN / PsyArXiv</td>
-                <td>社会科学（SSRN）や心理学（PsyArXiv）などで利用。</td>
+                <td><a href="https://www.ssrn.com/" target="_blank" rel="noopener noreferrer">SSRN</a></td>
+                <td>社会科学・経済・法学などで利用。</td>
+                <td class="url-cell"><a href="https://www.ssrn.com/" target="_blank" rel="noopener noreferrer">https://www.ssrn.com/</a></td>
             </tr>
             <tr>
-                <td>Jxiv</td>
+                <td><a href="https://psyarxiv.com/" target="_blank" rel="noopener noreferrer">PsyArXiv</a></td>
+                <td>心理学分野向けのサーバー。</td>
+                <td class="url-cell"><a href="https://psyarxiv.com/" target="_blank" rel="noopener noreferrer">https://psyarxiv.com/</a></td>
+            </tr>
+            <tr>
+                <td><a href="https://jxiv.jst.go.jp/" target="_blank" rel="noopener noreferrer">Jxiv</a></td>
                 <td>科学技術振興機構（JST）が2022年に運用を開始した、日本発・全分野対応（日本語・英語）のプレプリントサーバー。</td>
+                <td class="url-cell"><a href="https://jxiv.jst.go.jp/" target="_blank" rel="noopener noreferrer">https://jxiv.jst.go.jp/</a></td>
             </tr>
         </tbody>
     </table>
