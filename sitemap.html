@@ -47,24 +47,7 @@
       color: #cbd5e1;
     }
 
-    .top-link-btn {
-      display: inline-block;
-      padding: 6px 14px;
-      background-color: #081840;
-      color: #e2e8f0;
-      border: 1px solid #294270;
-      border-radius: 6px;
-      font-size: 12px;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-
-    .top-link-btn:hover {
-      background-color: #10265c;
-      color: #ffffff;
-    }
-
-    /* カテゴリナビゲーション */
+    /* カテゴリラベル */
     .nav-menu {
       display: flex;
       flex-wrap: wrap;
@@ -72,7 +55,7 @@
       margin-bottom: 16px;
     }
 
-    .nav-menu a {
+    .nav-menu span {
       display: inline-block;
       padding: 5px 12px;
       background-color: #0c1e4a;
@@ -80,13 +63,6 @@
       border: 1px solid #223966;
       border-radius: 6px;
       font-size: 12px;
-      text-decoration: none;
-    }
-
-    .nav-menu a:hover {
-      background-color: #175ca8;
-      border-color: #175ca8;
-      color: #ffffff;
     }
 
     /* 大セクション（第一階層カード） */
@@ -125,7 +101,7 @@
       color: #1f2937;
     }
 
-    /* TOPICS・週刊レポ（白背景・中黒付き横並びテキストリンク） */
+    /* TOPICS・週刊レポ（白背景・中黒付き横並びテキスト） */
     .inline-link-row {
       display: flex;
       flex-wrap: wrap;
@@ -138,16 +114,10 @@
       margin-bottom: 0;
     }
 
-    .inline-bullet-link {
+    .inline-bullet-item {
       color: #1f2937;
-      text-decoration: none;
       font-size: 13px;
       line-height: 1.6;
-    }
-
-    .inline-bullet-link:hover {
-      color: #1b5eb0;
-      text-decoration: underline;
     }
 
     /* 第二階層（中分類） */
@@ -219,16 +189,6 @@
       color: #374151;
     }
 
-    .sub-list a {
-      color: #1f2937;
-      text-decoration: none;
-    }
-
-    .sub-list a:hover {
-      color: #1b5eb0;
-      text-decoration: underline;
-    }
-
     .prep-tag {
       display: inline-block;
       margin-left: 4px;
@@ -260,16 +220,15 @@
         <h1 class="header-title">いしちゃんのホームページ｜サイトマップ</h1>
         <p class="header-date">最終更新日：2026年12月6日</p>
       </div>
-      <a href="index.html" class="top-link-btn">← トップページ</a>
     </header>
 
     <nav class="nav-menu" aria-label="カテゴリメニュー">
-      <a href="#sec-topics">TOPICS</a>
-      <a href="#sec-weekly">週刊レポ</a>
-      <a href="#sec-ai-dev">AIと開発、規制</a>
-      <a href="#sec-ai-int">AIと知能</a>
-      <a href="#sec-ai-qbio">AIと量子論、生物学</a>
-      <a href="#sec-export">輸出管理と規制</a>
+      <span>TOPICS</span>
+      <span>週刊レポ</span>
+      <span>AIと開発、規制</span>
+      <span>AIと知能</span>
+      <span>AIと量子論、生物学</span>
+      <span>輸出管理と規制</span>
     </nav>
 
     <!-- TOPICS -->
@@ -280,11 +239,11 @@
       </div>
       <div class="section-content">
         <div class="inline-link-row">
-          <a class="inline-bullet-link" href="人工知能の規制の枠組み/US_security_clearance.html">・2026/12/05米国セキュリティクリアランス制度</a>
-          <a class="inline-bullet-link" href="人工知能の規制の枠組み/NVIDIA_illegal_export_part3.html">・2026/12/05NVIDIAのメガスピード社への不正輸出問題パート3</a>
+          <span class="inline-bullet-item">・2026/12/05米国セキュリティクリアランス制度</span>
+          <span class="inline-bullet-item">・2026/12/05NVIDIAのメガスピード社への不正輸出問題パート3</span>
         </div>
         <div class="inline-link-row">
-          <a class="inline-bullet-link" href="各国の規制/China_business_risk_warning.html">・2026/11/30中国ビジネスのリスクに関する米国政府の警告</a>
+          <span class="inline-bullet-item">・2026/11/30中国ビジネスのリスクに関する米国政府の警告</span>
         </div>
       </div>
     </section>
@@ -297,10 +256,10 @@
       </div>
       <div class="section-content">
         <div class="inline-link-row">
-          <a class="inline-bullet-link" href="週刊レポート/AI_News_Weekly.html">・AI関連ニュース</a>
-          <a class="inline-bullet-link" href="週刊レポート/export_control_weekly_report.html">・安保・輸出管理ニュース</a>
-          <a class="inline-bullet-link" href="週刊レポート/export_control_weekly_report_china.html">・安保・輸出管理ニュース（中国ver）</a>
-          <a class="inline-bullet-link" href="週刊レポート/Biology_Weekly.html">・バイオセキュリティニュース</a>
+          <span class="inline-bullet-item">・AI関連ニュース</span>
+          <span class="inline-bullet-item">・安保・輸出管理ニュース</span>
+          <span class="inline-bullet-item">・安保・輸出管理ニュース（中国ver）</span>
+          <span class="inline-bullet-item">・バイオセキュリティニュース</span>
         </div>
       </div>
     </section>
@@ -319,18 +278,18 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">AI進化の観測</h4>
               <ul class="sub-list">
-                <li><a href="人工知能の進化観測/AI_version_history.html">AIバージョン履歴</a></li>
-                <li><a href="人工知能の進化観測/AI_feature_comparison.html">AI機能比較</a></li>
-                <li><a href="人工知能の進化観測/AI_capability_evolution.html">AI能力の進化</a></li>
-                <li><a href="人工知能の進化観測/AI_singularity_key_persons.html">AI・シンギュラリティのキーパーソン</a></li>
+                <li>AIバージョン履歴</li>
+                <li>AI機能比較</li>
+                <li>AI能力の進化</li>
+                <li>AI・シンギュラリティのキーパーソン</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">AI進化のコントロール</h4>
               <ul class="sub-list">
-                <li><a href="人工知能の進化観測/huggingface_incident.html">ハギングフェイス事件</a></li>
-                <li><a href="人工知能の進化観測/php_incident.html">PHP事件</a></li>
-                <li><a href="人工知能の進化観測/slowdown_message.html">開発ペース減速メッセージ</a></li>
+                <li>ハギングフェイス事件</li>
+                <li>PHP事件</li>
+                <li>開発ペース減速メッセージ</li>
               </ul>
             </div>
           </div>
@@ -342,31 +301,31 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">AI for Science（数学・物理学）</h4>
               <ul class="sub-list">
-                <li><a href="人工知能と科学の発展/AI_math_physics.html">AIと数学・物理学</a></li>
-                <li><a href="人工知能と科学の発展/millennium_problems.html">数学のミレニアム問題</a></li>
+                <li>AIと数学・物理学</li>
+                <li>数学のミレニアム問題</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">AI for Science（その他）</h4>
               <ul class="sub-list">
-                <li><a href="人工知能と科学の発展/AI_cryptography.html">AIと暗号</a></li>
-                <li><a href="人工知能と科学の発展/AI_biology_physics.html">AIと生物学・物理学</a></li>
-                <li><a href="人工知能と科学の発展/AI_quantum.html">AIと量子論</a></li>
+                <li>AIと暗号</li>
+                <li>AIと生物学・物理学</li>
+                <li>AIと量子論</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">AIによる発展とリスク</h4>
               <ul class="sub-list">
-                <li><a href="人工知能と科学の発展/RSI.html">再帰的自己改善（RSI）</a></li>
-                <li><a href="人工知能と科学の発展/programming_languages.html">プログラム言語概要</a></li>
-                <li><a href="人工知能と科学の発展/preprint_servers.html">プリントサーバー</a></li>
-                <li><a href="人工知能と科学の発展/AI_worm.html">AIワーム</a></li>
+                <li>再帰的自己改善（RSI）</li>
+                <li>プログラム言語概要</li>
+                <li>プリントサーバー</li>
+                <li>AIワーム</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">科学の認識</h4>
               <ul class="sub-list">
-                <li><a href="人工知能と科学の発展/history_of_scientific_consensus.html">科学の認識（定説）の変化の歴史</a></li>
+                <li>科学の認識（定説）の変化の歴史</li>
               </ul>
             </div>
           </div>
@@ -378,21 +337,21 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">AIの規制</h4>
               <ul class="sub-list">
-                <li><a href="人工知能の規制の枠組み/AI_Critical_definition.html">AIのCriticalの定義</a></li>
-                <li><a href="人工知能の規制の枠組み/Mythos5_Fable5.html">Mythos5／Fable5リリース・停止・再リリース</a></li>
-                <li><a href="人工知能の規制の枠組み/GPT6_Astra.html">GPT-6 Astraリリース</a></li>
-                <li><a href="人工知能の規制の枠組み/open_weight_china_risk.html">オープンウェイトモデル 中国製AIのリスク</a></li>
-                <li><a href="人工知能の規制の枠組み/open_weight_anthropic.html">オープンウェイトモデル アンソロピックの見解</a></li>
+                <li>AIのCriticalの定義</li>
+                <li>Mythos5／Fable5リリース・停止・再リリース</li>
+                <li>GPT-6 Astraリリース</li>
+                <li>オープンウェイトモデル 中国製AIのリスク</li>
+                <li>オープンウェイトモデル アンソロピックの見解</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">半導体の規制</h4>
               <ul class="sub-list">
-                <li><a href="人工知能の規制の枠組み/NVIDIA_GPU_evolution.html">NVIDIAのGPUの進化</a></li>
-                <li><a href="人工知能の規制の枠組み/NVIDIA_export_control.html">NVIDIA製品と対中輸出管理</a></li>
-                <li><a href="人工知能の規制の枠組み/NVIDIA_illegal_export.html">NVIDIA製品の不正輸出・密輸</a></li>
-                <li><a href="人工知能の規制の枠組み/US_security_clearance.html">米国のセキュリティクリアランス制度</a></li>
-                <li><a href="人工知能の規制の枠組み/China_NVIDIA_paradigm_shift.html">中国のNVIDIAとパラダイムシフト</a></li>
+                <li>NVIDIAのGPUの進化</li>
+                <li>NVIDIA製品と対中輸出管理</li>
+                <li>NVIDIA製品の不正輸出・密輸</li>
+                <li>米国のセキュリティクリアランス制度</li>
+                <li>中国のNVIDIAとパラダイムシフト</li>
               </ul>
             </div>
           </div>
@@ -404,13 +363,13 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">エンジニアリング</h4>
               <ul class="sub-list">
-                <li><a href="人工知能の基礎/genai_free_tier_comparison.html">生成AIの無料枠比較</a></li>
-                <li><a href="人工知能の基礎/github_guide.html">GitHub導入ガイド</a></li>
-                <li><a href="人工知能の基礎/huggingface_guide.html">HuggingFace 導入ガイド</a></li>
-                <li><a href="人工知能の基礎/loop_engineering.html">ループ・エンジニアリング</a></li>
-                <li><a href="人工知能の基礎/vibe_coding.html">バイブコーディング</a></li>
-                <li><a href="人工知能の基礎/math_and_lean.html">数学とLean</a></li>
-                <li><a href="人工知能の基礎/what_language_ai_thinks_in.html">AIは何語で「考えて」いるのか</a></li>
+                <li>生成AIの無料枠比較</li>
+                <li>GitHub導入ガイド</li>
+                <li>HuggingFace 導入ガイド</li>
+                <li>ループ・エンジニアリング</li>
+                <li>バイブコーディング</li>
+                <li>数学とLean</li>
+                <li>AIは何語で「考えて」いるのか</li>
               </ul>
             </div>
           </div>
@@ -422,20 +381,20 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">資産運用</h4>
               <ul class="sub-list">
-                <li><a href="人工知能と投資/investment_classification.html">投資の分類</a></li>
-                <li><a href="人工知能と投資/nisa.html">NISA</a></li>
-                <li><a href="人工知能と投資/etf.html">ETF</a></li>
-                <li><a href="人工知能と投資/options_trading.html">オプション取引</a></li>
-                <li><a href="人工知能と投資/post_retirement_asset_management.html">定年後の資産運用</a></li>
+                <li>投資の分類</li>
+                <li>NISA</li>
+                <li>ETF</li>
+                <li>オプション取引</li>
+                <li>定年後の資産運用</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">AI投資</h4>
               <ul class="sub-list">
-                <li><a href="人工知能と投資/ai_investment_frontline.html">AIによる投資の最前線</a></li>
-                <li><a href="人工知能と投資/ai_fund_failures.html">AIファンドの失敗</a></li>
-                <li><a href="人工知能と投資/order_book_rules.html">板と売買値が決まるルール</a></li>
-                <li><a href="人工知能と投資/order_book_practical_guide.html">板とトレード実践ガイド</a></li>
+                <li>AIによる投資の最前線</li>
+                <li>AIファンドの失敗</li>
+                <li>板と売買値が決まるルール</li>
+                <li>板とトレード実践ガイド</li>
               </ul>
             </div>
           </div>
@@ -457,19 +416,19 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">AIと知能</h4>
               <ul class="sub-list">
-                <li><a href="知能と知性について/surviving_ai_era.html">AI時代を生き抜く</a></li>
-                <li><a href="知能と知性について/ai_and_human_intelligence.html">AIと人間の知能</a></li>
-                <li><a href="知能と知性について/limits_of_ai.html">AIの限界について</a></li>
-                <li><a href="知能と知性について/p_vs_np.html">P≠NP予想の意味するもの</a></li>
-                <li><a href="知能と知性について/physical_ai_destiny.html">フィジカルAIの帰趨が人類の運命を決める</a></li>
+                <li>AI時代を生き抜く</li>
+                <li>AIと人間の知能</li>
+                <li>AIの限界について</li>
+                <li>P≠NP予想の意味するもの</li>
+                <li>フィジカルAIの帰趨が人類の運命を決める</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">知能と知性</h4>
               <ul class="sub-list">
-                <li><a href="知能と知性について/limits_of_intellect_and_intelligence.html">知性の限界と知能の限界</a></li>
-                <li><a href="知能と知性について/human_cognitive_walls.html">人間の認知の壁と拡張可能性</a></li>
-                <li><a href="知能と知性について/singularity.html">シンギュラリティ</a><span class="prep-tag">準備中</span></li>
+                <li>知性の限界と知能の限界</li>
+                <li>人間の認知の壁と拡張可能性</li>
+                <li>シンギュラリティ<span class="prep-tag">準備中</span></li>
               </ul>
             </div>
           </div>
@@ -491,16 +450,16 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">量子論の基礎</h4>
               <ul class="sub-list">
-                <li><a href="人工知能と量子論/standard_model.html">素粒子標準模型</a></li>
-                <li><a href="人工知能と量子論/quantum_field.html">量子場</a></li>
-                <li><a href="人工知能と量子論/multiverse_spacetime_emergence.html">マルチバースから時空創発</a></li>
+                <li>素粒子標準模型</li>
+                <li>量子場</li>
+                <li>マルチバースから時空創発</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">量子の挙動</h4>
               <ul class="sub-list">
-                <li><a href="人工知能と量子論/quantum_behavior.html">量子のふるまい</a></li>
-                <li><a href="人工知能と量子論/wire_and_current.html">電線と電流</a></li>
+                <li>量子のふるまい</li>
+                <li>電線と電流</li>
               </ul>
             </div>
           </div>
@@ -512,17 +471,17 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">光合成</h4>
               <ul class="sub-list">
-                <li><a href="量子生物学/quantum_biology_and_photosynthesis.html">量子生物学と光合成</a></li>
-                <li><a href="量子生物学/photosynthesis_energy_flow.html">光合成とエネルギーの流れ</a></li>
-                <li><a href="量子生物学/photosynthesis_electron_transport.html">光合成と電子の運搬</a></li>
-                <li><a href="量子生物学/photosystem_1_2.html">光合成と光化学系Ⅰ・Ⅱ</a></li>
-                <li><a href="量子生物学/photosynthesis_quantum_coherence.html">光合成と量子コヒーレンス</a></li>
+                <li>量子生物学と光合成</li>
+                <li>光合成とエネルギーの流れ</li>
+                <li>光合成と電子の運搬</li>
+                <li>光合成と光化学系Ⅰ・Ⅱ</li>
+                <li>光合成と量子コヒーレンス</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">植物と動物</h4>
               <ul class="sub-list">
-                <li><a href="量子生物学/evolution_and_dna.html">植物と動物の進化とDNA</a></li>
+                <li>植物と動物の進化とDNA</li>
               </ul>
             </div>
           </div>
@@ -534,15 +493,15 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">生物学の基礎</h4>
               <ul class="sub-list">
-                <li><a href="人工知能と生物学/central_dogma.html">セントラルドグマ</a></li>
-                <li><a href="人工知能と生物学/omics_science.html">オミクス科学</a></li>
-                <li><a href="人工知能と生物学/rna_research.html">RNAの研究</a></li>
+                <li>セントラルドグマ</li>
+                <li>オミクス科学</li>
+                <li>RNAの研究</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">合成生物学</h4>
               <ul class="sub-list">
-                <li><a href="人工知能と生物学/ai_and_synthetic_biology.html">AIと合成生物学</a></li>
+                <li>AIと合成生物学</li>
               </ul>
             </div>
           </div>
@@ -565,17 +524,17 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">規制</h4>
               <ul class="sub-list">
-                <li><a href="生物兵器/australia_group.html">オーストラリアグループ規制</a></li>
-                <li><a href="生物兵器/nucleic_acid_peptide_regulation.html">核酸・ペプチド合成規制</a></li>
-                <li><a href="生物兵器/nucleic_acid_peptide_progress.html">核酸・ペプチド合成の進展</a></li>
-                <li><a href="生物兵器/opcw_ai_risk.html">OPCWによるAIリスク提言</a></li>
+                <li>オーストラリアグループ規制</li>
+                <li>核酸・ペプチド合成規制</li>
+                <li>核酸・ペプチド合成の進展</li>
+                <li>OPCWによるAIリスク提言</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">事故・事件</h4>
               <ul class="sub-list">
-                <li><a href="生物兵器/ohkawara_kakohki_incident.html">大川原化工機事件</a></li>
-                <li><a href="生物兵器/movie_makehende.html">映画「負けへんで」を見て</a></li>
+                <li>大川原化工機事件</li>
+                <li>映画「負けへんで」を見て</li>
               </ul>
             </div>
           </div>
@@ -587,43 +546,43 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">各国のAI関連規制</h4>
               <ul class="sub-list">
-                <li><a href="各国の規制/us_ai_regulation.html">米国のAI関連規制</a></li>
-                <li><a href="各国の規制/china_ai_regulation.html">中国のAI関連規制</a></li>
+                <li>米国のAI関連規制</li>
+                <li>中国のAI関連規制</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">中国：法律・法制度関連</h4>
               <p class="sub-card-desc">中国における基本的な法体系や、経済安全保障・AIに関する最新の規制について確認できます。（※）10月16日のパブコメリストを掲載</p>
               <ul class="sub-list">
-                <li><a href="各国の規制/china_legal_system.html">中国の法制度</a></li>
-                <li><a href="各国の規制/china_economic_security.html">経済安全保障関連規制</a></li>
-                <li><a href="各国の規制/china_goods_tech_control_list.html">貨物および技術の規制リスト（※）</a></li>
-                <li><a href="各国の規制/china_ai_framework.html">AI関連規制</a></li>
+                <li>中国の法制度</li>
+                <li>経済安全保障関連規制</li>
+                <li>貨物および技術の規制リスト（※）</li>
+                <li>AI関連規制</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">中国：企業・団体等 規制リスト</h4>
               <p class="sub-card-desc">輸出管理や信頼性評価に基づく、各種ウォッチリストおよび対象企業の一覧です。</p>
               <ul class="sub-list">
-                <li><a href="各国の規制/china_entity_list_overview.html">企業・団体等規制リスト概要</a></li>
-                <li><a href="各国の規制/unreliable_entity_list.html">1. 不可靠实体清单（信頼できない企業リスト）</a></li>
-                <li><a href="各国の規制/export_control_list.html">2. 出口管制管控名单（輸出規制コントロールリスト）</a></li>
-                <li><a href="各国の規制/watch_list.html">3. 关注名单（注視リスト）</a></li>
+                <li>企業・団体等規制リスト概要</li>
+                <li>1. 不可靠实体清单（信頼できない企業リスト）</li>
+                <li>2. 出口管制管控名单（輸出規制コントロールリスト）</li>
+                <li>3. 关注名单（注視リスト）</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">ソブリンAI</h4>
               <ul class="sub-list">
-                <li><a href="各国の規制/sovereign_ai_japan.html">ソブリンＡＩと日本の状況</a></li>
-                <li><a href="各国の規制/sovereign_ai_other_countries.html">米中以外の国のソブリンAI</a></li>
-                <li><a href="各国の規制/ai_orchestration_system.html">ＡＩオーケストレーションシステム</a></li>
+                <li>ソブリンＡＩと日本の状況</li>
+                <li>米中以外の国のソブリンAI</li>
+                <li>ＡＩオーケストレーションシステム</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">米国：規制</h4>
               <ul class="sub-list">
-                <li><a href="各国の規制/us_huawei_regulation.html">米国によるファーウェイ規制</a></li>
-                <li><a href="各国の規制/China_business_risk_warning.html">米国による中国ビジネスリスクへの警告</a></li>
+                <li>米国によるファーウェイ規制</li>
+                <li>米国による中国ビジネスリスクへの警告</li>
               </ul>
             </div>
           </div>
@@ -635,22 +594,22 @@
             <div class="sub-card">
               <h4 class="sub-card-heading">全般</h4>
               <ul class="sub-list">
-                <li><a href="別２化学品規制/appendix2_overview.html">別２化学品規制概要</a></li>
-                <li><a href="別２化学品規制/single_convention_narcotic_drugs.html">麻薬新条約</a></li>
-                <li><a href="別２化学品規制/montreal_protocol_kigali.html">ﾓﾝﾄﾘｵｰﾙ議定書（ｷｶﾞﾘ改正）</a></li>
-                <li><a href="別２化学品規制/minamata_convention.html">水俣条約</a></li>
+                <li>別２化学品規制概要</li>
+                <li>麻薬新条約</li>
+                <li>ﾓﾝﾄﾘｵｰﾙ議定書（ｷｶﾞﾘ改正）</li>
+                <li>水俣条約</li>
               </ul>
             </div>
             <div class="sub-card">
               <h4 class="sub-card-heading">PIC条約とPOPs条約</h4>
               <ul class="sub-list">
-                <li><a href="別２化学品規制/pic_pops_status.html">PICとPOPs規制物質状況</a></li>
-                <li><a href="別２化学品規制/japan_expert_committee.html">日本代表専門家委員</a></li>
-                <li><a href="別２化学品規制/stockholm_convention_annex.html">ストックホルム条約 附属書について</a></li>
-                <li><a href="別２化学品規制/stockholm_convention_poprc.html">ストックホルム条約（POPRC）</a></li>
-                <li><a href="別２化学品規制/rotterdam_convention_annex.html">ロッテルダム条約 附属書について</a></li>
-                <li><a href="別２化学品規制/rotterdam_convention_crc.html">ロッテルダム条約（CRC）</a></li>
-                <li><a href="別２化学品規制/pfas_related_substances.html">PFAS関連物質</a></li>
+                <li>PICとPOPs規制物質状況</li>
+                <li>日本代表専門家委員</li>
+                <li>ストックホルム条約 附属書について</li>
+                <li>ストックホルム条約（POPRC）</li>
+                <li>ロッテルダム条約 附属書について</li>
+                <li>ロッテルダム条約（CRC）</li>
+                <li>PFAS関連物質</li>
               </ul>
             </div>
           </div>
@@ -662,4 +621,4 @@
   </div>
 </body>
 </html>
-```[cite: 1, 2, 4]
+```[cite: 9]
