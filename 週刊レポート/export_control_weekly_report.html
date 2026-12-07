@@ -1,345 +1,667 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>安全保障・輸出管理ニュース 週刊レポート</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@400;600;800&display=swap">
-<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-/* Layout: a single-column report with a left rail for contents on wide screens. */
-/* Palette: ink on paper, deep navy accent, muted slate for metadata. */
-:root {
-  --bg: #f5f6f8;
-  --surface: #ffffff;
-  --ink: #17202c;
-  --muted: #5b6878;
-  --line: #dde2ea;
-  --accent: #1f3b63;
-  --accent-soft: #e6ecf5;
-  --warn: #8a5a12;
-  color-scheme: light;
-}
-html, body { background: var(--bg); color: var(--ink); }
-body {
-  font-family: "Noto Sans JP", "Inter", system-ui, sans-serif;
-  font-size: 15px;
-  line-height: 1.75;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
-}
-h1, h2, h3 { text-wrap: balance; }
-.num { font-family: "Inter", sans-serif; font-variant-numeric: tabular-nums; }
-.label { font-family: "Inter", sans-serif; letter-spacing: .08em; text-transform: uppercase; font-size: 11px; color: var(--muted); font-weight: 600; }
-.news a { color: var(--accent); text-decoration: none; border-bottom: 1px solid #b9c6d9; }
-.news a:hover { border-bottom-color: var(--accent); }
-.orig { color: var(--muted); font-size: 12.5px; font-family: "Inter", sans-serif; word-break: break-word; }
-a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+  body { font-family: "Noto Sans JP", system-ui, sans-serif; }
+  html { scroll-behavior: smooth; }
+  .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1rem; box-shadow: 0 1px 2px rgba(15,23,42,.04); }
 </style>
+</head>
+<body class="bg-slate-100 text-slate-800 antialiased">
 
-<div class="mx-auto max-w-5xl py-10">
-
-  <!-- Masthead -->
-  <header class="border-b pb-8" style="border-color: var(--line)">
-    <p class="label">Security &amp; Export Control Weekly</p>
-    <h1 class="mt-3 text-3xl sm:text-4xl font-black tracking-tight" style="color: var(--accent)">安全保障・輸出管理ニュース　週刊レポート</h1>
-    <dl class="mt-6 grid gap-4 sm:grid-cols-3 text-sm">
-      <div>
-        <dt class="label">対象期間</dt>
-        <dd class="num mt-1 text-base font-semibold">2026年11月23日 〜 2026年11月29日</dd>
+<!-- HEADER -->
+<header class="bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-900 text-white">
+  <div class="max-w-5xl mx-auto px-6 py-14">
+    <p class="text-xs tracking-[0.3em] text-indigo-200 uppercase">Weekly Report</p>
+    <h1 class="mt-3 text-3xl md:text-4xl font-black leading-tight">安全保障・輸出管理ニュース<br class="md:hidden"><span class="text-indigo-200"> 週刊レポート</span></h1>
+    <div class="mt-8 grid gap-3 sm:grid-cols-3 text-sm">
+      <div class="bg-white/10 rounded-xl px-4 py-3 backdrop-blur">
+        <p class="text-indigo-200 text-xs">対象期間</p>
+        <p class="font-semibold">2026年11月30日 〜 2026年12月6日</p>
       </div>
-      <div>
-        <dt class="label">情報件数</dt>
-        <dd class="num mt-1 text-base font-semibold">690件<span class="font-normal text-[var(--muted)]">（代表記事 36件を掲載）</span></dd>
+      <div class="bg-white/10 rounded-xl px-4 py-3 backdrop-blur">
+        <p class="text-indigo-200 text-xs">情報件数</p>
+        <p class="font-semibold">795件</p>
       </div>
-      <div>
-        <dt class="label">作成日</dt>
-        <dd class="num mt-1 text-base font-semibold">2026年11月30日</dd>
+      <div class="bg-white/10 rounded-xl px-4 py-3 backdrop-blur">
+        <p class="text-indigo-200 text-xs">発行日</p>
+        <p class="font-semibold">2026年12月7日</p>
       </div>
-    </dl>
-  </header>
-
-  <!-- Executive summary -->
-  <section id="summary" class="mt-10 rounded-xl p-6 sm:p-8" style="background: var(--surface); border: 1px solid var(--line)">
-    <h2 class="text-xl font-bold" style="color: var(--accent)">エグゼクティブサマリー</h2>
-    <ol class="mt-5 space-y-4 list-decimal pl-5 marker:font-semibold marker:text-[var(--accent)]">
-      <li><span class="font-semibold">米国の対中AI半導体規制が今週の中心テーマ。</span>BISはMegaspeed（シンガポール）など関連事業体をエンティティ・リストに追加し、Nvidiaは東南アジア4カ国向けのAIサーバー出荷を一時停止したと報じられた。Jensen Huang CEOは12月3日に上院銀行委員会で証言する予定で、データセンター融資の見直しも広がっている。</li>
-      <li><span class="font-semibold">中国は両用品目の管理を制度化する動き。</span>商務部は両用品目の調査・執行弁法案の意見募集を開始し、AI・バイオ医薬・太陽光技術への輸出管理拡大も提案した。一方、米国向けの一部規制の停止は2027年1月10日まで延長された。</li>
-      <li><span class="font-semibold">対ロシア制裁は第22次パッケージが焦点。</span>EU委員会は銀行60行、影の船団、暗号資産、ロシアの国際スポーツ参加などを対象とする案を示したが、ブルガリアが採択を遅らせている。英国やウクライナも独自の制裁を追加した。</li>
-      <li><span class="font-semibold">イラン制裁が強まり、通貨は過去最安値圏。</span>米財務省はイランの「シャドーバンキング」網への制裁を重ね、イラン・リアルは対ドル約300万リアルに迫った。</li>
-      <li><span class="font-semibold">日本は安保3文書改定で経済安保の体制を整備。</span>「米中に次ぐAI国家」の目標、経済安保の特別会計（ETF売却益を財源とする複数年度予算）、日独のAI対話創設などが議論された。</li>
-      <li><span class="font-semibold">欧州・各国も経済安保の制度を強化。</span>EUはCPTPP諸国とサプライチェーン早期警戒ネットワークを立ち上げ、フランスは警戒案件が5年で3倍に増えたとして政策強化を打ち出した。</li>
-      <li><span class="font-semibold">制裁の副作用と司法の動きも注目。</span>ICCに対する米制裁では判事らが差し止めを求めたが敗訴し、日本はICCへの拠出を前倒しした。ファーウェイは米連邦陪審で制裁違反などの有罪評決を受けた。</li>
-    </ol>
-  </section>
-
-  <div class="mt-10 grid gap-8 lg:grid-cols-[220px_1fr]">
-
-    <!-- Contents -->
-    <nav id="contents" aria-label="CONTENTS" class="lg:sticky lg:top-6 lg:self-start">
-      <div class="rounded-xl p-5" style="background: var(--surface); border: 1px solid var(--line)">
-        <p class="label">CONTENTS</p>
-        <ol class="mt-3 space-y-1.5 text-sm">
-          <li><a class="flex justify-between gap-2 hover:text-[var(--accent)]" href="#c1">1. 米国の対中AI半導体規制<span class="num text-[var(--muted)]">8</span></a></li>
-          <li><a class="flex justify-between gap-2 hover:text-[var(--accent)]" href="#c2">2. 中国の両用品目輸出管理<span class="num text-[var(--muted)]">5</span></a></li>
-          <li><a class="flex justify-between gap-2 hover:text-[var(--accent)]" href="#c3">3. EU・英国・ウクライナの対ロ制裁<span class="num text-[var(--muted)]">4</span></a></li>
-          <li><a class="flex justify-between gap-2 hover:text-[var(--accent)]" href="#c4">4. イラン制裁・中東<span class="num text-[var(--muted)]">3</span></a></li>
-          <li><a class="flex justify-between gap-2 hover:text-[var(--accent)]" href="#c5">5. 日本の経済安全保障政策<span class="num text-[var(--muted)]">4</span></a></li>
-          <li><a class="flex justify-between gap-2 hover:text-[var(--accent)]" href="#c6">6. 欧州の経済安保・サプライチェーン<span class="num text-[var(--muted)]">4</span></a></li>
-          <li><a class="flex justify-between gap-2 hover:text-[var(--accent)]" href="#c7">7. ICC制裁・人権関連<span class="num text-[var(--muted)]">3</span></a></li>
-          <li><a class="flex justify-between gap-2 hover:text-[var(--accent)]" href="#c8">8. リモートアクセス・ICTS等の規制<span class="num text-[var(--muted)]">3</span></a></li>
-          <li><a class="flex justify-between gap-2 hover:text-[var(--accent)]" href="#c9">9. その他・注目事項<span class="num text-[var(--muted)]">2</span></a></li>
-          <li><a class="flex justify-between gap-2 hover:text-[var(--accent)] font-semibold" href="#notes">注意事項（注記）</a></li>
-        </ol>
-      </div>
-    </nav>
-
-    <main class="space-y-10 min-w-0">
-
-      <!-- Cluster 1 -->
-      <section id="c1" class="scroll-mt-6">
-        <div class="flex flex-wrap items-baseline gap-3">
-          <span class="label">Cluster 01</span>
-          <h2 class="text-2xl font-bold" style="color: var(--accent)">米国の対中AI半導体規制・Nvidia問題</h2>
-          <span class="num rounded-full px-3 py-0.5 text-xs font-semibold" style="background: var(--accent-soft); color: var(--accent)">個別ニュース 8件</span>
-        </div>
-        <div class="mt-4 rounded-xl p-6" style="background: var(--surface); border: 1px solid var(--line)">
-          <h3 class="label">概要（Overview）</h3>
-          <p class="mt-2">2026年11月下旬、米商務省（BIS）はNvidiaのAI半導体をめぐる迂回・流出問題を受けて対中輸出管理を強化した。Megaspeed（シンガポール）など複数の関連事業体がエンティティ・リストに追加され、リモートアクセスやクラウド経由の提供も管理対象となった。Jensen Huang CEOの復帰をめぐって米議会で批判が高まり、12月3日に上院銀行委員会での証言が予定されている。東南アジアのデータセンター融資は停滞し、Nvidiaは同地域へのサーバー出荷を一時停止したと報じられた。</p>
-          <h3 class="label mt-6">主要な動向・ハイライト</h3>
-          <ul class="mt-2 list-disc space-y-1 pl-5">
-            <li>BISがMegaspeedと関連7社をエンティティ・リストに追加（11/24〜11/25）</li>
-            <li>Nvidiaが東南アジア4カ国へのAIサーバー出荷を停止したと報道（11/26〜11/28）</li>
-            <li>米議会で超党派の規制強化論（MATCH法、Cotton上院議員ら）</li>
-            <li>アジアのデータセンター融資が停滞（Fitch、Citi、StanChart の動き）</li>
-          </ul>
-          <h3 class="label mt-6">個別ニュース一覧</h3>
-          <ul class="news mt-2 space-y-4">
-            <li><a href="https://www.jetro.go.jp/biznews/2026/11/c8010abf86434127.html" target="_blank" rel="noopener">米商務省、シンガポールのMegaspeedなど7社を輸出管理対象に追加</a> <span class="num text-sm text-[var(--muted)]">2026-11-29 ／ JETRO</span></li>
-            <li><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOVG9FSm5pZUZpeUxmUlVCTHpESGJ6VTdoNUQxdzNaLXhzRXFrNzNESEtwMnFpVFlsbnl6VWJ1RE15eEJfdzJTcWg3YUhpZXE5ckY4d0YyWG04WTlOcjNPcE5EQmd0djFBdDEyY0ptWnZwekF2YTVoR3J2Q0RKUXBGTWlRQ2pjTC1RbExOUkVR?oc=5" target="_blank" rel="noopener">BISが、Megaspeed関連の7事業体をエンティティ・リストに追加（最終規則）</a> <span class="num text-sm text-[var(--muted)]">2026-11-24 ／ Google News</span><p class="orig">BIS Final Rule Adds Seven Megaspeed-Linked Entities in Malaysia, Singapore and Thailand to Entity List</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUl2ZVYxbEVRay0tbDc5anFxUi1ZMVNrYlJRdFBsM1oxNm1EMVU0WUlESGFfMzBRMHRWOWNiUUdaOXhSd1dwYW81MEh0X0hPbGZ5RkZwbnB6QnBRRmtxcm55TU9EN1FQSUtfT1N4R2o2R19lT0I5SlpwU0pweXdFWDlkQUFlZkR1eHpCVnc3SFN6MDVnQy1UUG9TYmVRdUN2SG42Qg?oc=5" target="_blank" rel="noopener">Nvidiaが東南アジアへのAIサーバー出荷を停止、米輸出規制を受けて</a> <span class="num text-sm text-[var(--muted)]">2026-11-28 ／ Google News</span><p class="orig">Nvidia halts AI server shipments to Southeast Asia amid US export controls</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUw3MHhpTmVKdXE2eXNCWk9MSGRfRHVmbk9TNU9kektZem9SdjRhQ2Vlbl9uMjhvV3NFSXYyaEVXeHhycmRSLW1ZU2N1ODUtUHBwNEo4NGpRMkJXVUlqTGZEU1FpTDY0akstdmVSN1lUbG82bERLYldUYVNLUkhpeDN3cjJKZVVCMW1lSzB5MFNUbzZBTEQ4UzAxQjdJTURSY3ZIUWFoODJzSE0?oc=5" target="_blank" rel="noopener">Nvidia CEOのフアン氏、12月3日に上院銀行委員会でAI半導体輸出規制について証言へ</a> <span class="num text-sm text-[var(--muted)]">2026-11-29 ／ Google News</span><p class="orig">Nvidia CEO Jensen Huang to testify before Senate Banking Committee on December 3</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXJjUFl3OG5WZkNPTTZPblJ0NWNkcXVEUENzTEF2SjNUUjF2OVZaeHZHUlFNaEhzYV9pX0NEcF95VE9BYWtEei1GbGFmaXpoeU1ZVnI4WTFRenVMTk9WcExMOW8wODdYYVVTU3V2TzRNNGFqZmFablJqSmIxTldFcmJpNjFYaWwtTy1ydWY1VHV6SWRsSlVzbi1lQ3hEQ09uY2JRYlN4Snh3WUtSMUF2N1NKMA?oc=5" target="_blank" rel="noopener">Datasection、米輸出規制を受けテンセントから800億円規模のAI受注を失う</a> <span class="num text-sm text-[var(--muted)]">2026-11-28 ／ Google News</span><p class="orig">Datasection Loses an 80 Billion Yen AI Order from Tencent Amid U.S. Export Controls</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWg5aVFuY1Bzcy12SmZsWXZRMi1XTWR0UUZoNGo5N25JMWJrZ1lleEFrbHFuN3VlS3FaT21UTVRfbTZuVVdiM2NSTzltWGhwanhQTkZtazVWQVdDYUJaWTZaQk80MXJLRTU5dk9Ydm91UDhWemxtQkZMbmhZUFl0UkRYYkRaRW5nc1ppR2MwOGFRSU0wZ09lR2NqYVFLWmlmUHBDMkJ0NUNQQQ?oc=5" target="_blank" rel="noopener">オランダ、G20で米MATCH法（半導体輸出規制）について協議へ</a> <span class="num text-sm text-[var(--muted)]">2026-11-27 ／ Google News</span><p class="orig">Netherlands plans talks on U.S. MATCH Act export controls at G20</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1CMktCZm5PQkNhc2NPT1cwZFN1ZHVUOEMzVk03azRjejNxUGd3eE96RlNjMU9wU3VxaGhQOVMwZ2dHYU5NN1R6UG1GMHZMWnZjaVdtZUw3eTc3S01YM1NpUEdibFRWM2RlQzZZNmNKV2oxNlJ3TGF6MGhqaUlMQVE?oc=5" target="_blank" rel="noopener">アジアのデータセンター投資、米半導体規制で減速へ＝フィッチ</a> <span class="num text-sm text-[var(--muted)]">2026-11-27 ／ Google News</span></li>
-            <li><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPbGJnczFjOUxQN2NSYzJBWFdPUGVtX1lzdGI3MGs1M25sdjFfdldHQ1BXajJTOGZpeWFxdkVPd0xCLWpUSW1SUGVzTXFQYVoyemt6WjBYbVhua0FuMHNtNWp5YkFpeWxESDY2QmFCVjYzR3FHRGgzVHFTTUdyWU1jRExRa1BKRllLYVNNYllUaDRiZWRodS1oc0tlTVNiMGxhWnlPNzRjRl9vSk1WMEE?oc=5" target="_blank" rel="noopener">米議会、対中半導体規制の強化を検討 ASML保守制限案にオランダ反発</a> <span class="num text-sm text-[var(--muted)]">2026-11-26 ／ Google News</span></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- Cluster 2 -->
-      <section id="c2" class="scroll-mt-6">
-        <div class="flex flex-wrap items-baseline gap-3">
-          <span class="label">Cluster 02</span>
-          <h2 class="text-2xl font-bold" style="color: var(--accent)">中国の両用品目（デュアルユース）輸出管理</h2>
-          <span class="num rounded-full px-3 py-0.5 text-xs font-semibold" style="background: var(--accent-soft); color: var(--accent)">個別ニュース 5件</span>
-        </div>
-        <div class="mt-4 rounded-xl p-6" style="background: var(--surface); border: 1px solid var(--line)">
-          <h3 class="label">概要（Overview）</h3>
-          <p class="mt-2">中国商務部は両用品目の輸出管理に関する調査・執行弁法案を公表し、パブリックコメントを募集している。税関による疑義確認に加えて商務部の鑑別手続きが規定された。AI・バイオ医薬・太陽光関連技術への輸出管理拡大案も示された。一方で米国向けの一部の両用品目規制の停止は2027年1月10日まで延長されており、米中貿易休戦の行方が焦点となっている。</p>
-          <h3 class="label mt-6">主要な動向・ハイライト</h3>
-          <ul class="mt-2 list-disc space-y-1 pl-5">
-            <li>両用品目の執行弁法案・意見募集の開始（11/29）</li>
-            <li>AI・バイオ・太陽光技術への輸出管理拡大案（11/24）</li>
-            <li>米国向け規制の停止を2027年1月まで延長（11/24）</li>
-          </ul>
-          <h3 class="label mt-6">個別ニュース一覧</h3>
-          <ul class="news mt-2 space-y-4">
-            <li><a href="https://www.jetro.go.jp/biznews/2026/11/92c8066787f3657e.html" target="_blank" rel="noopener">中国商務部、両用品目輸出管理の調査・執行弁法案を発表</a> <span class="num text-sm text-[var(--muted)]">2026-11-29 ／ JETRO</span></li>
-            <li><a href="https://www.jetro.go.jp/biznews/2026/10/2e5b9da6a2af43d6.html" target="_blank" rel="noopener">両用品目輸出管理、税関の疑義確認に加え商務部の鑑別手続きを規定</a> <span class="num text-sm text-[var(--muted)]">2026-11-29 ／ JETRO</span></li>
-            <li><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNWW1SUmkwbVUyTlUzTnJJWU1LSW9vTTZxZHd3OFZUV05uMnRJVnRKQkJqdWZnWl9YUDRJdFQ1ejk4MURqeGl5VjZtQUxqWl9XaWZmYzN1NkEtOXY4Z3VvZzB0S0hLUmhONmhFOS1IbXdFc1A1NkNUWU5QOGFER0hnWVV4QXJCUHFsdUlIcElhWXF1OWt4VTE2QnJ5V2JSVnNyYWhPZVRLSXZVX3Z3SmRGVGJ0NDI0bi1uWXBaLTJlUVdFeTdZajRTdzkxMngzZw?oc=5" target="_blank" rel="noopener">中国、AI・バイオ医薬・太陽光技術への輸出管理拡大を提案</a> <span class="num text-sm text-[var(--muted)]">2026-11-24 ／ Google News</span><p class="orig">China proposes expanded export controls on AI, biomedicine and solar PV technologies</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5iWTdva2VMSFE0R0Q2ak56SWQ4Y3RVOEhoaW9IU2s3TjdqU3JHVndaemt2MjcyYzVEN0Q5czEyc0pKek5YZEpDTWpHN2JsOW12QlI0LTBBcHFWRGp4ZE5WeE5tRllRTjhqZ3VvNHJVZ3dKTUdIdFF1RHVJYU1mUQ?oc=5" target="_blank" rel="noopener">中国、米国向け両用品目輸出規制の停止を2027年まで延長</a> <span class="num text-sm text-[var(--muted)]">2026-11-24 ／ Google News</span><p class="orig">China extends US dual-use export control suspension to 2027</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNYkx5OTlNeUxpbjc2cUdHeFJ0a00weHMybmJfZFVfWWdxY1p4bWdXbE9YaXo4NlFOLUZvUGVreHktdWs5aGhZdEt6UGdIVUZ2N0ZvQ21ZUU9NbzBFUzNkT2JwOTdEUHFYY0pITlVIeFluTk51MVZNQU9HMEFkVE1hM0ZBTktjenduWVRhOFBSbw?oc=5" target="_blank" rel="noopener">中国、最新の両用物項（デュアルユース品目）輸出管理リストを公表</a> <span class="num text-sm text-[var(--muted)]">2026-11-26 ／ Google News</span></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- Cluster 3 -->
-      <section id="c3" class="scroll-mt-6">
-        <div class="flex flex-wrap items-baseline gap-3">
-          <span class="label">Cluster 03</span>
-          <h2 class="text-2xl font-bold" style="color: var(--accent)">EU・英国・ウクライナの対ロシア制裁</h2>
-          <span class="num rounded-full px-3 py-0.5 text-xs font-semibold" style="background: var(--accent-soft); color: var(--accent)">個別ニュース 4件</span>
-        </div>
-        <div class="mt-4 rounded-xl p-6" style="background: var(--surface); border: 1px solid var(--line)">
-          <h3 class="label">概要（Overview）</h3>
-          <p class="mt-2">EU委員会は第22次対ロシア制裁パッケージを提案し、銀行、影の船団、暗号資産、ロシアの国際スポーツ参加などを対象とした。ブルガリアが自国の要求を通すため採択を遅らせており、最終的な採択時期は不透明である。英国は統合制裁リストとリビア向け輸出コンプライアンス指針を更新し、ウクライナはロシアのドローン製造企業や軍需供給者を制裁対象に加えた。</p>
-          <h3 class="label mt-6">主要な動向・ハイライト</h3>
-          <ul class="mt-2 list-disc space-y-1 pl-5">
-            <li>EU第22次制裁パッケージ（銀行・暗号資産・スポーツ・元戦闘員）</li>
-            <li>ブルガリアによる採択の遅延</li>
-            <li>ウクライナによる防衛産業関連の制裁（148件）</li>
-          </ul>
-          <h3 class="label mt-6">個別ニュース一覧</h3>
-          <ul class="news mt-2 space-y-4">
-            <li><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxObllxQlM5RHVhX2JKUXVMZ1htRnlTWk1rZ01EeWtVaVpoal9HSlJGN2w5QXBLX3ctS1ZDOUJraHI5ODFiR0ZmWF9aTU9YdmstOHdyX0FSODVNRkhGdEo4RmJvNFVDNWk5bmtScXVmLTFzUG92U2tFU0NHZjk1dXhPNURjcEYwZWF5MTRLc2tIQV9fckJBZFBodkllOFo0NFQ5SXRxX2RubVl3SGNLZXU3S0Y2MnNra00?oc=5" target="_blank" rel="noopener">EU、銀行・暗号資産・スポーツ行事を対象とした新たな対ロシア制裁を提案</a> <span class="num text-sm text-[var(--muted)]">2026-11-28 ／ Google News</span><p class="orig">EU proposes sweeping new Russia sanctions targeting banks, crypto and sports events</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnlCU2lZWjJWYW1mSk91dHFObkFhX1FpekQzVkJHakRhVm5pamlJR2R1WlR0T2FsSEtFZXBNLW1hbWxlYU9SSy1NbG5WWHpESDF6MkhtUUdfdm95bWhNekIxU2hNSGZxSEZzZmRWV1VaZnpUaC0yZUQ3SFQtSnBnUXBiczUyS1Q0OGdZU3hEYlpoaWNhV2wzZWRPbmE1ODZWREhyLVZEUHVYWEx3azRoZm9RLUx0eGN6?oc=5" target="_blank" rel="noopener">ブルガリア、EUの第22次対ロ制裁パッケージを譲歩獲得の材料に採択を遅らせる</a> <span class="num text-sm text-[var(--muted)]">2026-11-28 ／ Google News</span><p class="orig">Bulgaria holding EU's 22nd Russia sanctions package hostage in bid to extract concessions</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmlRczM1STUwUWgyRlNRNmJiWmZMVDZTWTc2R2o0R2VoamFQcFJKTjg2VW56TVE5dTlBQ0ZoR3IyNGlzcUJWd0JvVkpSNVRTMWJydmQ3S0RhaDB5SUpLNDNBV0hYZk5mN0FITkI2cEhURnpVYXVQTjMwQkNlcVRtN1NuS01ENWctU3BFSEdWVkdnQVdQRjBrTWNua1ZIMjhjaTN5dw?oc=5" target="_blank" rel="noopener">英外務省、統合制裁リストとリビア向け輸出コンプライアンス指針を更新</a> <span class="num text-sm text-[var(--muted)]">2026-11-29 ／ Google News</span><p class="orig">UK Foreign Office Updates Consolidated Sanctions List and Libya Export Compliance Guidance</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6TUhpY01tTlZfYzJpX3RzWWdMQnFndzQwSGFLRXlzLWFZcmxGSnQ3cGJvczVsSTB6czNreTNnWUZFSHNsRGROcUNSRVp0SWtIREQyZHd4RHR4Zy1LZWloZEFHaWvSAXBBVV95cUxOTVFNSjk5V2FBX0lpRGZKSzktanIxSWxYcDUxWFBDdVFaVnZwQ2hkR0J2ejFaZXNaTUdjZGpKVHpzVzFUeXdHZVBGRHZZTGNHbXR4Y2RiSndvWmdoTkV1MXg3N0tTeFFlWWZuWlFFSEVR?oc=5" target="_blank" rel="noopener">ゼレンスキー大統領、ロシアのドローン製造企業と軍需供給者を制裁</a> <span class="num text-sm text-[var(--muted)]">2026-11-29 ／ Google News</span><p class="orig">Zelenskyy sanctions Russian drone makers and military industry suppliers</p></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- Cluster 4 -->
-      <section id="c4" class="scroll-mt-6">
-        <div class="flex flex-wrap items-baseline gap-3">
-          <span class="label">Cluster 04</span>
-          <h2 class="text-2xl font-bold" style="color: var(--accent)">イラン制裁・中東</h2>
-          <span class="num rounded-full px-3 py-0.5 text-xs font-semibold" style="background: var(--accent-soft); color: var(--accent)">個別ニュース 3件</span>
-        </div>
-        <div class="mt-4 rounded-xl p-6" style="background: var(--surface); border: 1px solid var(--line)">
-          <h3 class="label">概要（Overview）</h3>
-          <p class="mt-2">米財務省はイランの「シャドーバンキング」網に対する制裁を相次いで発動し、両替業者や資金移動業者も対象となった。米海軍による封鎖と制裁の組み合わせでイランの経済は圧迫を受けており、イラン・リアルは対ドル約300万リアルの過去最安値圏に達した。オーストラリアはIRGC関連の反ユダヤ主義的攻撃に関与したとされる人物を制裁対象とした。</p>
-          <h3 class="label mt-6">主要な動向・ハイライト</h3>
-          <ul class="mt-2 list-disc space-y-1 pl-5">
-            <li>米国によるイラン「シャドーバンキング」網への制裁（11/24〜11/25）</li>
-            <li>イラン・リアルが過去最安値圏へ</li>
-            <li>オーストラリアによるIRGC関連者への制裁</li>
-          </ul>
-          <h3 class="label mt-6">個別ニュース一覧</h3>
-          <ul class="news mt-2 space-y-4">
-            <li><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQcDVRN1hMMUQ1WTlnT0JLQWE5Q1lrTG4xN1c2dDU2WGs4Wkplb0FkZ0VkQWZnOWI3cjNMWnVpbHRUZDNabDBvb01yRzZQN3pzbERPeGJUbUFKSGRhRlNpMXFPc3ZQbWxpNzFfcUtCcjByMkh3eUdkYnV0WTZndXlReWFreU1QaDRiaGV2amUxdEJrWnBCN2pEbdIBngFBVV95cUxPanNlOXlSd3dtVDJQYkZHT21Wd2V2amJaT2Fha1BxcWxyMk1sU2Mxanh4UXR0el82RHFzRE1TZWplMm81cXhVUEVGQzdpcDYxWXhJTWtqbHZMeWNUejg3bnozbk5ObTVFb0NSNWttQVgtY2FDZExzVWVuUExpVWpGZE9BeGF0bUFOX1RPajc4cVROODFIMUsteW9DZVdxQQ?oc=5" target="_blank" rel="noopener">米国、イランの「シャドーバンキング」網に関わる数十の個人・団体を制裁</a> <span class="num text-sm text-[var(--muted)]">2026-11-25 ／ Google News</span><p class="orig">US sanctions dozens of alleged Iranian 'shadow banking' networks</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5" target="_blank" rel="noopener">イラン・リアル、インフレと制裁を背景に対ドルで過去最安値圏へ</a> <span class="num text-sm text-[var(--muted)]">2026-11-29 ／ Google News</span><p class="orig">Iran rial hits record low near 3 million per dollar as inflation, sanctions bite</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EVFhrX3BRQzlsWjl0cHY1UzROaldHZDZLLWx0N0laRmR1ZmFFbGNudlg5X0JnZzdTZmNpMS16SERUbnc1YU5xWExJVnlEX1BUcHRROTh4TWI?oc=5" target="_blank" rel="noopener">豪州、メルボルンのシナゴーグ放火などイラン指示の攻撃に関与した2人を制裁</a> <span class="num text-sm text-[var(--muted)]">2026-11-27 ／ Google News</span><p class="orig">Australia sanctions two men over Iran-directed arson attacks on Melbourne synagogue</p></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- Cluster 5 -->
-      <section id="c5" class="scroll-mt-6">
-        <div class="flex flex-wrap items-baseline gap-3">
-          <span class="label">Cluster 05</span>
-          <h2 class="text-2xl font-bold" style="color: var(--accent)">日本の経済安全保障政策（安保3文書改定）</h2>
-          <span class="num rounded-full px-3 py-0.5 text-xs font-semibold" style="background: var(--accent-soft); color: var(--accent)">個別ニュース 4件</span>
-        </div>
-        <div class="mt-4 rounded-xl p-6" style="background: var(--surface); border: 1px solid var(--line)">
-          <h3 class="label">概要（Overview）</h3>
-          <p class="mt-2">安保3文書の改定に向けて、政府は経済安全保障政策の概要案を自民党に提示した。「米中に次ぐAI国家」の目標、「AI主権」の確立、インフラ被害からの即時復旧を含む「復元力」の強化が柱とされる。経済安保の取り組みを複数年度で支えるため、ETF売却益を財源とする特別会計の設置も検討されている。対中を念頭に、日独がAI対話を創設することも決まった。</p>
-          <h3 class="label mt-6">主要な動向・ハイライト</h3>
-          <ul class="mt-2 list-disc space-y-1 pl-5">
-            <li>「米中に次ぐAI国家」を目標に明記する案</li>
-            <li>経済安保の特別会計設置（複数年度予算の確保）</li>
-            <li>日独間のAI対話創設（対中念頭）</li>
-          </ul>
-          <h3 class="label mt-6">個別ニュース一覧</h3>
-          <ul class="news mt-2 space-y-4">
-            <li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YeWFaX3BjS1JyTExFYnVneXFnMV93d1JtYVJJaTIwY2ZQZV9QMnZ4MU1zb2ZuMjZRSDljeFdtYmtQa1pUUDNnNENtNk0wYVE4YndmdWhLVFl3TkxMeHJ3?oc=5" target="_blank" rel="noopener">安保3文書改定 自民が経済安全保障の強化を議論</a> <span class="num text-sm text-[var(--muted)]">2026-11-25 ／ Google News</span></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tSW1WYTB5QnJhNTNvTktDWUYxdkpWUzNIcl85Y0J2MF9zd3ZJdWp0TjVyQ1Z4dGhjMTBGZXdReFdrVU1mTXdBMHNGUGNacW1la2hGTkQtTkRKclJOZ2I5Vm5n?oc=5" target="_blank" rel="noopener">経済安保 特別会計設置へ 政府 複数年度の予算確保</a> <span class="num text-sm text-[var(--muted)]">2026-11-24 ／ Google News</span></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IY3k0MVNSSFpWWmIyQUlkcjZzRzlPVjJiNTlUTkh1WDRmRFptRmVDNWRwNEx5bzJmVUxlLVZUQzY4N2lrYkc4dHdjYk9YanBsTlE?oc=5" target="_blank" rel="noopener">日独、AI対話を創設 対中念頭、経済安保で連携</a> <span class="num text-sm text-[var(--muted)]">2026-11-28 ／ Google News</span></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GbUNNbnNTZTRqZzZ4bWZ2cXF0ZHRrU3VwM0lIUzdvbjY5bU9kdkFibXhfUlZNUXpFcFdqakM3Y0p1NzBod04yU0oyQQ?oc=5" target="_blank" rel="noopener">米中に次ぐAI国家に 経済安保概要案、政府目標を明記</a> <span class="num text-sm text-[var(--muted)]">2026-11-25 ／ Google News</span></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- Cluster 6 -->
-      <section id="c6" class="scroll-mt-6">
-        <div class="flex flex-wrap items-baseline gap-3">
-          <span class="label">Cluster 06</span>
-          <h2 class="text-2xl font-bold" style="color: var(--accent)">欧州の経済安全保障・サプライチェーン</h2>
-          <span class="num rounded-full px-3 py-0.5 text-xs font-semibold" style="background: var(--accent-soft); color: var(--accent)">個別ニュース 4件</span>
-        </div>
-        <div class="mt-4 rounded-xl p-6" style="background: var(--surface); border: 1px solid var(--line)">
-          <h3 class="label">概要（Overview）</h3>
-          <p class="mt-2">EUはCPTPP諸国と「サプライチェーン早期警戒ネットワーク」を立ち上げ、米国の関税措置に対する協調の枠組みとした。欧州では鉱物の自給に向けて政府主導の採掘・リサイクル支援が進み、脱中国を狙う鉱床開発も広がる。フランスは警戒案件が5年で3倍に増えたとして経済安保政策の強化を打ち出し、欧州委員会は北極戦略を安全保障・経済安保の観点から改定した。</p>
-          <h3 class="label mt-6">主要な動向・ハイライト</h3>
-          <ul class="mt-2 list-disc space-y-1 pl-5">
-            <li>EU・CPTPPによるサプライチェーン早期警戒ネットワーク（11/27）</li>
-            <li>フランスの経済安保政策強化</li>
-            <li>欧州委員会の北極戦略改定</li>
-          </ul>
-          <h3 class="label mt-6">個別ニュース一覧</h3>
-          <ul class="news mt-2 space-y-4">
-            <li><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ09tNlRHUmhIYktrc184cmk0S3hmOHBDaFQ1dTJGUml0b25fUGF5QTlCeHpfVmV1NTR5S2pJUkk4U0xPb3JBSWx5NUV5UThkVEdKWlR5dG1vUllZNkVnWl82ZlJqQzdkT2RjU3d4eUZUd3djSWxSZVpDV2YwVi0wLWtvWEhUcEowamV2dGxVN0twSUJPczMzekdn?oc=5" target="_blank" rel="noopener">EUとCPTPP諸国、サプライチェーン早期警戒ネットワークを立ち上げ</a> <span class="num text-sm text-[var(--muted)]">2026-11-27 ／ Google News</span><p class="orig">EU and Trans-Pacific partners launch Supply Chain Early Warning Network</p></li>
-            <li><a href="https://www.jetro.go.jp/biznews/2026/09/dedd4be28198c4e1.html" target="_blank" rel="noopener">フランス、経済安全保障政策強化の方針示す、警戒案件が5年で3倍</a> <span class="num text-sm text-[var(--muted)]">2026-11-29 ／ JETRO</span></li>
-            <li><a href="https://www.jetro.go.jp/biznews/2026/10/829de33c46d1e629.html" target="_blank" rel="noopener">欧州委、北極戦略を改定、安全保障・経済安保を強化</a> <span class="num text-sm text-[var(--muted)]">2026-11-29 ／ JETRO</span></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rUkhaaEI2WlN4TFVybXNRa1dlUjBJazljVmp4SjBWYlBEYnVlMEo3OXBBMlpDZHNFYVRuUUVNY2xSOHd1VlNSOVZOeVFNXy04OVktUHlxWkFQVmdIZEkyWkhqaw?oc=5" target="_blank" rel="noopener">[欧州の新常態 経済安保]＜上＞鉱床開発 脱中国狙う</a> <span class="num text-sm text-[var(--muted)]">2026-11-28 ／ Google News</span></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- Cluster 7 -->
-      <section id="c7" class="scroll-mt-6">
-        <div class="flex flex-wrap items-baseline gap-3">
-          <span class="label">Cluster 07</span>
-          <h2 class="text-2xl font-bold" style="color: var(--accent)">ICC制裁・人権関連</h2>
-          <span class="num rounded-full px-3 py-0.5 text-xs font-semibold" style="background: var(--accent-soft); color: var(--accent)">個別ニュース 3件</span>
-        </div>
-        <div class="mt-4 rounded-xl p-6" style="background: var(--surface); border: 1px solid var(--line)">
-          <h3 class="label">概要（Overview）</h3>
-          <p class="mt-2">米国によるICC（国際刑事裁判所）関係者への制裁が続いている。ICC判事らは制裁の差し止めを求めたが、連邦裁判所は介入できないと判断した。ICC側は、制裁に対する企業や機関の「過剰遵守（overcompliance）」が裁判所への威圧を助長していると批判している。日本はICCへの2027年分の拠出を前倒しし、裁判所を支える姿勢を示した。</p>
-          <h3 class="label mt-6">主要な動向・ハイライト</h3>
-          <ul class="mt-2 list-disc space-y-1 pl-5">
-            <li>連邦裁判所がICC判事への制裁差し止めを認めず（11/24〜11/25）</li>
-            <li>日本がICCへの拠出を前倒し</li>
-          </ul>
-          <h3 class="label mt-6">個別ニュース一覧</h3>
-          <ul class="news mt-2 space-y-4">
-            <li><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxORlJaZjZnWS1NS0NIVURRcEw5TjZqTzl6aDF5MkVPUHVBdEg2WU1Wdm5NZmEtX0cxRDU0a3hXQTlVZ0o3RnRzR2NkSjRNTl8yY2ZaTWdBOFlNd2h5cHVWUURId2VkVVVQQXhnMUkyTlFxZERudEFpQ182MTZ2TGNNNVNEWE1kdVJLV2s1bmRvcDlLTmdIcTc3ajRsZVRaZTZFcXhILTRR?oc=5" target="_blank" rel="noopener">ICC判事、トランプ政権の制裁差し止め申し立てに敗訴</a> <span class="num text-sm text-[var(--muted)]">2026-11-25 ／ Google News</span><p class="orig">International Criminal Court judges lose bid to block Trump sanctions</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHlJTl80eDhKOG1LZVlUS2pPNEVGYlR3WXpLQlZKYlgtQW9FZTBaam91ckllcE5CaVBBanpCTk92N3RtYkZMTE5yMmR4MGUzOFhDVF9hdnVEQjZzZzlWTFZWXzhuQkQtcnIyNm8xRklTSTNvYm5TcndrTHpTaEVEalBSSk95ZG9ZSDB5bTNDZ3RHeklFdWpZN09pc25Ec1NTMnN6X3RKSDBXWFdaQmg3NFI2NkhRUm5kd0VvaGYwM2o?oc=5" target="_blank" rel="noopener">ICC判事、制裁の「過剰遵守」が米国による裁判所への威圧を助長と指摘</a> <span class="num text-sm text-[var(--muted)]">2026-11-25 ／ Google News</span><p class="orig">ICC judge says sanctions 'overcompliance' aids US intimidation against court</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVlqQzhUUnlVXy11enMtemVoQURZSDZ4cFZ4czFBM091NW9GWDZVUmE2dGg2V2xCeHhzS2JINGI3RDdJdGw5N0t5bThLWDNGTk5DUVk0bnZJeEZSYWZTRElIbTQ5dzVMb2NySUhHaVZEZTNPZks2eldrbmt4ckx4YWpXR3UzWnE4bWhmS3BRdE5SZDZlam5vbC1VQndoWnQtcjgzMnhZRzVaalQ1?oc=5" target="_blank" rel="noopener">日本、米制裁で揺れるICCへの拠出を前倒し</a> <span class="num text-sm text-[var(--muted)]">2026-11-24 ／ Google News</span><p class="orig">Japan accelerates ICC funding as US sanctions threaten court</p></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- Cluster 8 -->
-      <section id="c8" class="scroll-mt-6">
-        <div class="flex flex-wrap items-baseline gap-3">
-          <span class="label">Cluster 08</span>
-          <h2 class="text-2xl font-bold" style="color: var(--accent)">リモートアクセス・ICTS等の規制</h2>
-          <span class="num rounded-full px-3 py-0.5 text-xs font-semibold" style="background: var(--accent-soft); color: var(--accent)">個別ニュース 3件</span>
-        </div>
-        <div class="mt-4 rounded-xl p-6" style="background: var(--surface); border: 1px solid var(--line)">
-          <h3 class="label">概要（Overview）</h3>
-          <p class="mt-2">商務省（BIS）は、先端半導体へのリモートアクセス（クラウド経由の利用）を規制対象とする暫定最終規則を発表し、AIディフュージョン・ルールを廃止した。規制の対象はクラウド基盤の設計にも及ぶとの指摘がある。ICTS規則に基づき、RETN US LLCのネットワーク伝送・ピアリングも禁止された。また、ファーウェイは制裁違反などで米連邦陪審から有罪評決を受けた。</p>
-          <h3 class="label mt-6">主要な動向・ハイライト</h3>
-          <ul class="mt-2 list-disc space-y-1 pl-5">
-            <li>BISによるリモートアクセス規制（クラウド型AIチップ）の暫定最終規則</li>
-            <li>ファーウェイに対する米陪審の有罪評決（制裁違反・営業秘密窃取など）</li>
-          </ul>
-          <h3 class="label mt-6">個別ニュース一覧</h3>
-          <ul class="news mt-2 space-y-4">
-            <li><a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbkdOa3FSc2xRYU02RGFMcFFtV1FjWlRCN3JBS2xhR200U0RyQ1VvaEJibGZMN3FTVmJvNkV5Q1owM0NDMVFPUGMzYUpEZXdiNEFfYTY4dTVYOFEyeUtHb25JaXk3amtjZnE4TlZ2TVM3Vjk5RVhoT0doZ3JBc05fdWNyMVBaNlZtbjJLVEJKSVR4dTY4SmJRS0p5ZmhCRkFrSXQwRWxhVVBWcDJpSEUxdjRaRmJwVWNYM1dVcnNZQ09pVW1fcnlFY0hGLTRMVHc4QWgxeFN6bncwSlUxMXBob1llaGxEVm1tUXlnZC0xQkg5Qld3eEUxbDNRa0U?oc=5" target="_blank" rel="noopener">BIS、先端半導体へのリモートアクセスを規制する暫定最終規則を発表、AIディフュージョン・ルールを廃止</a> <span class="num text-sm text-[var(--muted)]">2026-11-24 ／ Google News</span><p class="orig">BIS Interim Final Rule Targets Remote Access To Advanced Semiconductors, Rescinds AI Diffusion Rule</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxObnIwV2RseDNscDJ6NktUcnRtbDhHLUdYS2h3OFhiM2p1ZlNmSTlnbGFPaExEZEhZbWJQaW1rZjdKUzVidS1KOFNqalFMYkpzR25JZS1aVTF6QmNBZ3NKZEZiM0pScTY3cDJCaUltS0RDczRQUGZfaGpsQjBZLXVSZERscmdWSlRIWWwtV1prcktnZk0?oc=5" target="_blank" rel="noopener">ファーウェイ、制裁違反・銀行詐欺・営業秘密窃取で有罪評決</a> <span class="num text-sm text-[var(--muted)]">2026-11-26 ／ Google News</span><p class="orig">Huawei convicted of sanctions violations, bank fraud and trade secret theft</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOWlh0bDFySTVVSkFJMGZmcFh3M0tIS2g5azRQaEZNekQ3NzJGTjZGenE5aDVmMEk0Z3dGNjgyNHVrZlBOczJNenY5VWdCTHotUksxcG1FM0Z6SDhMN29mOEpwbUxPdXNvUXg3YXB2QTlJVjRTN0w4NkRqTC1PYXhrUVhTc2c5OWlWMFZXZi1xWFdPMTV0Z1k3SEE0YUd5TjlnZ0E?oc=5" target="_blank" rel="noopener">米商務省、ICTS規則に基づきRETN US LLCのネットワーク伝送・ピアリングを禁止</a> <span class="num text-sm text-[var(--muted)]">2026-11-28 ／ Google News</span><p class="orig">U.S. Commerce Department Prohibits RETN US LLC Network Transit and Peering Under ICTS Supply Chain Rule</p></li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- Cluster 9 -->
-      <section id="c9" class="scroll-mt-6">
-        <div class="flex flex-wrap items-baseline gap-3">
-          <span class="label">Cluster 09</span>
-          <h2 class="text-2xl font-bold" style="color: var(--accent)">その他・注目事項</h2>
-          <span class="num rounded-full px-3 py-0.5 text-xs font-semibold" style="background: var(--accent-soft); color: var(--accent)">個別ニュース 2件</span>
-        </div>
-        <div class="mt-4 rounded-xl p-6" style="background: var(--surface); border: 1px solid var(--line)">
-          <h3 class="label">概要（Overview）</h3>
-          <p class="mt-2">上記のテーマ以外にも、個別性の高い事案がある。北朝鮮は、ウクライナの子どもを受け入れたとされるキャンプへの制裁に反発し、スイス大使を国外退去させた。米通商代表部（USTR）は、14の経済圏を対象とする構造的過剰生産能力の調査に基づき、301条関税を提案した。</p>
-          <h3 class="label mt-6">個別ニュース一覧</h3>
-          <ul class="news mt-2 space-y-4">
-            <li><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNeEstaWtKOXBvbjJiV1pXeHJEZWZ3alJUZlM2SGpRNnMteEdWMzdmUy1oQ0VmakFMWHBpX28tcnFiTzZaakVNRG1yenJlU2JlbE1xWFNpYkhPZkczYm9vbGo4cmxDMkRTY2VHSGoybzJ5SGlCeWJKRFA3bGd4UkU0ZzF3U2lIVWp2NnJzWGZXLWxrOW84RXBvQTBSRlctaUZrWll1MF94THAtV1Byci1F?oc=5" target="_blank" rel="noopener">北朝鮮、子ども向けキャンプへの制裁を理由にスイス大使を国外退去</a> <span class="num text-sm text-[var(--muted)]">2026-11-25 ／ Google News</span><p class="orig">North Korea expels Swiss envoy over sanctions on children's camp</p></li>
-            <li><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUjhaNGpwTFRXdmxqdTR6SnZ2WGp4VG5LUW9fQkhXU2h5MnJGQTcyMnBnN2FkWG1XcnFNR1NMbU4xNXZZeERnVk5qb054RXU4VDkzMV83RWxqUTNZMC1oX0I5TndydXBLX1RLdUktOUdyZTg5TVNZTVhLbVZtbFRvSm9NbjFDNkxGcXRtRDV5Zk1RNUJFM3RjR292anFRdUR5ZW9MdWpPSF9xZ1ljaHZIamR0LWQwNXNJeFk3ejVWcHdRNHhiTS1HRzlqbi1RLXlCSkg1Nw?oc=5" target="_blank" rel="noopener">USTR、14経済圏の構造的過剰生産能力調査で301条関税を提案</a> <span class="num text-sm text-[var(--muted)]">2026-11-26 ／ Google News</span><p class="orig">USTR Proposes Section 301 Tariffs on 14 Economies in Structural Excess Capacity Investigations</p></li>
-          </ul>
-        </div>
-      </section>
-
-    </main>
+    </div>
   </div>
+</header>
 
-  <!-- Notes -->
-  <section id="notes" class="mt-14 rounded-xl p-6 sm:p-8" style="background: var(--surface); border: 1px solid var(--line)">
-    <h2 class="text-xl font-bold" style="color: var(--accent)">全体の注意事項（注記）</h2>
-    <ul class="mt-4 list-disc space-y-2 pl-5 text-sm" style="color: var(--muted)">
-      <li>本レポートは、対象期間（2026年11月23日〜11月29日）に収集された690件の情報を、テーマ別に整理した要約です。掲載は代表記事36件に絞っており、全件を網羅するものではありません。</li>
-      <li>記事の多くは Google News のRSS、およびJETROの公開情報から収集したタイトルに基づいています。本文は確認していないため、要約・分類には誤りや解釈の偏りが含まれる可能性があります。重要な判断の前に、必ず原文をご確認ください。</li>
-      <li>英語の見出しは筆者による日本語訳で、原文は各項目の下に併記しています。Google News のリンクは収集時点の転送用URLを含みます。</li>
-      <li>日付は収集データの日付を使用しています。報道の時点と実際の発表・施行日が異なる場合があります。</li>
-      <li>為替レート、件数、制裁の対象数などの数値は報道ベースです。本レポートは法律・貿易実務上の助言ではありません。輸出管理の該非判定や取引判断は、所管官庁や専門家にご相談ください。</li>
+<main class="max-w-5xl mx-auto px-6 py-10 space-y-10">
+
+<!-- EXECUTIVE SUMMARY -->
+<section id="summary" class="card p-8">
+  <h2 class="text-xl font-bold flex items-center gap-2"><span class="w-1.5 h-6 bg-indigo-600 rounded"></span>エグゼクティブサマリー</h2>
+  <div class="mt-5 space-y-4 text-[15px] leading-relaxed text-slate-700">
+    <p><strong class="text-slate-900">1. 米国の対中AI半導体規制が最大の焦点です。</strong>Nvidiaのフアン CEO が米議会で約12時間の聴取を受け、中国へのチップ密輸疑惑と輸出管理体制が厳しく追及されました。議会では輸出管理法案の年内可決を求める声が強まっています。</p>
+    <p><strong class="text-slate-900">2. 規制は「物の輸出」から「遠隔利用・クラウド」へ広がりつつあります。</strong>BISは遠隔アクセスや海外算力リースを規制する新ルールを公表しました。東南アジアのデータセンター計画や融資に影響が出ています。</p>
+    <p><strong class="text-slate-900">3. 中国も対抗的な輸出管理を強化しています。</strong>脚式・人型などのロボットが新たに輸出管理の対象となり、12月29日から許可申請が義務付けられます。AI・バイオ・太陽光関連の拡大も提案されています。</p>
+    <p><strong class="text-slate-900">4. 対ロシア・対イラン制裁は第三国への波及が続いています。</strong>シャドーフリートへの臨検強化、制裁下でのNvidia製品流入、パキスタン大手銀行UBLのUAE支店への制裁、英国のBank Sepahの破綻などが報じられました。</p>
+    <p><strong class="text-slate-900">5. 同盟国との間で温度差が表面化しています。</strong>オランダとEUは米国の輸出管理法案に反対を表明しました。一方で日米・日印の経済安保連携は前進しています。</p>
+    <p><strong class="text-slate-900">6. 日本では外為法審査と経済安保政策が並行して動いています。</strong>牧野フライスのTOB中止や芝浦電子の上場廃止など、M&Aへの影響が現実化しています。審査基準の透明性は引き続き課題です。</p>
+    <p><strong class="text-slate-900">7. 制裁の対象は国際機関にも及んでいます。</strong>米国のICC制裁を受け、EU委員会は資金面を含む保護策を準備しています。</p>
+  </div>
+</section>
+
+<!-- CONTENTS -->
+<nav id="contents" class="card px-6 py-5">
+  <h2 class="text-sm font-bold text-slate-500 tracking-wider mb-3">CONTENTS</h2>
+  <ol class="grid gap-x-6 gap-y-1.5 sm:grid-cols-2 text-sm">
+    <li><a href="#c1" class="hover:text-indigo-600">01　米国の対中AI半導体規制と議会審議</a></li>
+    <li><a href="#c2" class="hover:text-indigo-600">02　米BIS新規則（遠隔アクセス・クラウド）と東南アジア</a></li>
+    <li><a href="#c3" class="hover:text-indigo-600">03　中国の輸出管理強化（ロボット・両用品目）</a></li>
+    <li><a href="#c4" class="hover:text-indigo-600">04　対ロシア制裁（シャドーフリート・EU・英仏）</a></li>
+    <li><a href="#c5" class="hover:text-indigo-600">05　対イラン制裁（財務省・銀行）</a></li>
+    <li><a href="#c6" class="hover:text-indigo-600">06　日本の経済安全保障（政策・外為法審査）</a></li>
+    <li><a href="#c7" class="hover:text-indigo-600">07　同盟・パートナー国との連携と対米摩擦</a></li>
+    <li><a href="#c8" class="hover:text-indigo-600">08　国際刑事裁判所（ICC）への米国制裁</a></li>
+    <li><a href="#c9" class="hover:text-indigo-600">09　中東・イスラエル関連制裁</a></li>
+    <li><a href="#c10" class="hover:text-indigo-600">10　その他の制裁動向（キューバ・ベラルーシ等）</a></li>
+    <li><a href="#c11" class="hover:text-indigo-600">11　サプライチェーン・レジリエンス</a></li>
+    <li><a href="#extra" class="hover:text-indigo-600">補足　クラスタ外の注目ニュース</a></li>
+    <li><a href="#notes" class="hover:text-indigo-600">全体の注意事項（注記）</a></li>
+  </ol>
+</nav>
+
+<!-- CLUSTER 1 -->
+<section id="c1" class="card p-8">
+  <div class="flex items-start justify-between gap-4 flex-wrap">
+    <div>
+      <p class="text-xs font-bold text-indigo-600 tracking-widest">CLUSTER 01</p>
+      <h2 class="text-xl font-bold mt-1">米国の対中AI半導体規制と議会審議（Nvidia聴聞）</h2>
+    </div>
+    <span class="inline-flex items-center rounded-full bg-indigo-50 text-indigo-700 px-3 py-1 text-xs font-bold">個別ニュース 5件</span>
+  </div>
+  <div class="mt-5">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">概要</h3>
+    <p class="text-[15px] leading-relaxed text-slate-700">2026年12月初旬、Nvidiaのフアン CEO が米上院銀行委員会や下院委員会で約12時間の聴取を受けました。焦点は中国へのAIチップ密輸疑惑と輸出管理体制です。Nvidiaは直前に GPU 所在確認の義務化や最高コンプライアンス責任者の新設を発表しましたが、議会では輸出管理法案の年内可決を求める動きが強まっています。一方で、政権側の推進意欲には温度差も報じられています。</p>
+  </div>
+  <div class="mt-4 rounded-xl bg-slate-50 p-4">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">主要な動向・ハイライト</h3>
+    <ul class="list-disc pl-5 text-sm space-y-1 text-slate-700">
+      <li>議会が対中半導体規制の強化で超党派の姿勢を示しています。</li>
+      <li>Nvidia の説明は証言の過程で変化したとの指摘があり、論点になっています。</li>
+      <li>議会が大統領の輸出管理権限を縮小する動きも報じられています。</li>
     </ul>
-  </section>
+  </div>
+  <div class="mt-6">
+    <h3 class="text-sm font-bold text-slate-500 mb-3">個別ニュース一覧</h3>
+    <ul class="divide-y divide-slate-200">
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOSjUtZmhWY2htV0FwenFCVEF2LXBvS3RLMmR5UU5EbExMbFd3VHpQNUoxWXVjVmNEUkhndk84U1ZOcGpVbVRHSEw5UGk4VU5WLTJsMm1xWjVlaDFvTWhWSndCUVRoS0VyelBnei1sZE5yR2VlZFhzc01oLUJDVEZ5Ylg0VTFmcFk?oc=5" target="_blank" class="font-medium hover:text-indigo-600">フアン氏退場、対中半導体規制は強化へ-米中AI分断「不可逆的」に</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05 ／ TBS / Bloomberg</span>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uQW05d21vc2gzSTVvSG9vWGxkVnhBTmlyR2x3S2tKSWxwZjZZLUN1ZTJNQl9aWlNTZkxjZ05jUU9fZlFwRC1LT1lZaHh4RW8?oc=5" target="_blank" class="font-medium hover:text-indigo-600">米下院委がエヌビディアCEOの密輸巡る宣誓証言を全公開、輸出管理法の年内可決を要求</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5nQWdlNkxQNUx3MkZKSzZYR3g1eEpTSWxkWHVJWDlWU0hBbFdZaEJVY1dtbEFBeGgtT1VsTFJlZENqd0YzOWZLekJXRUlsQ2dUNGhzVWdYbndGTWRMRVRIc19qMzNxSGlNY0E?oc=5" target="_blank" class="font-medium hover:text-indigo-600">NVIDIAのフアンCEO、米上院で証言 AI半導体の対中密輸と輸出管理巡り超党派が追及</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-04</span>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FQ3BESVhYcFI3ZWtBTUFqSlREVUUyQTJhM1FzcmJOZ2Jrb3lqZ2RMNHFxTXcydVJEZFY1UTRMUjVJRXNKbGJLYUd6dDFMcjdCekU2T0FsaU9yc2ZKVDdYRi1hMA?oc=5" target="_blank" class="font-medium hover:text-indigo-600">ラトニック米商務長官、17日に上院で輸出管理疑惑について証言</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-03</span>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tZmNmbk9iREhaTm9OTjU4U1hOdFBWbWp5bWt4cmRHVkM5Vzd0c2pRU1FxeHVheXpibU4yUi10TWZiY0JOM1FvMUFWTDA2MjhKQlJrUWVZZjU?oc=5" target="_blank" class="font-medium hover:text-indigo-600">米議会、大統領の半導体輸出管理権限を剥奪する動き</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-01</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Congress Moves to Strip White House of Chip Export Control Authority</p>
+      </li>
+    </ul>
+  </div>
+</section>
 
-  <footer class="mt-8 pb-10 text-center text-xs" style="color: var(--muted)">
-    安全保障・輸出管理ニュース　週刊レポート ／ 対象期間 2026年11月23日〜11月29日 ／ 作成日 2026年11月30日
-  </footer>
-</div>
+<!-- CLUSTER 2 -->
+<section id="c2" class="card p-8">
+  <div class="flex items-start justify-between gap-4 flex-wrap">
+    <div>
+      <p class="text-xs font-bold text-indigo-600 tracking-widest">CLUSTER 02</p>
+      <h2 class="text-xl font-bold mt-1">米BIS新規則（遠隔アクセス・クラウド・GPU追跡）と東南アジアへの影響</h2>
+    </div>
+    <span class="inline-flex items-center rounded-full bg-indigo-50 text-indigo-700 px-3 py-1 text-xs font-bold">個別ニュース 5件</span>
+  </div>
+  <div class="mt-5">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">概要</h3>
+    <p class="text-[15px] leading-relaxed text-slate-700">米商務省産業安全保障局（BIS）は、遠隔アクセスやクラウド経由の利用を規制する新ルールを公表しました。海外の計算資源のリースを対象とし、1,200万の閾値を設けています。海外クラウド事業者にはGPU所在確認が求められます。これを受け、東南アジアのデータセンター整備やAIインフラへの融資が停滞しているとの報道が相次いでいます。マレーシアは米国に輸入業者リストの提供を求めました。</p>
+  </div>
+  <div class="mt-4 rounded-xl bg-slate-50 p-4">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">主要な動向・ハイライト</h3>
+    <ul class="list-disc pl-5 text-sm space-y-1 text-slate-700">
+      <li>規制対象が「物の輸出」から「遠隔利用・リース」へ広がっています。</li>
+      <li>東南アジアのデータセンター計画と融資に具体的な影響が出ています。</li>
+      <li>米国は対中迂回ルールも強化しています。</li>
+    </ul>
+  </div>
+  <div class="mt-6">
+    <h3 class="text-sm font-bold text-slate-500 mb-3">個別ニュース一覧</h3>
+    <ul class="divide-y divide-slate-200">
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9BTXRvYlg2Sjh1NHNwZ0k1R2xjMmhSc0VReTlaSm1qTTJVd1haR2FFUXRibkthZEY2X2poRWNIaHNmWkxjU2Vlelp5UVlHaUtyZzBPa0tlZUE5ckwzeVpQMkpFY2lZeGpaVzlyYW03M0F0OUla?oc=5" target="_blank" class="font-medium hover:text-indigo-600">米BIS新規、海外算力リースを標的 1,200万の閾値が台湾メーカーのサプライチェーン地図を揺さぶる</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-03</span>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWU82RUdmM0NtREZSNUd6R1pqYzU3RTBwS1JobjNsWERPazZOaTdpVFlYa2p5Q28zdnNOSldReG14MHU1MGU3bHc1SUM2NFN6eWdFRFB5ZUx5akRfdlJsNnZNc3lHcjlwVUFHcm1Cbl85aFdoZC16Um10YzdsbERFVFp5NUVkYU1DSzlwYUkzb2o1c1Mwc3hXbklIdXEwQmtOeG1TR1B2aGo4eXFZMHBMOVFZeEhTcWFfUHhiX2huN2JuQVhmZmNONXNIVTJLUW5HaHl4UVVDWUZ0NDBpWDloOEhXdVBHeXRELUdpaEl0U3hDWlA3?oc=5" target="_blank" class="font-medium hover:text-indigo-600">米国が遠隔アクセスと迂回リスクに対応し、先端計算の輸出管理を拡大</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-04</span>
+        <p class="text-xs text-slate-400 mt-1">原題：US expands advanced computing export controls to address remote access and diversion risks</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1RFdTFKZ1lOYzIxV0FCOGEwUTM4Q2tUQ2dtbk9MVjk3R0FpeDd1ZVlORkswQi1IbWJpUjRWbTdHSmRoZ2hRcWlsT2paQzlRRjhYQ1FkQXJhZm9UQ2ctT3o4bmk0dGQ4WmdfMk5jRG5OSXlGTWFiYWR5VFVTMV9qRW5FZHI3MjAzcGtQQUs5a2tpM1RNTWRRYnZMSXlhdXQ2NmdlLWVuRGI5djg5Tm9oZEwyblV3anRxeGdPWg?oc=5" target="_blank" class="font-medium hover:text-indigo-600">新BIS規則が第三国経由で中国に流れるAIチップを標的に</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-04</span>
+        <p class="text-xs text-slate-400 mt-1">原題：New BIS rule targets AI chips flowing to China through third countries</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9qSGY0N1gwbVV2cnZHQnJGZkFOZUFaOHNURC03cGRjZEpnSmpRTjRXRjVXcER3ZTRjVkk5Y2JHdDIxeDU3TE4xbEc3cVl3Yl9BejBHMXBkeERGRjF0MFdiand4V0lqcjRJVFYwWQ?oc=5" target="_blank" class="font-medium hover:text-indigo-600">東南アジア、半導体規制でデータ拠点整備に試練 米中との距離感探る</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOTGcyMjA2aUFMMDFpMXVoVkNraHZCQkpaNGRVOGNyVWRyUnVxQjhtMWlmcGNYVXpZQzZMeDM2V0xZQ0NPYUVNSTV5UWpMdVR4U0otZjhqQ3Rvb253cDFCeEwzLU5tSUc2eGJ0WTZiMmhnRk82dmdYeGx2bVpjd3RNN2pRUzJMU0c3eXVtUXlHTHRuTi0tdVdNWDBjX0N5Zw?oc=5" target="_blank" class="font-medium hover:text-indigo-600">マレーシア通商相、輸出管理執行のため米国にNvidia AIチップ輸入業者リストを要請</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-02</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Malaysia Trade Minister Asks US for List of Nvidia AI Chip Importers to Enforce Export Controls</p>
+      </li>
+    </ul>
+  </div>
+</section>
 
-</body></html>
+<!-- CLUSTER 3 -->
+<section id="c3" class="card p-8">
+  <div class="flex items-start justify-between gap-4 flex-wrap">
+    <div>
+      <p class="text-xs font-bold text-indigo-600 tracking-widest">CLUSTER 03</p>
+      <h2 class="text-xl font-bold mt-1">中国の輸出管理強化（ロボット・両用品目・AI等の新規対象）</h2>
+    </div>
+    <span class="inline-flex items-center rounded-full bg-indigo-50 text-indigo-700 px-3 py-1 text-xs font-bold">個別ニュース 5件</span>
+  </div>
+  <div class="mt-5">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">概要</h3>
+    <p class="text-[15px] leading-relaxed text-slate-700">中国商務省は、脚式ロボット（犬型）や人型ロボットを含む一部の高性能ロボットを輸出管理の対象に加えました。12月29日から許可申請が義務付けられます。併せて、AI・バイオ・太陽光関連技術など約40品目の輸出管理拡大を提案しています。両用品目の調査・執行弁法案も公表されました。ロボット関連株は下落し、対米の技術摩擦が一段と強まっています。</p>
+  </div>
+  <div class="mt-4 rounded-xl bg-slate-50 p-4">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">主要な動向・ハイライト</h3>
+    <ul class="list-disc pl-5 text-sm space-y-1 text-slate-700">
+      <li>規制対象が軍民両用のロボットからソフトウェア・部品へ広がっています。</li>
+      <li>中国側は輸出管理を「鉄のカーテン」と批判する米国の動きに対抗する姿勢を示しています。</li>
+      <li>日本企業にとっても、調達や輸出の前に確認すべき項目が増えています。</li>
+    </ul>
+  </div>
+  <div class="mt-6">
+    <h3 class="text-sm font-bold text-slate-500 mb-3">個別ニュース一覧</h3>
+    <ul class="divide-y divide-slate-200">
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNcDZQMUpRSF84dl96QmNDTXZ3WHpseTBwUXBFazhaX3N3eVFUR24yZVUyeW5FVDRfNVBfZVFubEpMbEJzdVV1elBJQ0FDYjZ1Wlc1bE9rbGNXQWRyLVlLU1E0cS1zNEdTZldjb3hNN04zWEZuWnZCcVhxYzhBUHNFNDRYWmFmLUlYb2RlU0Z3?oc=5" target="_blank" class="font-medium hover:text-indigo-600">中国、時速約19キロで走る犬型ロボットに輸出規制、軍事転用を懸念</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-04</span>
+        <p class="text-xs text-slate-400 mt-1">原題：China tightens export controls over robot dogs that can run 12 mph, cites military concerns</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOVmxvZHdWVnNidjdDbTZnZ3gxRG9NcUllMzRSRVFYZmtWRk9TcVlTOF9wdHNVTFJYajJKN0w4LThKZ252TjNzX2dMMjh5VmRJYTFuT2p2d09vWnVDQ1pLbm1KdEpyUV9DcS1CbjNLTTlzTmRIVW41SkxraW90NlJodTV4RnVsU2VkSVNWZVY2bHdHMElsb2RLMk9pWXV1R2xIcUpfajZvMkE4am4tVEZXNDRLYTg3UjVkal9PTQ?oc=5" target="_blank" class="font-medium hover:text-indigo-600">中国、人型等のロボット・部品・ソフトウェアに輸出管理を導入</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-04</span>
+        <p class="text-xs text-slate-400 mt-1">原題：China Imposes Export Controls on Humanoid and Other Robots, Components and Software</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWVdFRXZITnh0ZjlNbFFHN2s1VU56Qm14bGl0RVMycS1wQ0M5UTFORDY4c3FEQ1V3Ums3OWFmTmRiajZpUG8xMHRRX2l0R19sQ0xBUHNRUHRRMXZxcm5obU56UE80dzRiaUY0Z1haeTRtamtNZ2htRHZSWUtPZTJLOU9DUnF6dWFlY0hsX2drMUJJZWUtV2d1TlRQaS1wcmEteEpCNmZUN1dMbW93MXJEdHBaTUJkQzl5TTJDQ1J2YWNaMmJBanItX01HTkNQd0VobHBUM2lqTmN2bjRmSUE?oc=5" target="_blank" class="font-medium hover:text-indigo-600">中国、AI・バイオ・太陽光PV技術の輸出管理拡大を提案</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-03</span>
+        <p class="text-xs text-slate-400 mt-1">原題：China Proposes Expanded Export Controls On AI, Biomedicine And Solar PV Technologies</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTlPS0JLcnNOVnVHSVpSTHlWLXlDYmNxV180VGxXcDZYbDNQSzd5SWw0MFRWNzJDWG1jRlJjRWI3bjAteG5fOEY3SnNDaDJFLVJzeXZSaVFGd2FhMHhKNHNvX1MycFRUTWkySzRCaWlxUEUtVEhvSkZ2c3BnSDliRm1VZ2pQWVVEMWVpNTFTU3hDR2FEQWc?oc=5" target="_blank" class="font-medium hover:text-indigo-600">中国、輸出管理による技術の「鉄のカーテン」に警告</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+        <p class="text-xs text-slate-400 mt-1">原題：China warns against tech 'iron curtain' of export controls</p>
+      </li>
+      <li class="py-3">
+        <a href="https://www.jetro.go.jp/biznews/2026/11/92c8066787f3657e.html" target="_blank" class="font-medium hover:text-indigo-600">中国商務部、両用品目の輸出管理に関する調査・執行弁法案を発表、意見募集を開始</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-01 ／ JETRO</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- CLUSTER 4 -->
+<section id="c4" class="card p-8">
+  <div class="flex items-start justify-between gap-4 flex-wrap">
+    <div>
+      <p class="text-xs font-bold text-indigo-600 tracking-widest">CLUSTER 04</p>
+      <h2 class="text-xl font-bold mt-1">対ロシア制裁（シャドーフリート・EU・英仏・Starlink類似網）</h2>
+    </div>
+    <span class="inline-flex items-center rounded-full bg-indigo-50 text-indigo-700 px-3 py-1 text-xs font-bold">個別ニュース 5件</span>
+  </div>
+  <div class="mt-5">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">概要</h3>
+    <p class="text-[15px] leading-relaxed text-slate-700">欧州を中心に、ロシアの「シャドーフリート（影の船団）」への取り締まりが強化されています。フランス主導の閣僚会合で、臨検の強化とEUの新制裁が打ち出されました。英国はロシアのStarlink類似の衛星網の開発企業を制裁対象にしています。米上院ではロシア制裁法案が大差で前進しました。一方、ウクライナ和平案には制裁緩和の道筋も含まれているとの報道があり、今後の方向性は不透明です。</p>
+  </div>
+  <div class="mt-4 rounded-xl bg-slate-50 p-4">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">主要な動向・ハイライト</h3>
+    <ul class="list-disc pl-5 text-sm space-y-1 text-slate-700">
+      <li>海上での臨検と船舶への制裁が中心的な手段になっています。</li>
+      <li>制裁下でもNvidia製品がロシア企業に流入しているとの調査報道があります。</li>
+      <li>制裁緩和を含む和平案との関係が今後の焦点です。</li>
+    </ul>
+  </div>
+  <div class="mt-6">
+    <h3 class="text-sm font-bold text-slate-500 mb-3">個別ニュース一覧</h3>
+    <ul class="divide-y divide-slate-200">
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPQTJhU2xpYnRkUmFLdHV3b2ZlZXN6TDc5R0lMd0pMXzNxRkQwcS1Tc01RUFFHclB2Y3RZckRqUjNDVzZMcUJTbnZOYkRwUXdLMUZ5MDZMODFFcmdWNFRra2VDUGIzX2tuNVNtbXg5Zzd4NzBsamRZSmpLbzRMbklfdnhqaE1Pdk1pMnc?oc=5" target="_blank" class="font-medium hover:text-indigo-600">パリ、シャドーフリート網へのより広範な制裁を提唱</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-06</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Paris talks back wider sanctions on Russia’s shadow fleet network</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQRGZSQUlhVjUwSjRPMzhzb2VvQkI1X21jcXFERDVxMGc1bWNPNDJvc1lCTUxKTFJmWGJpTUZ2c05Kd3ZjdTloR3pPX25JZnJtNk5UNEZtaURTYjZrSGhTWElDdnJuRHBfTndTc2xYcHUyUHp3M2ZxNWRaWTNJVmptR0dR?oc=5" target="_blank" class="font-medium hover:text-indigo-600">仏英など、タンカーの臨検強化とEUの新制裁を表明</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-06</span>
+        <p class="text-xs text-slate-400 mt-1">原題：France, UK and Allies Pledge Tougher Tanker Boardings and New EU Sanctions on Russia's Shadow Fleet</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ0Qzb2FsTnJsdjlhblQ0YkdTNklpQVR1ZDFseGlwSVlzTWdGbEFtTHdPSVhMdzBXSEVSbnlhY2xvU253cURGRjNGZ3ZudU5SaGVBYS1FVXozQjRoamh3WThheUk2cFBuV0ZKamVqTjgwZmppUGtOaW9makNIcXZnVU5tRUM0ZkE2M1FINmhpNzZOaGVOZ0pmbGgtLVBadnBXdnF5ZGREUHYzOUt3TERKSml2OFVkaFUxSWQxUFFxVk5lRjV4cFpBa2YybkNXeUpmQmRWbEgxT1lDeGZBVkJj?oc=5" target="_blank" class="font-medium hover:text-indigo-600">制裁下でもロシア企業が1億800万ドル相当のNvidia製品を入手、調査で判明</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-06</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Russian Companies Obtain $108 Million in Nvidia Products Despite Western Sanctions, Investigation Finds</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOY201cHExVEdiSzNVUkNQZ2cydldwMkhLeEllZFVEelRtMVQzMGdxZHk4Z041YklkcW0wY2tscXFTaFpBUnRENHJnekJjU3JfTHU2RnFaMnA4SjBsVWRwTGk1ZVVWV1BVWWl5dHptaFNYdThJUEFaYWk2MUUzeVRsa1RKdHBManRzNHR5eEJWa2d6cjBfSW1kX2hBeTIwUdIBowFBVV95cUxNYndwVEREWVpyY3dxenJmS3JtUXFjbUkwYVoyNEZ0NE43NHN2SFh3THpneC1peF9MUzJsamhaRVU3M2R0b2JvaDI0ZElSTHl3NDU0aWgzM3g1ZDBoOXpLSFdjSmZLREtBVXVsYThQbkUwOThxd1pLUXhhaTBsTDl0c0FyemhVWjFuZ3pfOV9vTkFjVk5pdlhnbjE0M2s4VUtMTk1v?oc=5" target="_blank" class="font-medium hover:text-indigo-600">上院、グラハム議員の名を冠したロシア制裁法案を大差で前進</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-06</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Senate overwhelmingly advances Russia sanctions bill named after Sen. Lindsey Graham</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJjenB2YjNCazc3S09zMThIYkhmZTFIUGFjUDNfT2JZcFRaanJzR19YVFY0aVlJeFJ0ejlERmlYZ2txdHVWem5mNXQwaU50NEFZTFlkNG1HM2lNMzJXUTVTQU0xYmZHMzhsRDlUWmt3YnZRM2VIWmRTdHN2eXZBcVBtb1diM3o0Q013VWRpTQ?oc=5" target="_blank" class="font-medium hover:text-indigo-600">ウクライナ和平案に対ロシア制裁緩和の道筋</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-06</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Ukraine peace talks plan includes path to ease sanctions on Russia</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- CLUSTER 5 -->
+<section id="c5" class="card p-8">
+  <div class="flex items-start justify-between gap-4 flex-wrap">
+    <div>
+      <p class="text-xs font-bold text-indigo-600 tracking-widest">CLUSTER 05</p>
+      <h2 class="text-xl font-bold mt-1">対イラン制裁（米財務省・銀行・イラン側の反発）</h2>
+    </div>
+    <span class="inline-flex items-center rounded-full bg-indigo-50 text-indigo-700 px-3 py-1 text-xs font-bold">個別ニュース 5件</span>
+  </div>
+  <div class="mt-5">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">概要</h3>
+    <p class="text-[15px] leading-relaxed text-slate-700">米財務省は「100日間」の制裁キャンペーンで、イランの石油取引が止まり通貨が急落したと発表しました。制裁はパキスタン大手銀行UBLのUAE支店など第三国の金融機関にも及んでいます。英国内のイラン系銀行Bank Sepahの現地法人は、制裁を受けて事業停止・破綻手続きに入りました。イラン側は一方的制裁の違法性を訴え、対話の用意と制裁緩和を同時に求めています。</p>
+  </div>
+  <div class="mt-4 rounded-xl bg-slate-50 p-4">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">主要な動向・ハイライト</h3>
+    <ul class="list-disc pl-5 text-sm space-y-1 text-slate-700">
+      <li>制裁の対象が第三国の金融機関・代理店へ広がっています。</li>
+      <li>英国のイラン系銀行の破綻は、欧州金融機関への波及を示す事例です。</li>
+      <li>イラン側は「対話」を示しつつ制裁緩和を要求しており、交渉の行方が注目されます。</li>
+    </ul>
+  </div>
+  <div class="mt-6">
+    <h3 class="text-sm font-bold text-slate-500 mb-3">個別ニュース一覧</h3>
+    <ul class="divide-y divide-slate-200">
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVU5cnZpbmM4VjZRTEJRckZKZjhZa25KSzhiU1UwVEhJRXBTV1BQYXRCQnpRU3VuMkR2emJJbDRIWFN5eDc2cndFakZQenVhMHFaRjBzNXJWOUptZkpkbjl2NGpveHBLVm0yM3k4cURaeVR0blpnOFVCT1hTeEM2UUVlOEFkeFBTQmlJZzZR?oc=5" target="_blank" class="font-medium hover:text-indigo-600">イラン、米国との「対話の用意」を表明し地域的な制裁緩和を要求</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Iran says ‘ready for dialogue’ with US, seeks regional relief from sanctions</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE9MU25sOWNTd0Fqa3J1SHZpNV8zVUNHTWpCQWFTMURFcTVCM3JpQ2lldTd3T2JfOFViaDZ1dExyQm5TRzMzaTdpelBCWFB2V2lfQ0lCWlZvNnJoVEJta1ZTTTRXb2dseDMzU2lqYUpLOV90RWtxSDN1RUk5aw?oc=5" target="_blank" class="font-medium hover:text-indigo-600">英国のイラン系銀行Bank Sepahが制裁を受けて破綻</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+        <p class="text-xs text-slate-400 mt-1">原題：UPDATES: US War on Iran, Day 281 — Amid Sanctions, Iran’s Bank Sepah Collapses In UK</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NQOTl3bVVvcDg3RWs1ak5UdUtSTHFWTFRFRUdJbVZ5YUYyT1Ewb29xNGRvbXpLeG9FXzA0dzNXSWo5MVRqb09wSTNfS2FtQzI4d2hRaEZmU2lkZzFMeTB4RXFxd1BrODZQTmNPUnZFSGZPbmRybkVYV2h0YnJwaWc2TmF1dmFzZ0gzRHFyYU0yY1daSmpxLTM2STU4NWo0VFBLZGVzWHFwdFJOckE?oc=5" target="_blank" class="font-medium hover:text-indigo-600">米財務省、100日間の制裁でイラン石油取引が停止し通貨が暴落と発表</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-03</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Treasury says 100-day sanctions campaign has halted Iran’s oil trade, crashed currency</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBfaWdyUFlGVzNtZHhmM3N3Tm5OdjJNT2RqVmN6dzJZenphQ2YwMkdEM2t2VnBXQ1VmV1l2Y08tZmFFX01vRFI3Ri03eTl3dlpuVU1Qd1RscFNVNUNuWXI0X0NyeVFzTkF1NzM0eTlUQUJtQ0lmNWc?oc=5" target="_blank" class="font-medium hover:text-indigo-600">米財務省、イラン制裁回避を助けたとしてパキスタン大手銀行のUAE支店を制裁</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-03</span>
+        <p class="text-xs text-slate-400 mt-1">原題：U.S. Treasury Sanctions UAE Branch of Major Pakistani Bank, Alleging It Helped Iran Evade Sanctions</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VmNKZDRRZFhLMFBvV1lYSXNfZkZTUEVYSGFvako0UE5pRGtsS1N4T2ZwR3ZRbzNfNlo0TXhFQVd3Sk5Cdks5MFhaalNXX09lMV9LQzRDb3dZd0RkZVFv?oc=5" target="_blank" class="font-medium hover:text-indigo-600">米財務省、UBLのUAE支店の遮断に動く</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-02</span>
+        <p class="text-xs text-slate-400 mt-1">原題：US Treasury moves to block UAE branches of Pakistan's UBL over Iran transactions</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- CLUSTER 6 -->
+<section id="c6" class="card p-8">
+  <div class="flex items-start justify-between gap-4 flex-wrap">
+    <div>
+      <p class="text-xs font-bold text-indigo-600 tracking-widest">CLUSTER 06</p>
+      <h2 class="text-xl font-bold mt-1">日本の経済安全保障（政策・外為法審査・M&amp;A）</h2>
+    </div>
+    <span class="inline-flex items-center rounded-full bg-indigo-50 text-indigo-700 px-3 py-1 text-xs font-bold">個別ニュース 5件</span>
+  </div>
+  <div class="mt-5">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">概要</h3>
+    <p class="text-[15px] leading-relaxed text-slate-700">日本では経済安保の政策と個別案件の両方が動いています。政府は日銀のETF売却益を経済安保関連の特別会計の財源に充てる方針を示しました。外為法に基づく審査で、牧野フライスのTOBが中止となり、芝浦電子のTOBも審査を経て上場廃止になりました。MBKによるアルテミラ買収は承認されましたが、審査基準の不透明さが指摘されています。経済安保担当の小野田大臣は、中小企業の支援や法改正も含めた対応を進めています。</p>
+  </div>
+  <div class="mt-4 rounded-xl bg-slate-50 p-4">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">主要な動向・ハイライト</h3>
+    <ul class="list-disc pl-5 text-sm space-y-1 text-slate-700">
+      <li>外為法審査が上場企業のM&amp;Aに直接影響しています。</li>
+      <li>審査基準の透明性が依然として課題とされています。</li>
+      <li>財源や人材など、政策の実行面の議論が進んでいます。</li>
+    </ul>
+  </div>
+  <div class="mt-6">
+    <h3 class="text-sm font-bold text-slate-500 mb-3">個別ニュース一覧</h3>
+    <ul class="divide-y divide-slate-200">
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQWnlMZ01JcDVqRG5HSWx4U0IxTzI2ak54Y0FHRVpBd0xSaDc1d1pHeHhDQUlWTmxKQlRvTjJnaEFvLVBMUW9xdUZwTGp1R1JBdVFpeXJhczhrRzFpYzE2SnZkWWxCTndDSVRDZ2FYRmd5cGwxeUNzWUZnczRhRkVrVlZOUEUyb3M?oc=5" target="_blank" class="font-medium hover:text-indigo-600">高市首相、日銀ETF売却益は経済安保特会の財源に-つなぎ国債の裏付け</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SclNQWGM5dVNmajNYRkdFQXJjTkNya19jTXJ5UGUxaDFRNnFfazFHUVFGRTJRdkljbEpYeS14UG9QQ3JwWVhpdU1BQ3lxWlZzWUFmckctM3UxU00?oc=5" target="_blank" class="font-medium hover:text-indigo-600">小野田経済安保大臣 閣議後会見「ここはご要望をうかがう場所ではない」</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-04</span>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE9adV9jN3k0RjhzWS1VVUY5b3lvZW9qY0RvSGp1NHdYazFfMUxLaTZPclVaVWVnanBCa1VPbGZPZTNNMWphOXZnanBFQmFVRXhRelBGZTFBYzhuYVlDazVXbDVRMHNhdE1ZMlpZMXpCcks5RUNWVFJN?oc=5" target="_blank" class="font-medium hover:text-indigo-600">牧野フライスのTOBはニデック撤回とMBK中止。外為法勧告で上場維持</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-02</span>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5" target="_blank" class="font-medium hover:text-indigo-600">日本政府、MBKのアルテミラ買収を承認…経済安保審査基準は依然不透明</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-06</span>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1MHRBMS0xSVE5VzJUOG5hTy0xdGsxVWpVVnQ3MXRDMjlPbmlRendvMmsydWVKUlNHSnR3X2RocWNnWTJyMUVoUUJZYnFIRm03MVlxdXl3?oc=5" target="_blank" class="font-medium hover:text-indigo-600">三井化学のJSR買収は、なぜ経済安全保障において重要なのか</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- CLUSTER 7 -->
+<section id="c7" class="card p-8">
+  <div class="flex items-start justify-between gap-4 flex-wrap">
+    <div>
+      <p class="text-xs font-bold text-indigo-600 tracking-widest">CLUSTER 07</p>
+      <h2 class="text-xl font-bold mt-1">同盟・パートナー国との連携と対米摩擦</h2>
+    </div>
+    <span class="inline-flex items-center rounded-full bg-indigo-50 text-indigo-700 px-3 py-1 text-xs font-bold">個別ニュース 5件</span>
+  </div>
+  <div class="mt-5">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">概要</h3>
+    <p class="text-[15px] leading-relaxed text-slate-700">日米、日印、米・インド（Pax Silica）などで、経済安保とサプライチェーン分野の協力が進んでいます。一方で、米議会の輸出管理法案に対して、オランダのスホーフ首相が「極めて不適切」と批判し、EUも米国に法案を控えるよう求めました。同盟国の間で、対中規制の範囲と国内産業への影響をめぐる温度差が表面化しています。</p>
+  </div>
+  <div class="mt-4 rounded-xl bg-slate-50 p-4">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">主要な動向・ハイライト</h3>
+    <ul class="list-disc pl-5 text-sm space-y-1 text-slate-700">
+      <li>日米・日印は対中連携と供給網の強靭化を確認しています。</li>
+      <li>米国の単独の規制強化には、オランダやEUが反発しています。</li>
+      <li>インドはPax Silicaでサプライチェーン関連の議長国となる見通しです。</li>
+    </ul>
+  </div>
+  <div class="mt-6">
+    <h3 class="text-sm font-bold text-slate-500 mb-3">個別ニュース一覧</h3>
+    <ul class="divide-y divide-slate-200">
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0JuUkRtaG52MGZ1WlA3Smx3T003U3hPaDJkbVk4VGE2Tl9Ic2JmN0FRVTdTSEM5cVVoSUZBSk1QdzVGT1FSdzFiRlNzUnB1bXNMa3gxTUUwR2l4X0t3RzlkMnV3NnhFeGxUbTBqQmlLbFViTF9MTENmZVhFVjNFQnJjYUlkNG5Cb3hXRC04U01KOGlXR1JRNGpEUVYwd1JFakdiRlIxRlA0N3hPbDFWWGZSMkI?oc=5" target="_blank" class="font-medium hover:text-indigo-600">オランダ首相、米国の半導体輸出規制法案を「極めて不適切」と批判</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+        <p class="text-xs text-slate-400 mt-1">原題：‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE8ybzI5YW9KcjMwTEhFUzd1WHg2aGZ3S0VRVEJUX0VJNEJJX0ktN1RlOHhVbVRoaUNiN0ZTWEcwT25JbXhvd1VpT3BYLVA5dHhHZ2M1MDJuU25fay1GRlNZX011alZDZzJSN2g4?oc=5" target="_blank" class="font-medium hover:text-indigo-600">日米、経済安保で対中連携 同盟の抑止力強化確認</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPbm80QzJEZlhNVG94eDBvMXZMQ2Y3LVVNNWhjb0dnN1pOTWZIVjhtWWlTV1VEOTZZeGhqSjFqUklFZC12Um9zeFJwS1lhQ1pFd3FZUVBmaWVBTmxxR01rdElGNld1T01GRjRSb2FfcHFSekFjSUtSXy1iY0haMUJPMEJlMEFyVVFfS190a1UwTmRzcFNLMTFSckY1WTg2dXU4WVE0TzFlRHJLaUFiZDVWaEdYVVNqVzZCUXc?oc=5" target="_blank" class="font-medium hover:text-indigo-600">日印、第2回経済安保対話をサプライチェーン強靭化に焦点を当てて開催</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+        <p class="text-xs text-slate-400 mt-1">原題：India and Japan hold second Economic Security Dialogue with focus on resilient supply chains</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc1lnaG1KODl3LVByQlBWXzFjS2pqak81Wm5OTUhFVTE1dWJsbEFZVWNuNUdiVlBOVGEtNUhVMXk2cEYwRFFpVEdDbFdHWVpTTEF4SDg0cVd4RFdHd2FRaG5qa0I2WEt2SVJuZGpvenMxcHgyQkRPQzdTM0tDOTQzQ0lKaG5xdU82ZE9RZTdiVGNCX01NRTdTcFByNFpPanJTZHY4Slc4elFOUFk?oc=5" target="_blank" class="font-medium hover:text-indigo-600">インド、米主導のPax Silicaに正式参加へ</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-03</span>
+        <p class="text-xs text-slate-400 mt-1">原題：India to formally join US led effort on AI, supply chain security-Pax Silica today</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmZvZTFtNkw4SXNxVmlDMjNjaGJVS1dLSnU2NnBlWVZDWVZPVXNsbUQwV0lMODJhajdGR1dfUVJnYVF6b1JtSWlXTkpZYnIwSjJZb0xBMlRTcGw5Vy1tTjB2RTdFX291TjFxdW5MLTFKejlKZGNXWWUyQmVaTjhTM3FLUk5rQVY2M2VaRlZ0YjF1UUtNWW95WWgyZmxSMVlkTkE?oc=5" target="_blank" class="font-medium hover:text-indigo-600">EUもオランダに続き、米国に輸出管理法を課さないよう要請</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-01</span>
+        <p class="text-xs text-slate-400 mt-1">原題：EU joins Dutch in urging US not to impose export controls law</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- CLUSTER 8 -->
+<section id="c8" class="card p-8">
+  <div class="flex items-start justify-between gap-4 flex-wrap">
+    <div>
+      <p class="text-xs font-bold text-indigo-600 tracking-widest">CLUSTER 08</p>
+      <h2 class="text-xl font-bold mt-1">国際刑事裁判所（ICC）への米国制裁</h2>
+    </div>
+    <span class="inline-flex items-center rounded-full bg-indigo-50 text-indigo-700 px-3 py-1 text-xs font-bold">個別ニュース 5件</span>
+  </div>
+  <div class="mt-5">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">概要</h3>
+    <p class="text-[15px] leading-relaxed text-slate-700">米国はICCに対する制裁を進めており、ICCの運営資金が圧迫される懸念が高まっています。EU委員会は、ICCを守るための複数のシナリオを準備しています。加盟国は対応を協議し、EU域内では資金面からの保護策も議論されています。ICCの新判事選出も制裁の影を受けており、国際司法の独立性をめぐる緊張が続いています。</p>
+  </div>
+  <div class="mt-4 rounded-xl bg-slate-50 p-4">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">主要な動向・ハイライト</h3>
+    <ul class="list-disc pl-5 text-sm space-y-1 text-slate-700">
+      <li>制裁は個人だけでなく機関全体に及ぶ可能性が示されています。</li>
+      <li>EUは資金面の保護策を含む対応策を検討しています。</li>
+    </ul>
+  </div>
+  <div class="mt-6">
+    <h3 class="text-sm font-bold text-slate-500 mb-3">個別ニュース一覧</h3>
+    <ul class="divide-y divide-slate-200">
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNQk1oMWlGRDdtc3F5THFyOU9Wckx6bFl0TEEyVWJwdHkzZ2g0dms5a2V6TGphVnVrcG9Dd0RFeWlGUF9XU0NDNzROT2xaS0Jwc1l4UjNGRzdkeHBOM092RFR0X3M5eG5jc3NNVUhHeEg4MF9SRS1JSFY5MFB4a1lacG9FZlI2di1CamNLWHhjbHExQ19NV1Q4bjBpOC1wdnJCRHlzXy14OUo4MmIxTElzatIBwAFBVV95cUxPa1YxU2EwUDJkSTZFMlVlS2VNWnh4T1QyMFoxdXdDWldpZWtsOU9xRUtpWElmRVc5U1BqeW1sOEl4ZGdQVEhXR1BDYXVEbnMwWnhlQzZZRkZ5bVp4clZOODJtTnkzNUl6SGZISkFuY25IU2N4WXdNMGd3Q2ZwQ1BfZmhHMkY1OWZqSEs0VWRTU28zZ3V0N0ZSamJsUUZjbkJwOE80ZVp1YktPeVNzY0xRN1QtaU4xSVRYOHRvV1I3SUU?oc=5" target="_blank" class="font-medium hover:text-indigo-600">EU委員会、米制裁下でICCを守る全シナリオを準備</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+        <p class="text-xs text-slate-400 mt-1">原題：EU Commission Prepares for All Scenarios to Protect ICC Amid US Sanctions</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbTNGLUk0dWNNcWtTamRqV3JGSmRFMllTRDlVOVJ1bzVtWXhaWC1EbUJmQlE5NlZlMEFNdVExS0hfc0tScXJNNTc2STVlZmEtMjZEZk9ZZ2ZJcmVONXBaazlTR3JWX0NQYU5ZNy03cG1PaEVNYV81VnNxblJvOGJfNUxUVlUzZ2REbmhZZ0RiZHFfWkdONFFGLVJVSU5JeTU4LVF2SEZSQWpjQQ?oc=5" target="_blank" class="font-medium hover:text-indigo-600">米制裁下でICCを「資金的な締め付け」から守るようEUに要請</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-02</span>
+        <p class="text-xs text-slate-400 mt-1">原題：EU urged to protect ICC from 'financial strangulation' under US sanctions</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZGJUUTdoY21jVTNJdEZNVTg5Y3Q3eHc3c2VIbndZZlN6WUZQZmtpN2VJdksxSGlmSkd6ellXb2Q4bmg4TDg5VXJjek5jQXJaUWsxTGRpOE8xQ1VXY1dvUy03N0pEZnFva0JKOUxVaVBSRzRDek41Nlp3bnhCMjFmX0JXbkthaGtiX0pHaUh1VXIwWWtzUG5xTkxXYnRvNmp2Tkk5UDdWQ3lYb25iUVhwdEE3Y2VMX1o2VzJpemFzUlRaN0M4MkotWHZCN3oyamFyU1RCeW5ZN21oeGxELUhFX3NYV2dHUQ?oc=5" target="_blank" class="font-medium hover:text-indigo-600">ICC加盟国、米制裁に対抗して結束を模索</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-01</span>
+        <p class="text-xs text-slate-400 mt-1">原題：International Criminal Court member states seek unity to counter US sanctions</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPVU1kTXFwUnBONXVNQks4YnhQZ3lUZWZ0RWN4a0NLSE0wNmtEZi1uaDlaYmRyR1ZGRjdkY1BCbkJneEFHOXNCalpGTGFKMEJNckxtT19UUlZaX003enlCS2JvQXUyX3dhZzJwc3AwMktVYnhWbEdJTm5seXJubE5vanptTFRiZw?oc=5" target="_blank" class="font-medium hover:text-indigo-600">新任ICC判事に米制裁の影</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-03</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Shadow of US sanctions looms over new ICC judges</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4V09hY0FJNm9FSGM0ZnAtSmpTcC1kTTFuQUhWQjBOMDlXQldpUzdKcGxHVURKR0QxM1FDYXp2MjFKUThfTzF3THN5b1V5Y0dLNk4yZ1lB?oc=5" target="_blank" class="font-medium hover:text-indigo-600">米制裁の最中、山内氏がICC判事に選出、3月から就任</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-02</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Yamauchi elected ICC judge amid U.S. sanctions, starts in March</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- CLUSTER 9 -->
+<section id="c9" class="card p-8">
+  <div class="flex items-start justify-between gap-4 flex-wrap">
+    <div>
+      <p class="text-xs font-bold text-indigo-600 tracking-widest">CLUSTER 09</p>
+      <h2 class="text-xl font-bold mt-1">中東・イスラエル関連制裁（英EU・入植者・ガザ支援）</h2>
+    </div>
+    <span class="inline-flex items-center rounded-full bg-indigo-50 text-indigo-700 px-3 py-1 text-xs font-bold">個別ニュース 5件</span>
+  </div>
+  <div class="mt-5">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">概要</h3>
+    <p class="text-[15px] leading-relaxed text-slate-700">英国・EU・イタリア・スウェーデンなどが、西岸地区の入植者暴力や教会襲撃を受けて、入植者や関連団体への制裁を検討・実施しています。英国はイスラエル関係者への制裁を発表し、人権団体はさらに強い措置を求めています。一方で、制裁の効果そのものを疑問視する声や、西岸地区の金融制裁は機能しないとの指摘もあります。</p>
+  </div>
+  <div class="mt-4 rounded-xl bg-slate-50 p-4">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">主要な動向・ハイライト</h3>
+    <ul class="list-disc pl-5 text-sm space-y-1 text-slate-700">
+      <li>制裁の対象は国家ではなく、入植者や資金の流れを担う団体へと絞られています。</li>
+      <li>英国の対応が最も踏み込んでいますが、効果については議論が割れています。</li>
+    </ul>
+  </div>
+  <div class="mt-6">
+    <h3 class="text-sm font-bold text-slate-500 mb-3">個別ニュース一覧</h3>
+    <ul class="divide-y divide-slate-200">
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOdDBpVFNYaE42TVN1WHRwdnlOZTZwOEdPeU8wTm5pREgwX2JmUXRQbHZyV1lhZ0piQW5aMTNrdnJMWnlkWC1aVFhtNGQwMVktQjhuMWlrLWlUVk1DMmVMVTliNnVINnRMS18zS3ZheVB3NGNhZktWQVJkSzk3RXJTUU1WX2xXVjFla3pLRHdrQWpvakZLN2d2T29JTzJQSXhQT25Yc29uT29rRHdFQzJWag?oc=5" target="_blank" class="font-medium hover:text-indigo-600">英国の人権団体、ガザ支援を妨げるイスラエル当局者への制裁を要求</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-04</span>
+        <p class="text-xs text-slate-400 mt-1">原題：UK: Rights Groups Urge Sanctions on Israeli Officials Responsible for Blocking Aid to Gaza</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzZhVEdkU3FCZjF5Vno3bVBBWGxGTVRYUEl1RmVXb1ZLSk1kRGNYM2NweE5TSmU0MFROMUo5T3RhNHg4bXZnMzZ6ZElHYnV1RzNTbFJCRDlLYTcwME95ejdjdFVCUlVDMWZJZy1aT014TkpNVnFKaVBMeDJKaWxQZlJ6cnV3TXBHWTFSX3c0NDl4ZE5NLVF1SWxWeUpHSThmZUluekI1OGNIR2pFdGgzWXVaWQ?oc=5" target="_blank" class="font-medium hover:text-indigo-600">西岸地区入植地への金融制裁は効果がないと英国が警告された</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-03</span>
+        <p class="text-xs text-slate-400 mt-1">原題：UK warned financial sanctions on West Bank settlements will not work</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LbXRyRlNidHhwSEpVVVF6aXNCWHpHSGVVZkprNktyaXl0anZZOXI4ci16d29pMDJLc203Wmk4dFdtcXdiWExRUE5DY3kxVW1faTd0bG5R?oc=5" target="_blank" class="font-medium hover:text-indigo-600">西岸地区の教会襲撃を受け、欧州首脳が入植者への制裁強化を要求</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-02</span>
+        <p class="text-xs text-slate-400 mt-1">原題：European leaders push for tougher settler sanctions after West Bank church attacks</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd1JEWGN5UjJDNnVZS2J6VWhDck9yLWxxM21VVklmanRkTlR0V3lBM1hIYjlFYmk3OVFtUW05UDRzRjNvLUFoMkN5SlVvUjhlVjZpM0FaMGpoaUZfVWo1Y05nalJWM0hYMUQtVF9UdERpMzZfUkprWWRaMS1wVzJzOXE2QWpEa0FzZmZmbEFBdjVCeXJNQUZrTWpFaGREMHlYQ3d3YzV3Tld3bml5Nldoc05OUzE3djBmVGxRWlRyVHA3Y0J0SlZVaXNaQWRpTGpNUGVFZjVwZ1ZJUQ?oc=5" target="_blank" class="font-medium hover:text-indigo-600">英国、慈善団体の閉鎖で入植地の資金源が露呈し、イスラエルに制裁</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-02</span>
+        <p class="text-xs text-slate-400 mt-1">原題：UK hits Israel with sanctions as newly revealed charity closure exposes settlement funding</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSlZNeFJjZkZvTWR1TG1PODZBQW01UldLemNkSFNlVmtSbXNGTUFGaXd6T21FY3Zzb00zbmtveWJuUm1qZHUzMUNKQnZJWU5sRGhScWEzeW9mUjFLV04zaGVFczFkUXE2amtsUFlNR0RiRTZWYVo1aTdjbFVmU1lQTy1oS25TRnY4OXd4YzJTTVd2Z0JacVduS1JhMGhsSGE3RVF5RDVzeFRhMFBVUTNBR29FYjAySkRj?oc=5" target="_blank" class="font-medium hover:text-indigo-600">イタリア外相、入植者暴力を理由にイスラエルへのさらなる制裁の可能性を示唆</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-01</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Italy FM says Israel could face further sanctions over settler violence</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- CLUSTER 10 -->
+<section id="c10" class="card p-8">
+  <div class="flex items-start justify-between gap-4 flex-wrap">
+    <div>
+      <p class="text-xs font-bold text-indigo-600 tracking-widest">CLUSTER 10</p>
+      <h2 class="text-xl font-bold mt-1">その他の制裁動向（キューバ・ベラルーシ・アゼルバイジャン・アルメニア）</h2>
+    </div>
+    <span class="inline-flex items-center rounded-full bg-indigo-50 text-indigo-700 px-3 py-1 text-xs font-bold">個別ニュース 5件</span>
+  </div>
+  <div class="mt-5">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">概要</h3>
+    <p class="text-[15px] leading-relaxed text-slate-700">制裁の動きは地域ごとに分かれています。トランプ政権はアゼルバイジャンへの30年来の制裁を撤廃しました。ベラルーシは政治犯の釈放と引き換えに一部制裁を解除されました。キューバでは制裁が医療や資金面に影響し、企業に支援が必要な状況です。ルカシェンコ氏の孫娘がらみで制裁回避企業が報じられ、アルメニアとイランの関係も米議会で注目されています。</p>
+  </div>
+  <div class="mt-4 rounded-xl bg-slate-50 p-4">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">主要な動向・ハイライト</h3>
+    <ul class="list-disc pl-5 text-sm space-y-1 text-slate-700">
+      <li>制裁の解除が政治的な取引材料として使われる傾向が見られます。</li>
+      <li>制裁回避の手口に関する報道が続いています。</li>
+    </ul>
+  </div>
+  <div class="mt-6">
+    <h3 class="text-sm font-bold text-slate-500 mb-3">個別ニュース一覧</h3>
+    <ul class="divide-y divide-slate-200">
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BZFhiMUxlcHhlZnVSR3VURGw1RG1pcXRnakd3QU5yTjE4eTFGVHRqT05nWUZncEJlSGdiSWhhSm5jNVlLRlRYRUdGQ3FmZzNtLUlndnN4Z0w?oc=5" target="_blank" class="font-medium hover:text-indigo-600">トランプ氏、アゼルバイジャンへの30年来の制裁を恒久的に解除</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-02</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Trump permanently lifts 30-year US sanctions on Azerbaijan</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxNd3d6OGRDTlBHYndKME81ZTBUS041UG54RHdRMXUwRUlWN3l2VE56Wm9fQnd3OHVGdlVtX0xCbVJSRl8zZm5kZktsSm42cUdrZzJpY1VQbmQ5RHBuYnhIRTFQRzA4SDVZdUcwdWhnalJfanVZTUFOaDFSZjhyOXd3TEo1RHE1VmZwNnR4dTZTUXVnZDM3Y0pBZGhkUHBoLWFhdk1DVVF1VDhBX1FvcXhRWk1aMXNXZDBFWVRjMlV5Z0l1Sjl4c29pSVhUVGJ5b2d0WFpCZld4WnEzNUtVcmpmT0dzZ3htN0RndXozX09Sak44R194ZW0xU2pUeHNBZ3FpcFMwUVJoQmVvVDlZM1E?oc=5" target="_blank" class="font-medium hover:text-indigo-600">ベラルーシ、米国の一部制裁解除と引き換えに政治犯25人を釈放</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-04</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Belarus frees 25 prisoners in exchange for the US lifting some sanctions, envoy says</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQWm5QMTd6ck81S0dCaFlRVnZlLUhfMzFYZ0RteXBXU09WSXdUOHpLQTVEVUJZUTVfMnpfR0ozLWxDUWpmU2FselFPVVhZdENHNXBYNWIzZFluTzdORTVnQ2FLak1FbWFoVDhTUTRVSjc1WGxxTEN3WjZIMEpxUTZLVldiX19ib3JmbjNibXhHYzUxQVN2aFpFUDIyVlNrdnJtWnJlSERDdzJiVW9BYVo1ZUpfaWJ6b0RLODEtY2ZlV2dOYXF5Wnc?oc=5" target="_blank" class="font-medium hover:text-indigo-600">シェリット社、キューバ制裁下の存続に向けC$5,000万の支援を確保</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHA3VkZuT0FTalNaZHoyaUhRNFNOTzdkd21EaU9tdDdBLUlvVHpkeUpBQ1BjdHBiU2ZiNjNXRnUzc3ZIN09EeVUwTnFBZHhLQTBRWDZTUmxtTWw2c2tHQjBfUUdHQzU2Z2M2S2JzUmd5dDJtNUhrVngyN25zRE5BckF6MkE0UUV4dWozbzhSMU04UU9WY3ktVzBZOXFUMmM5SURIMQ?oc=5" target="_blank" class="font-medium hover:text-indigo-600">ルカシェンコ氏の孫娘が制裁回避を助ける事業に参加</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-05</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Lukashenka's granddaughter joins business that helps circumvent sanctions</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE9aZWIwYmpTTnI2RU9iUnJ5OTFWUHRENENvdmhteExXOFNkRFN1Qnh3SUJmcDBWRnRncl9RNmFuXzhEa1VFTE54cTBPd0NkdGNrRHNRVnNfOUJtYTdMMFBSdE96eUswZmI3bWc?oc=5" target="_blank" class="font-medium hover:text-indigo-600">米制裁強化の中、アルメニアとイランの関係が米議会で注目</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-04</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Armenia’s ties with Iran draw scrutiny on Capitol Hill amid US sanctions push</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- CLUSTER 11 -->
+<section id="c11" class="card p-8">
+  <div class="flex items-start justify-between gap-4 flex-wrap">
+    <div>
+      <p class="text-xs font-bold text-indigo-600 tracking-widest">CLUSTER 11</p>
+      <h2 class="text-xl font-bold mt-1">サプライチェーン・レジリエンス（一般ビジネス記事）</h2>
+    </div>
+    <span class="inline-flex items-center rounded-full bg-indigo-50 text-indigo-700 px-3 py-1 text-xs font-bold">個別ニュース 2件</span>
+  </div>
+  <div class="mt-5">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">概要</h3>
+    <p class="text-[15px] leading-relaxed text-slate-700">データ中の多くの記事（数十件）は、サプライチェーンの強靭化や調達リスク管理に関する一般的なビジネス記事です。中心となるのは、2027年に向けた混乱リスクの予測と、コストの上昇見通しです。政策的な重要度は他のクラスタに比べて低いものの、制裁や輸出規制が調達計画に与える影響を示す背景情報として参照価値があります。</p>
+  </div>
+  <div class="mt-4 rounded-xl bg-slate-50 p-4">
+    <h3 class="text-sm font-bold text-slate-500 mb-2">主要な動向・ハイライト</h3>
+    <ul class="list-disc pl-5 text-sm space-y-1 text-slate-700">
+      <li>2027年のサプライチェーン混乱リスクが企業向けに多く予測されています。</li>
+      <li>地政学的な規制が「コスト増」の要因として挙げられています。</li>
+    </ul>
+  </div>
+  <div class="mt-6">
+    <h3 class="text-sm font-bold text-slate-500 mb-3">個別ニュース一覧</h3>
+    <ul class="divide-y divide-slate-200">
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1VHSEozZmd2aU5xUWtIbTlWMFo3eHBTcVNGbmw3ZHVaYzFSVUZ4aTNZMlRnMGVvWDNtMXhRYUdaMW9QdVlBQjNFeVR6UGhtZEJXR3JIWjVWNUdRcEYtSWMzSjd2VVV3dGwtWno3R1Job2ZFRE82X05ROVJ6bWJhLWhiOFlrQnVEN0pHWDY3ckc?oc=5" target="_blank" class="font-medium hover:text-indigo-600">2027年第2四半期までにサプライチェーンのコストが6.7%上昇する可能性</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-01</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Supply Chain Costs Could Rise 6.7% by Q2 2027</p>
+      </li>
+      <li class="py-3">
+        <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQUko3Z1hmT2k4cVB5LXZrSXl1LVVJemxiaFRsZy11b3E5SnNJOHREbUk5R0RYOUtobVc5MktPQm5qSG9pZ2NELVBzb1g4TVRuMTBNZ0hNTXI2VkE2THVocENZOU5nM2pKcnZyeDFCNkhEQ0tWemtIRmxaU2VnUmVqb3Z6NWRnUVZPcnpMVlFreG5rZk1w?oc=5" target="_blank" class="font-medium hover:text-indigo-600">マースクが2027年の5つのサプライチェーン混乱要因を特定</a>
+        <span class="ml-2 text-xs text-slate-500">2026-12-03</span>
+        <p class="text-xs text-slate-400 mt-1">原題：Maersk identifies five potential supply chain disruptions for 2027</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- SUPPLEMENT -->
+<section id="extra" class="card p-8">
+  <h2 class="text-xl font-bold flex items-center gap-2"><span class="w-1.5 h-6 bg-amber-500 rounded"></span>補足：クラスタ外の注目ニュース</h2>
+  <p class="text-sm text-slate-500 mt-2">いずれの主要クラスタにも分類しきれなかったものの、重要度が高いと判断した案件です。</p>
+  <ul class="divide-y divide-slate-200 mt-4">
+    <li class="py-3">
+      <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ1VNLWJ5U3VYb0F1N09nOHltcnUtUjIxT2lwczNza1Z6cC01X1Znc3FxUjIyTUtkOTh2YjRYNl9kXzZFSHNOZ3lOOU1zNUxUcWhVVlZOQktPQ3g2UWNQYVdzVzdjVWtZbHloREZWTWpFZTJRNEtUTDNNSQ?oc=5" target="_blank" class="font-medium hover:text-indigo-600">米国、防衛輸出管理（ITAR）の一般ライセンスを導入へ</a>
+      <span class="ml-2 text-xs text-slate-500">2026-12-04</span>
+      <p class="text-xs text-slate-400 mt-1">原題：ITAR general license — US State Department to ease defense export controls（防衛輸出の緩和として、同盟国との連携の文脈で参照）</p>
+    </li>
+    <li class="py-3">
+      <a href="https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc" target="_blank" class="font-medium hover:text-indigo-600">連邦官報：RETN US LLC に関する最終決定（ICTS案件 ICTS-2025-006）</a>
+      <span class="ml-2 text-xs text-slate-500">2026-12-01 ／ Federal Register</span>
+      <p class="text-xs text-slate-400 mt-1">ICT（情報通信技術）サプライチェーンの規制案件です。一次資料として確認する価値があります。</p>
+    </li>
+  </ul>
+</section>
+
+<!-- NOTES -->
+<section id="notes" class="card p-8 bg-slate-50">
+  <h2 class="text-xl font-bold flex items-center gap-2"><span class="w-1.5 h-6 bg-slate-500 rounded"></span>全体の注意事項（注記）</h2>
+  <ul class="list-disc pl-5 mt-4 space-y-2 text-sm leading-relaxed text-slate-600">
+    <li>本レポートは、2026年11月30日〜12月6日に収集されたニュース見出し（総件数795件）をもとに作成しています。掲載の見出しは要約・翻訳を含み、報道内容の正確性は各リンク先の原文でご確認ください。</li>
+    <li>大半の情報源は Google News 経由のリンクです。リンク先が元記事に転送されない場合や、閲覧に制限がかかる場合があります。</li>
+    <li>同一の出来事が複数の媒体で報じられているため、各クラスタでは代表的な記事に絞り、重複を排除しています。</li>
+    <li>「件数」は掲載件数（クラスタ内で内容の異なるニュース、最大10件まで）を示します。掲載していない関連報道も存在します。</li>
+    <li>制裁・輸出規制の内容は今後の改正や解釈の変更で変わり得ます。個別の企業判断・取引判断にあたっては、関係法令の原文、所管官庁の最新公表、専門家の助言を必ずご確認ください。</li>
+    <li>一部の記事は報道ベースであり、政府の正式発表や確定事項ではない場合があります。</li>
+    <li>本レポートは情報提供を目的としており、法的助言や投資助言を構成するものではありません。</li>
+    <li>CSISの組織人事発表、ウェブ上のナビゲーション用ページ、スポーツ大会における制裁等、経済安保と無関係の項目は除外しています。</li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="max-w-5xl mx-auto px-6 pb-10 text-center text-xs text-slate-400">
+  安全保障・輸出管理ニュース 週刊レポート ／ 対象期間：2026年11月30日〜12月6日 ／ 発行：2026年12月7日
+</footer>
+
+</body>
+</html>
