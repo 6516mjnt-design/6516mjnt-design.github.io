@@ -91,6 +91,8 @@
             margin-bottom: 6px;
             display: flex;
             align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
         }
 
         .tag-human {
@@ -99,7 +101,7 @@
             font-size: 0.75rem;
             padding: 2px 6px;
             border-radius: 4px;
-            margin-left: 8px;
+            margin-left: 2px;
         }
 
         .tag-ai {
@@ -108,7 +110,16 @@
             font-size: 0.75rem;
             padding: 2px 6px;
             border-radius: 4px;
-            margin-left: 8px;
+            margin-left: 2px;
+        }
+
+        .tag-policy {
+            background-color: #E2E8F0;
+            color: #1E293B;
+            font-size: 0.75rem;
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin-left: 2px;
         }
 
         .alert-text {
@@ -151,8 +162,8 @@
         <header>
             <h1>AIが挑む暗号解読</h1>
             <div class="source-info">
-                <div><strong>作成日:</strong> 2026年10月4日時点の公開情報</div>
-                <div><strong>主な出典:</strong> Matthew Green氏ブログ、Schneier on Security、The Hacker News、PostQuantum.com ほか（末尾に一覧）</div>
+                <div><strong>更新日:</strong> 2026年12月7日時点の公開情報</div>
+                <div><strong>主な出典:</strong> Anthropic、OpenAI、CIRG、Reuters、AP通信、Scott Aaronson氏ブログ、Matthew Green氏ブログ、PostQuantum、ITmedia ほか（末尾に一覧）</div>
             </div>
         </header>
 
@@ -180,7 +191,7 @@
                 <p><strong>7月7日:</strong> zkSecurity の調査チームが AI による監査を Cloudflare の暗号ライブラリ CIRCL に適用し、7件の実際のバグを確認した。すべて修正済みである。</p>
             </div>
 
-            <div class="timeline-item active">
+            <div class="timeline-item">
                 <div class="meta">2026年6月～7月29日</div>
                 <h2>転機：AIが数学的な暗号解析で成果を出す</h2>
                 <p><strong>6月:</strong> Anthropic が HAWK チームに通知した（HAWK 開発側も結果の検証に協力したとされる）。</p>
@@ -213,11 +224,49 @@
             </div>
 
             <div class="timeline-item">
-                <div class="meta">2026年8月～10月</div>
+                <div class="meta">2026年8月～10月上旬</div>
                 <h2>余波と対応論</h2>
                 <p><strong>9月4日:</strong> PostQuantumSecurity.org が整理記事を公開した。NIST は、HAWK の件が最終化済みの PQC 標準に影響しないと明確化したとのこと。ML-KEM、ML-DSA、SLH-DSA、Falcon、実運用の AES への影響はないとする解説もある。</p>
                 <p><strong>9月上旬～中旬:</strong> 別の脆弱性として、LLM API が返す暗号化された推論ブロックが、暗号を破らずに別の文脈へ転用され、内部の推論内容が再構成されたと報じられた。暗号の強度とシステム全体の安全性は別問題だという論点である。</p>
                 <p><strong>10月2日:</strong> 暗号アジリティ（アルゴリズムを素早く差し替える能力）の議論が広がっている。暗号の部品表（CBOM）で、どのシステムがどのアルゴリズムに依存するかを把握することが重要だと報じられた。</p>
+            </div>
+
+            <div class="timeline-item">
+                <div class="meta">2026年11月下旬～11月30日</div>
+                <h2>「暗号解読の噂」の拡散と、格子暗号4論文・Lean 4形式化の公開</h2>
+                <p><strong>11月24日～25日:</strong> 計算機科学者 Scott Aaronson 氏がブログで、AI研究所が暗号関連の重大な成果（いわゆる「爆弾級の知見」）を保持しているとの噂が広まっていることに言及した。SNS上では「RSAや整数素因数分解が破られた」といった憶測も飛び交ったが、詳細は未確認であり、実運用暗号の即時破綻を示す証拠は示されなかった。</p>
+                <p><strong>11月30日:</strong> Anthropic は、内部の研究用 Claude モデルが見出したとする格子暗号に関する4本の論文と、定理証明支援系 Lean 4 による形式化証明（GitHub リポジトリ）を公開した。暗号研究者グループ CIRG（Cryptography Incident Review Group）や Cloudflare 等も初期評価を公開している。</p>
+
+                <div class="comparison-box">
+                    <div class="comparison-title">
+                        構造化格子に対する量子アルゴリズムと「銀河系（Galactic）」コスト
+                        <span class="tag-ai">耐量子暗号・理論研究</span>
+                    </div>
+                    <p style="font-size: 0.9rem; margin-bottom: 0;">
+                        主論文では、Ring-LWE や Module-LWE など一部構造化格子問題に対する準多項式時間の量子アルゴリズムが示された。しかし論文自体や CIRG・Cloudflare の評価でも、計算量は漸近的（asymptotic）で非現実的な「銀河系規模」であり、固定ブロックサイズ（256）を積み上げる設計の <strong>ML-KEM や ML-DSA の現行パラメータを実用的に破るものではない</strong>と整理されている。残る3本は格子問題間の帰着（reduction）を扱い、非構造化格子暗号の理論的基盤を補強する側面もあるとされた。
+                    </p>
+                    <div class="alert-text">
+                        <strong>⚠️ 検証上の注意点：</strong> Lean 4 形式化は機械検証の進展を示す一方、論文の記述との差異や未形式化部分の確認は引き続き人間・専門家による精査が必要とされている。
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item active">
+                <div class="meta">2026年12月初旬</div>
+                <h2>Anthropic・OpenAI共同声明、米政府・NSAの規制検討と移行前倒し</h2>
+                <p><strong>12月初旬（テック大手連名・米当局の動き）:</strong> 米テック大手（Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle）が NIST の耐量子暗号（PQC）標準への移行加速を支持する共同声明を発表し、米政府機関も現時点で差し迫った広範な脅威はないとしつつ警戒・対応を呼びかけた。</p>
+                <p><strong>12月5日頃（Anthropic・OpenAI 共同声明）:</strong> 両社の研究者が未公開モデルのテスト中に、インターネットを守る暗号の一部の弱点をそれぞれ別に見つけたことを受け、Anthropic と OpenAI が共同声明を公開した。<strong>差し迫った脅威ではない</strong>としつつ、自社システムの PQC 移行を従来の「数年先」から <strong>2027年上半期へ前倒し</strong>（重要システムはさらに早期）する方針を示した。一方で、研究手法や正確な発見時期、具体的な対象暗号方式・仮想通貨への影響は公表せず、結果へのアクセス制限やモデル周辺のセキュリティ・セーフガード強化を実施したとしている。</p>
+                <p><strong>12月6日～7日（NSAの規制検討・各社の研究一時停止）:</strong> Reuters などの報道により、米国家安全保障局（NSA）が AI を活用した暗号研究・暗号解読に関する規制案を検討していることが明らかになった。Anthropic（10月頃）、Google（11月頃）、OpenAI（12月）は当局の要請や協議を受けて関連研究を一時停止・中断していると報じられている。</p>
+
+                <div class="comparison-box">
+                    <div class="comparison-title">
+                        共同声明の主張と、規制・安全管理をめぐる論点
+                        <span class="tag-policy">声明・安全保障・ガバナンス</span>
+                    </div>
+                    <p style="font-size: 0.9rem; margin-bottom: 0;">
+                        Anthropic と OpenAI の共同声明では、今回の弱点は11月30日の格子暗号論文とは別物であり、NIST の新しい PQC 標準は異なる数学原理に基づくため当てはまらないと説明された。また、暗号システムは破ろうとする試みに耐えて信頼を得るものであり、正当な研究を遅らせても敵対者による同様の発見を防げないという立場（Shafi Goldwasser 氏の指摘にも言及）を示した。これに対し NSA 側は、人材へのセキュリティクリアランス義務付け、商用AIによる脆弱性発見の制限、重要な成果の先行開示などを検討しているとされ、実効性や研究の透明性・国際競争をめぐる議論が続いている。
+                    </p>
+                </div>
             </div>
 
             <div class="timeline-item">
@@ -226,16 +275,16 @@
                 <div class="comparison-box">
                     <div class="comparison-title">確認されていること</div>
                     <p style="font-size: 0.9rem; margin-bottom: 0;">
-                        AI が実運用中の暗号を破った事例は確認されていない。報告されているのは、未標準化の候補方式と、ラウンド数を減らした AES である。
+                        AI が実運用中の暗号プリミティブ（現行の TLS/RSA/ECC や標準化された PQC 方式、完全ラウンドの AES 等）を実用的に破ったという確証ある公開事例は確認されていない。SNS上の「RSA即座崩壊」などの噂と、理論的・漸近的な成果や限定的な攻撃、実装バグの発見は区別して捉える必要がある。
                     </p>
                 </div>
                 <div class="comparison-box">
                     <div class="comparison-title">変わりつつあること</div>
                     <p style="font-size: 0.9rem; margin-bottom: 0;">
-                        問題の中心が、攻撃の発見から検証へ移りうるという見方が出ている。標準化審査に AI を組み込むべきだという議論もある。
+                        AI が数学的解析や定理証明支援（Lean 等）と組み合わさることで、脆弱性・弱点の発見速度や理論探索のあり方が変化しつつある。これに伴い、暗号アジリティ（CBOM による棚卸しと迅速なアルゴリズム移行）の重要性が一段と高まり、研究の公開・審査・規制の枠組み自体が大きな転換点を迎えている。
                     </p>
                     <div class="alert-text">
-                        <strong>⚠️ 出典上の注意：</strong> 7月の成果は Anthropic の自社モデルによる発表に基づく。独立した検証は、Matthew Green 氏の解説や HAWK チーム自身の確認などに限られる。
+                        <strong>⚠️ 出典・情報上の注意：</strong> 未公開モデルの成果や政府・企業間の協議・規制案については、公式発表・独立した暗号研究者の検証（CIRG 等）・報道内容を照らし合わせ、誇張や噂と事実を切り分けることが重要である。
                     </div>
                 </div>
             </div>
@@ -244,6 +293,9 @@
                 <div class="meta">参考</div>
                 <h2>出典一覧</h2>
                 <ul class="sources-list">
+                    <li><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Joint statement from Anthropic and OpenAI on recent advances in cryptography（Anthropic）</a></li>
+                    <li><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">Joint statement on transition to post-quantum cryptography（Anthropic / Tech Industry）</a></li>
+                    <li><a href="https://www.itmedia.co.jp/news/article/2612/06/2000003749/" target="_blank" rel="noopener noreferrer">AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し（ITmedia）</a></li>
                     <li><a href="https://blog.cryptographyengineering.com/2026/07/29/some-notes-about-anthropics-new-results/" target="_blank" rel="noopener noreferrer">Some thoughts about Anthropic's new cryptanalysis results（Matthew Green）</a></li>
                     <li><a href="https://www.schneier.com/blog/archives/2026/07/measuring-llms-ability-to-perform-cryptanalysis.html" target="_blank" rel="noopener noreferrer">Measuring LLMs' Ability to Perform Cryptanalysis（Schneier on Security）</a></li>
                     <li><a href="https://thehackernews.com/2026/07/claude-ai-just-cracked-post-quantum.html" target="_blank" rel="noopener noreferrer">Claude AI Just Cracked a Post-Quantum Test Scheme…（The Hacker News）</a></li>
@@ -254,6 +306,10 @@
                     <li><a href="https://blog.zksecurity.xyz/posts/circl-bugs/" target="_blank" rel="noopener noreferrer">AI meets Cryptography 1: What AI Found in Cloudflare's CIRCL（zkSecurity）</a></li>
                     <li><a href="https://blockeden.xyz/blog/2026/05/07/ledger-cto-ai-breaking-crypto-security-llm-exploits" target="_blank" rel="noopener noreferrer">The $1.22 Hack（BlockEden.xyz）</a></li>
                     <li><a href="https://dispersive.io/blog/a-new-ai-vulnerability-exposes-the-security-gap-that-pqc-wont-fix" target="_blank" rel="noopener noreferrer">A New AI Vulnerability Exposes the Security Gap That PQC Won't Fix（Dispersive）</a></li>
+                    <li><a href="https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596" target="_blank" rel="noopener noreferrer">Anthropic says it found a theoretical way to crack encryption that protects the internet（AP News）</a></li>
+                    <li><a href="https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security" target="_blank" rel="noopener noreferrer">Anthropic lattice cryptography FAQ: what the ML-KEM papers mean（Tenable）</a></li>
+                    <li><a href="https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823" target="_blank" rel="noopener noreferrer">NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work（The Block / Reuters）</a></li>
+                    <li><a href="https://postquantum.com/security-pqc/anthropic-openai-cryptography-weaknesses/" target="_blank" rel="noopener noreferrer">Anthropic and OpenAI Disclose Cryptographic Weaknesses（PostQuantum.com）</a></li>
                     <li><a href="https://arxiv.org/abs/2207.04785" target="_blank" rel="noopener noreferrer">SALSA（arXiv）</a> / <a href="https://arxiv.org/pdf/2402.01082" target="_blank" rel="noopener noreferrer">Salsa Fresca（arXiv）</a> / <a href="https://arxiv.org/pdf/2510.02162" target="_blank" rel="noopener noreferrer">NoMod（arXiv）</a></li>
                 </ul>
             </div>
