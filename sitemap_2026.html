@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>いしちゃんのホームページ　２０２６年｜サイトマップ</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 22px 20px 56px;
+      background-color: #05143a;
+      color: #1f2937;
+      font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .page-container {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    /* ヘッダー */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .header-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.02em;
+    }
+
+    .header-date {
+      margin: 3px 0 0;
+      font-size: 12px;
+      color: #cbd5e1;
+    }
+
+    /* カテゴリラベル */
+    .nav-menu {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .nav-menu span {
+      display: inline-block;
+      padding: 5px 12px;
+      background-color: #0c1e4a;
+      color: #e2e8f0;
+      border: 1px solid #223966;
+      border-radius: 6px;
+      font-size: 12px;
+    }
+
+    /* 大セクション（第一階層カード） */
+    .section-block {
+      background-color: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .section-bar {
+      background-color: #175ca8;
+      color: #ffffff;
+      padding: 7px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-bar h2 {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    /* 第一階層／第一階層→第二階層ラベルは非表示 */
+    .section-tier {
+      display: none;
+    }
+
+    .section-content {
+      padding: 14px 16px;
+      background-color: #ffffff;
+      color: #1f2937;
+    }
+
+    /* TOPICS・週刊レポ（白背景・中黒付き横並びテキスト） */
+    .inline-link-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 24px;
+      margin-bottom: 6px;
+    }
+
+    .inline-link-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .inline-bullet-item {
+      color: #1f2937;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    /* 第二階層（中分類） */
+    .mid-category {
+      margin-top: 16px;
+    }
+
+    .mid-category:first-child {
+      margin-top: 0;
+    }
+
+    .mid-category-heading {
+      margin: 0 0 8px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .mid-category-heading .kome {
+      color: #dc2626;
+    }
+
+    /* 小分類カード群 */
+    .sub-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .sub-card {
+      background-color: #f7faff;
+      border: 1px solid #dce6f2;
+      border-radius: 6px;
+      padding: 10px 14px;
+    }
+
+    .sub-card-heading {
+      margin: 0 0 5px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #1b5eb0;
+    }
+
+    .sub-card-desc {
+      margin: 0 0 6px;
+      font-size: 11px;
+      color: #4b5563;
+      line-height: 1.45;
+    }
+
+    .sub-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .sub-list li {
+      position: relative;
+      padding-left: 12px;
+      font-size: 12px;
+      color: #1f2937;
+      line-height: 1.5;
+    }
+
+    .sub-list li::before {
+      content: "・";
+      position: absolute;
+      left: 0;
+      color: #374151;
+    }
+
+    .prep-tag {
+      display: inline-block;
+      margin-left: 4px;
+      padding: 0 4px;
+      background-color: #fef3c7;
+      color: #92400e;
+      font-size: 10.5px;
+      border-radius: 3px;
+    }
+
+    @media (max-width: 960px) {
+      .sub-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .sub-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+
+    <header class="header">
+      <div>
+        <h1 class="header-title">いしちゃんのホームページ　２０２６年｜サイトマップ</h1>
+        <p class="header-date">最終更新日：2026年12月11日</p>
+      </div>
+    </header>
+
+    <nav class="nav-menu" aria-label="カテゴリメニュー">
+      <span>TOPICS</span>
+      <span>週刊レポ</span>
+      <span>AIと開発、規制</span>
+      <span>AIと知能</span>
+      <span>AIと量子論、生物学</span>
+      <span>輸出管理と規制</span>
+    </nav>
+
+    <!-- TOPICS -->
+    <section class="section-block" id="sec-topics">
+      <div class="section-bar">
+        <h2>TOPICS</h2>
+        <span class="section-tier">第一階層</span>
+      </div>
+      <div class="section-content">
+        <div class="inline-link-row">
+          <span class="inline-bullet-item">・最新の追加、更新情報を更新</span>
+
+        </div>
+        <div class="inline-link-row">
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 週刊レポ -->
+    <section class="section-block" id="sec-weekly">
+      <div class="section-bar">
+        <h2>週刊レポ（XX月XX日～XX月XX日）</h2>
+        <span class="section-tier">第一階層</span>
+      </div>
+      <div class="section-content">
+        <div class="inline-link-row">
+          <span class="inline-bullet-item">・AI関連ニュース</span>
+          <span class="inline-bullet-item">・安保・輸出管理ニュース</span>
+          <span class="inline-bullet-item">・安保・輸出管理ニュース（中国ver）</span>
+          <span class="inline-bullet-item">・バイオセキュリティニュース</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- AIと開発、規制 -->
+    <section class="section-block" id="sec-ai-dev">
+      <div class="section-bar">
+        <h2>AIと開発、規制</h2>
+        <span class="section-tier">第一階層 → 第二階層</span>
+      </div>
+      <div class="section-content">
+
+        <div class="mid-category">
+          <h3 class="mid-category-heading">AIの進化観測<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">AI進化の観測</h4>
+              <ul class="sub-list">
+                <li>AIバージョン履歴</li>
+                <li>AI機能比較</li>
+                <li>AI能力の進化</li>
+                <li>AI・シンギュラリティのキーパーソン</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">AI進化のコントロール</h4>
+              <ul class="sub-list">
+                <li>ハギングフェイス事件</li>
+                <li>PHP事件</li>
+                <li>開発ペース減速メッセージ</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mid-category">
+          <h3 class="mid-category-heading">AIによる科学の発展とリスク<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">AI for Science（数学・物理学）</h4>
+              <ul class="sub-list">
+                <li>AIと数学・物理学</li>
+                <li>数学のミレニアム問題</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">AI for Science（その他）</h4>
+              <ul class="sub-list">
+                <li>AIと暗号</li>
+                <li>AIと生物学・物理学</li>
+                <li>AIと量子論</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">AIによる発展とリスク</h4>
+              <ul class="sub-list">
+                <li>再帰的自己改善（RSI）</li>
+                <li>プログラム言語概要</li>
+                <li>プリントサーバー</li>
+                <li>AIワーム</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">科学の認識</h4>
+              <ul class="sub-list">
+                <li>科学の認識（定説）の変化の歴史</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mid-category">
+          <h3 class="mid-category-heading">AIの関連規制<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">AIの規制</h4>
+              <ul class="sub-list">
+                <li>AIのCriticalの定義</li>
+                <li>Mythos5／Fable5リリース・停止・再リリース</li>
+                <li>GPT-6 Astraリリース</li>
+                <li>オープンウェイトモデル 中国製AIのリスク</li>
+                <li>オープンウェイトモデル アンソロピックの見解</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">半導体の規制</h4>
+              <ul class="sub-list">
+                <li>NVIDIAのGPUの進化</li>
+                <li>NVIDIA製品と対中輸出管理</li>
+                <li>NVIDIA製品の不正輸出・密輸</li>
+                <li>米国のセキュリティクリアランス制度</li>
+                <li>中国のNVIDIAとパラダイムシフト</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mid-category">
+          <h3 class="mid-category-heading">AIの基礎<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">エンジニアリング</h4>
+              <ul class="sub-list">
+                <li>生成AIの無料枠比較</li>
+                <li>GitHub導入ガイド</li>
+                <li>HuggingFace 導入ガイド</li>
+                <li>ループ・エンジニアリング</li>
+                <li>バイブコーディング</li>
+                <li>数学とLean</li>
+                <li>AIは何語で「考えて」いるのか</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mid-category">
+          <h3 class="mid-category-heading">AIと投資<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">資産運用</h4>
+              <ul class="sub-list">
+                <li>投資の分類</li>
+                <li>NISA</li>
+                <li>ETF</li>
+                <li>オプション取引</li>
+                <li>定年後の資産運用</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">AI投資</h4>
+              <ul class="sub-list">
+                <li>AIによる投資の最前線</li>
+                <li>AIファンドの失敗</li>
+                <li>板と売買値が決まるルール</li>
+                <li>板とトレード実践ガイド</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- AIと知能 -->
+    <section class="section-block" id="sec-ai-int">
+      <div class="section-bar">
+        <h2>AIと知能</h2>
+        <span class="section-tier">第一階層 → 第二階層</span>
+      </div>
+      <div class="section-content">
+        <div class="mid-category">
+          <h3 class="mid-category-heading">知能と知性について<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">AIと知能</h4>
+              <ul class="sub-list">
+                <li>AI時代を生き抜く</li>
+                <li>AIと人間の知能</li>
+                <li>AIの限界について</li>
+                <li>P≠NP予想の意味するもの</li>
+                <li>フィジカルAIの帰趨が人類の運命を決める</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">知能と知性</h4>
+              <ul class="sub-list">
+                <li>知性の限界と知能の限界</li>
+                <li>人間の認知の壁と拡張可能性</li>
+                <li>シンギュラリティ<span class="prep-tag">準備中</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AIと量子論、生物学 -->
+    <section class="section-block" id="sec-ai-qbio">
+      <div class="section-bar">
+        <h2>AIと量子論、生物学</h2>
+        <span class="section-tier">第一階層 → 第二階層</span>
+      </div>
+      <div class="section-content">
+
+        <div class="mid-category">
+          <h3 class="mid-category-heading">量子論<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">量子論の基礎</h4>
+              <ul class="sub-list">
+                <li>素粒子標準模型</li>
+                <li>量子場</li>
+                <li>マルチバースから時空創発</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">量子の挙動</h4>
+              <ul class="sub-list">
+                <li>量子のふるまい</li>
+                <li>電線と電流</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mid-category">
+          <h3 class="mid-category-heading">量子生物学<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">光合成</h4>
+              <ul class="sub-list">
+                <li>量子生物学と光合成</li>
+                <li>光合成とエネルギーの流れ</li>
+                <li>光合成と電子の運搬</li>
+                <li>光合成と光化学系Ⅰ・Ⅱ</li>
+                <li>光合成と量子コヒーレンス</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">植物と動物</h4>
+              <ul class="sub-list">
+                <li>植物と動物の進化とDNA</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mid-category">
+          <h3 class="mid-category-heading">生物学<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">生物学の基礎</h4>
+              <ul class="sub-list">
+                <li>セントラルドグマ</li>
+                <li>オミクス科学</li>
+                <li>RNAの研究</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">合成生物学</h4>
+              <ul class="sub-list">
+                <li>AIと合成生物学</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 輸出管理と規制 -->
+    <section class="section-block" id="sec-export">
+      <div class="section-bar">
+        <h2>輸出管理と規制</h2>
+        <span class="section-tier">第一階層 → 第二階層</span>
+      </div>
+      <div class="section-content">
+
+        <div class="mid-category">
+          <h3 class="mid-category-heading">生物兵器関連<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">規制</h4>
+              <ul class="sub-list">
+                <li>オーストラリアグループ規制</li>
+                <li>核酸・ペプチド合成規制</li>
+                <li>核酸・ペプチド合成の進展</li>
+                <li>OPCWによるAIリスク提言</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">事故・事件</h4>
+              <ul class="sub-list">
+                <li>大川原化工機事件</li>
+                <li>映画「負けへんで」を見て</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mid-category">
+          <h3 class="mid-category-heading">各国の規制<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">各国のAI関連規制</h4>
+              <ul class="sub-list">
+                <li>米国のAI関連規制</li>
+                <li>中国のAI関連規制</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">中国：法律・法制度関連</h4>
+              <p class="sub-card-desc">中国における基本的な法体系や、経済安全保障・AIに関する最新の規制について確認できます。</p>
+              <ul class="sub-list">
+                <li>中国の法制度</li>
+                <li>経済安全保障関連規制</li>
+                <li>貨物および技術の規制リスト</li>
+                <li>AI関連規制</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">中国：企業・団体等 規制リスト</h4>
+              <p class="sub-card-desc">輸出管理や信頼性評価に基づく、各種ウォッチリストおよび対象企業の一覧です。</p>
+              <ul class="sub-list">
+                <li>企業・団体等規制リスト概要</li>
+                <li>1. 不可靠实体清单（信頼できない企業リスト）</li>
+                <li>2. 出口管制管控名单（輸出規制コントロールリスト）</li>
+                <li>3. 关注名单（注視リスト）</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">ソブリンAI</h4>
+              <ul class="sub-list">
+                <li>ソブリンＡＩと日本の状況</li>
+                <li>米中以外の国のソブリンAI</li>
+                <li>ＡＩオーケストレーションシステム</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">米国：規制</h4>
+              <ul class="sub-list">
+                <li>米国によるファーウェイ規制</li>
+                <li>米国による中国ビジネスリスクへの警告</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mid-category">
+          <h3 class="mid-category-heading">別２化学品規制<span class="kome">※</span></h3>
+          <div class="sub-grid">
+            <div class="sub-card">
+              <h4 class="sub-card-heading">全般</h4>
+              <ul class="sub-list">
+                <li>別２化学品規制概要</li>
+                <li>麻薬新条約</li>
+                <li>ﾓﾝﾄﾘｵｰﾙ議定書（ｷｶﾞﾘ改正）</li>
+                <li>水俣条約</li>
+              </ul>
+            </div>
+            <div class="sub-card">
+              <h4 class="sub-card-heading">PIC条約とPOPs条約</h4>
+              <ul class="sub-list">
+                <li>PICとPOPs規制物質状況</li>
+                <li>日本代表専門家委員</li>
+                <li>ストックホルム条約 附属書について</li>
+                <li>ストックホルム条約（POPRC）</li>
+                <li>ロッテルダム条約 附属書について</li>
+                <li>ロッテルダム条約（CRC）</li>
+                <li>PFAS関連物質</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
+```[cite: 9]
