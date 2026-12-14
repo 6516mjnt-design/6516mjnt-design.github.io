@@ -3,318 +3,455 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>安全保障・輸出管理ニュース　週刊レポート（中国ver）</title>
+<title>安全保障・輸出管理ニュース 週刊レポート（中国ver）</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  body { font-family: 'Noto Sans JP', sans-serif; background: #f5f7fb; }
-  .origin { font-size: 0.75rem; color: #6b7280; line-height: 1.4; }
+  body { font-family: 'Noto Sans JP', sans-serif; }
   html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 1rem; }
 </style>
 </head>
-<body class="text-slate-800 antialiased">
+<body class="bg-slate-50 text-slate-800 antialiased">
 
 <!-- ヘッダー -->
-<header class="bg-gradient-to-r from-slate-900 via-indigo-900 to-blue-800 text-white">
-  <div class="max-w-5xl mx-auto px-6 py-14">
-    <p class="text-xs tracking-widest text-indigo-200 uppercase mb-3">Weekly Security &amp; Export Control Report</p>
-    <h1 class="text-3xl md:text-4xl font-bold leading-tight">安全保障・輸出管理ニュース<br class="md:hidden">　週刊レポート（中国ver）</h1>
-    <div class="mt-6 flex flex-wrap gap-3 text-sm">
-      <span class="bg-white/10 border border-white/20 rounded-full px-4 py-1.5">対象期間：2026年11月30日 〜 2026年12月6日</span>
-      <span class="bg-white/10 border border-white/20 rounded-full px-4 py-1.5">情報件数：399件</span>
-      <span class="bg-white/10 border border-white/20 rounded-full px-4 py-1.5">作成日：2026年12月7日</span>
+<header class="bg-gradient-to-r from-slate-900 via-indigo-900 to-slate-800 text-white">
+  <div class="max-w-5xl mx-auto px-6 py-12">
+    <p class="text-xs tracking-widest text-indigo-200 uppercase">Weekly Security &amp; Export Control Report</p>
+    <h1 class="mt-3 text-2xl sm:text-3xl font-bold leading-snug">安全保障・輸出管理ニュース　週刊レポート（中国ver）</h1>
+    <div class="mt-6 flex flex-col sm:flex-row gap-3 text-sm">
+      <div class="inline-flex items-center gap-2 bg-white/10 rounded-lg px-4 py-2">
+        <span class="text-indigo-200">対象期間</span>
+        <span class="font-medium">2026年12月07日 〜 2026年12月13日</span>
+      </div>
+      <div class="inline-flex items-center gap-2 bg-white/10 rounded-lg px-4 py-2">
+        <span class="text-indigo-200">情報件数</span>
+        <span class="font-medium">293件</span>
+      </div>
     </div>
   </div>
 </header>
 
-<main class="max-w-5xl mx-auto px-6 py-10 space-y-12">
+<main class="max-w-5xl mx-auto px-6 py-10 space-y-10">
 
   <!-- エグゼクティブサマリー -->
-  <section id="summary" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-8">
-    <h2 class="text-2xl font-bold text-slate-900 mb-1">エグゼクティブサマリー</h2>
-    <p class="text-sm text-slate-500 mb-6">今週の主要な動向を3つの軸で整理しました。</p>
-    <div class="grid md:grid-cols-3 gap-5">
-      <div class="rounded-xl bg-indigo-50 p-5">
-        <div class="text-indigo-600 font-bold text-sm mb-2">01 ｜ 米国の対中半導体規制</div>
-        <p class="text-sm leading-relaxed">Nvidia製AI半導体の中国流出疑惑が焦点。Huang CEOが公聴会で一部流出を認め、司法省が捜査に関連する召喚状を出したと報じられた。議会では規制強化の動きが加速している。</p>
-      </div>
-      <div class="rounded-xl bg-rose-50 p-5">
-        <div class="text-rose-600 font-bold text-sm mb-2">02 ｜ 中国の輸出規制拡大</div>
-        <p class="text-sm leading-relaxed">中国は脚式・人型ロボットとAI学習ソフト等を輸出許可制の対象に追加（12月29日施行）。対象は軍事転用の懸念が理由とされ、米企業のロボット調達にも影響が見込まれる。</p>
-      </div>
-      <div class="rounded-xl bg-emerald-50 p-5">
-        <div class="text-emerald-700 font-bold text-sm mb-2">03 ｜ 日本の経済安保連携</div>
-        <p class="text-sm leading-relaxed">日独による半導体供給網強化、日米豪比の協同調整センター設置、南鳥島沖のレアアース開発など、中国依存からの脱却と連携強化が進む。一方、中国は対日輸出規制を正当化する姿勢を示している。</p>
-      </div>
-    </div>
-    <div class="mt-6 border-l-4 border-amber-400 bg-amber-50 p-4 rounded-r-lg text-sm">
-      <span class="font-bold">注目点：</span>中国は米国の規制を「技術の鉄のカーテン」と批判し、対抗姿勢を強めています。米中の対立は半導体からロボット・AI分野へ広がっています。
-    </div>
+  <section id="summary" class="bg-white rounded-2xl shadow-sm ring-1 ring-slate-200 p-8">
+    <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+      <span class="inline-block w-1.5 h-6 bg-indigo-600 rounded"></span>エグゼクティブサマリー
+    </h2>
+    <p class="mt-4 text-slate-700 leading-relaxed">
+      今週は、米国の対中AI半導体規制をめぐる動きが最も大きな注目点となりました。国防権限法案にAIチップ輸出の停止を盛り込む案が報じられ、中国商務部は強く反発しています。同時に、エヌビディア製チップの中国流出・迂回を巡る摘発と追及が続きました。
+    </p>
+    <ul class="mt-5 space-y-3 text-slate-700">
+      <li class="flex gap-3"><span class="mt-1.5 w-2 h-2 rounded-full bg-indigo-500 shrink-0"></span><span><strong class="text-slate-900">対中AI半導体規制の強化：</strong>国防権限法案に、対中AIチップ輸出を18カ月停止する内容が盛り込まれた。中国側は報復を警告している。</span></li>
+      <li class="flex gap-3"><span class="mt-1.5 w-2 h-2 rounded-full bg-indigo-500 shrink-0"></span><span><strong class="text-slate-900">チップ流出・迂回の摘発：</strong>米司法省が中国人実業家を起訴し、台湾でもAIサーバー74台の中国向け流出が判明した。</span></li>
+      <li class="flex gap-3"><span class="mt-1.5 w-2 h-2 rounded-full bg-indigo-500 shrink-0"></span><span><strong class="text-slate-900">中国の対抗的な輸出管理：</strong>歩行式ロボット関連品目の輸出管理が12月29日から始まり、両用品目の規則案や技術目録の改正草案も公表された。</span></li>
+      <li class="flex gap-3"><span class="mt-1.5 w-2 h-2 rounded-full bg-indigo-500 shrink-0"></span><span><strong class="text-slate-900">米中貿易休戦の延長：</strong>トランプ大統領が延長の意向を示し、中国も暫定措置の停止を2カ月延長した。1月の首脳会談が次の節目とされる。</span></li>
+      <li class="flex gap-3"><span class="mt-1.5 w-2 h-2 rounded-full bg-indigo-500 shrink-0"></span><span><strong class="text-slate-900">欧州・日本の動き：</strong>EUは対中依存の低減策を打ち出し、日本は2027年1月から6技術の輸出管理を強化する方針を示した。</span></li>
+    </ul>
   </section>
 
   <!-- CONTENTS -->
-  <nav id="contents" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
-    <h2 class="text-sm font-bold tracking-widest text-slate-500 uppercase mb-4">Contents</h2>
-    <ol class="grid md:grid-cols-2 gap-x-8 gap-y-2 text-sm">
-      <li><a href="#cluster-1" class="hover:text-indigo-600">01. 米国の対中AI半導体規制・Nvidia問題 <span class="text-slate-400">(6件)</span></a></li>
-      <li><a href="#cluster-2" class="hover:text-indigo-600">02. 中国の輸出規制拡大（ロボット・関連ソフト） <span class="text-slate-400">(5件)</span></a></li>
-      <li><a href="#cluster-3" class="hover:text-indigo-600">03. 中国のレアアース・重要鉱物の供給管理 <span class="text-slate-400">(5件)</span></a></li>
-      <li><a href="#cluster-4" class="hover:text-indigo-600">04. 日独・日米豪比などの経済安保連携 <span class="text-slate-400">(4件)</span></a></li>
-      <li><a href="#cluster-5" class="hover:text-indigo-600">05. 中国の対日姿勢の硬化 <span class="text-slate-400">(2件)</span></a></li>
-      <li><a href="#cluster-6" class="hover:text-indigo-600">06. 中国の反発と米中対立構図 <span class="text-slate-400">(3件)</span></a></li>
-      <li><a href="#notes" class="hover:text-indigo-600">全体の注意事項（注記）</a></li>
+  <nav id="contents" class="bg-white rounded-2xl shadow-sm ring-1 ring-slate-200 px-6 py-5">
+    <h2 class="text-sm font-bold text-slate-500 tracking-wider uppercase">Contents</h2>
+    <ol class="mt-3 grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm">
+      <li><a href="#cluster-1" class="text-indigo-700 hover:underline">1. 米国の対中AI半導体規制（国防権限法案・議会の動き）<span class="text-slate-400">（7件）</span></a></li>
+      <li><a href="#cluster-2" class="text-indigo-700 hover:underline">2. エヌビディア製チップの中国流出・迂回問題<span class="text-slate-400">（8件）</span></a></li>
+      <li><a href="#cluster-3" class="text-indigo-700 hover:underline">3. 中国の対抗的輸出管理・資源規制<span class="text-slate-400">（9件）</span></a></li>
+      <li><a href="#cluster-4" class="text-indigo-700 hover:underline">4. 米中貿易休戦の延長・首脳協議<span class="text-slate-400">（7件）</span></a></li>
+      <li><a href="#cluster-5" class="text-indigo-700 hover:underline">5. 米国の中国製車両・通信・関税規制<span class="text-slate-400">（8件）</span></a></li>
+      <li><a href="#cluster-6" class="text-indigo-700 hover:underline">6. 欧州の対中経済安保強化・ASMLの対中販売<span class="text-slate-400">（7件）</span></a></li>
+      <li><a href="#cluster-7" class="text-indigo-700 hover:underline">7. 日本の輸出管理・日本企業の現地リスク<span class="text-slate-400">（5件）</span></a></li>
+      <li><a href="#cluster-8" class="text-indigo-700 hover:underline">8. 中国の経済政策・AI自立の動き<span class="text-slate-400">（6件）</span></a></li>
+      <li><a href="#cluster-9" class="text-indigo-700 hover:underline">9. 違法調達・スパイ・化学品の摘発<span class="text-slate-400">（5件）</span></a></li>
+      <li><a href="#notes" class="text-indigo-700 hover:underline">全体の注意事項（注記）</a></li>
     </ol>
   </nav>
 
   <!-- Cluster 1 -->
-  <section id="cluster-1" class="scroll-mt-6">
-    <div class="flex items-baseline gap-3 mb-4">
-      <span class="bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full">CLUSTER 01</span>
-      <h2 class="text-2xl font-bold text-slate-900">米国の対中AI半導体規制・Nvidia問題</h2>
-      <span class="text-sm text-slate-500">個別ニュース 6件</span>
-    </div>
-    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-7">
-      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
-      <p class="text-sm leading-relaxed text-slate-700">2026年11月末から12月初旬にかけて、Nvidia製AI半導体の中国流出疑惑が中心的な焦点となった。ホワイトハウス経済顧問のハセット氏は、先端半導体が中国に渡ったことが確認されれば輸出規制を強化すると表明している。議会では Jensen Huang CEO が公聴会に出席し、中国への一部流出を最終的に認めた。政権内では対中姿勢をめぐる意見の対立も報じられている。</p>
-      <div class="grid md:grid-cols-3 gap-3 mt-5 text-sm">
-        <div class="bg-slate-50 rounded-lg p-3"><span class="font-semibold">公聴会での認定</span><br>それまでの説明との食い違いが指摘された</div>
-        <div class="bg-slate-50 rounded-lg p-3"><span class="font-semibold">捜査の進展</span><br>司法省が密輸捜査で召喚状を出したと報道</div>
-        <div class="bg-slate-50 rounded-lg p-3"><span class="font-semibold">議会の動き</span><br>Blackwellの対中販売を18か月禁止する案</div>
+  <section id="cluster-1" class="bg-white rounded-2xl shadow-sm ring-1 ring-slate-200 overflow-hidden">
+    <header class="px-8 py-5 bg-indigo-50 border-b border-indigo-100 flex items-center justify-between gap-4">
+      <h2 class="text-lg font-bold text-slate-900">1. 米国の対中AI半導体規制（国防権限法案・議会の動き）</h2>
+      <span class="shrink-0 text-xs font-semibold bg-indigo-600 text-white rounded-full px-3 py-1">7件</span>
+    </header>
+    <div class="p-8 space-y-6">
+      <div>
+        <h3 class="text-sm font-bold text-indigo-700 uppercase tracking-wider">概要</h3>
+        <p class="mt-2 text-slate-700 leading-relaxed">2026年12月上旬、米議会では国防権限法案に対中AI半導体の輸出規制を盛り込む動きが進みました。対中AIチップの輸出を18カ月間止める内容が報じられ、中国商務部は「断固反対」を表明しています。下院でも中国車の排除や対中AI半導体規制の強化が審議対象になりました。中国は対抗措置を辞さない構えを示しています。</p>
+        <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">ハイライト：</span>国防権限法案で対中AIチップ輸出の18カ月停止が盛り込まれた一方、サムスンとSKハイニックスの中国工場は例外とされた。中国側は報復を示唆している。</p>
       </div>
-      <h3 class="font-bold text-slate-900 mt-7 mb-3">個別ニュース</h3>
-      <ul class="space-y-4">
-        <li class="border-l-2 border-indigo-200 pl-4">
-          <a class="font-medium hover:text-indigo-600" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMEFmS2VqcFFybUxTXzR2UUsxNU1HMk0xUmRNUUhRRjhZeVduVHkyMi1qS21PNDh1eHFtUzUzMXdmSnVjWkMtS2JXOXVkYmJ2OTV6Ync4MEZENURwVGdHZElyNW5IZkF3alpkMnM2cFdmaGtIN3hOLWttRTNUd1ktLWRNUlhIZXk5ai1DTFpCaHRCdlJyNTlsZGZhRmdfNFJzNHJjSWlYQVlXczJjZjNDbGNnREVveTJSb1A0NW9YTno?oc=5" target="_blank" rel="noopener">Huang admits Nvidia chips reached China as company tightens tracking</a>
-          <div class="text-xs text-slate-500">2026-12-02 ｜ Huang氏、Nvidiaチップの中国流出を認める（追跡体制強化と同時）</div>
-          <div class="origin">原文：Huang admits Nvidia chips reached China as company tightens tracking</div>
+      <ul class="divide-y divide-slate-100">
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBDUlM1aTIwYjRYUUNSSFNwOG9aYXR5T05KV3ZDajNLem9CZDFMaTRINXRzQkt6TFp4V3kyVTExYTkwQXRXcjB4WHFyR1Zoa2xZOHdnU3p4STR2TkROTVk1dTRoMnZzWUtMWElXdjNESTFQR2ll?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米国防権限法案、対中AI半導体輸出を18カ月封鎖…Samsung・SKの中国工場は例外</a><div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div></li>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOUkZndFUwb3RnUS0yTHlJSk9VbFE3YWMyWWhBQW1ZRXdjR2tLcGVvc0ZmbE50RjhhYU9kZVZ4MFpPblM4U2hzYlhtTXEwejRSSHRySzRsYjNETDNGd3JjVmh0MzhFbmJwMHZoM0t3eVduaUdBZFVuTHM5ZHBXOGJYVHdpQ21HN2s?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米下院、国防法案審議へ 中国車禁止・対中AI半導体規制強化｜ロイター</a><div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div></li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXJBY2RXcDUzTGpsX2lHSnhtX1hlaVN4N0owZk1CZWt4SnNESG5aRTlSandUSXVHZlN6c1l3NGU2RHIzUTdldXF6ZVFOSTN1R3o5OHhIYUtBMU9YemJwRzNJallncWFCZlQ1MkwydzJpYWF2ZHprZ1N2ZlVqWE1WdWFPU2k1VHJRaWhsbTNBWnJpaUd3bEt6bldWM190dnhTM1BHb216b015eGt0YTVoMTlOZHRJelRYNThZb1ZOMl92ckhxZTE0SjBqS3l5ci1vNEVIRG5QYVNDZw?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米議会、中国製半導体輸出規制の強化へ動く（Nvidiaへの厳しい視線を背景に）</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia</div>
         </li>
-        <li class="border-l-2 border-indigo-200 pl-4">
-          <a class="font-medium hover:text-indigo-600" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFlIU1JXNHhJRWgwcFRDVzRIT1NZd2dObnFxN0RCR0Q4SW1kdEdSQWNGRkxJODVuSUVQUVZOWkVDdFN5dENxMVhGdGhKRGZSOHI0c0pXeDREWjlaZTA1ZDV6Y1lfem5NLUdLWkNvSVRzM0pyQXRicDlMc2d3MWx4cDFBX1V1ZW8?oc=5" target="_blank" rel="noopener">米司法省、Nvidiaに密輸捜査で召喚状</a>
-          <div class="text-xs text-slate-500">2026-12-02 ｜ 司法省がNvidiaに対し中国への密輸捜査で召喚状を出したと報道</div>
-          <div class="origin">原文：DOJ Subpoenas Nvidia in Criminal Investigation Into Chip Smuggling to China</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOc0doMDJLN2VYd1Zycy1HM1g4emVXOF9hbmRzMkhZdmNWZjM5WHZzZmpvM1lrVDE2ZWZ2eWtjTUd0aUR1Qlp2WUpjdGlzR0N2RDdUaE5xa2dpNzhpQmxsbkx6N3JHY19Dam9mUlFrblVMZHZvOWtkTUMwUzQzcUoyZ092Q1JpTkRoMnVGTTNya2ptRGNTT2F1Q1Npd0t1Zw?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米超党派議員、対中半導体アクセス制限の3法案を検討</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-08 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：US lawmakers weigh three bills to curb China chip access</div>
         </li>
-        <li class="border-l-2 border-indigo-200 pl-4">
-          <a class="font-medium hover:text-indigo-600" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWpwWkZLT09PVUJJRlB0SnlEeTNuaXdteTdTVzdpZzdNVXVYSDdnYWpFRFU1ek9SNEp0c2ljdFprTExhVDY4ZHNBd2VHU1hOaHRHUWpYSU52TVZzX3ZoUHpwVFMwRFNLSFFLbGIyamJUcUh3V0EtblUza1ljT2ZsTm42UHQ2dzFEcDNsWUY2Y2p0WjJE?oc=5" target="_blank" rel="noopener">米国、NvidiaとAMDのAIチップの対中輸出規制を強化の可能性</a>
-          <div class="text-xs text-slate-500">2026-11-30 ｜ NvidiaおよびAMDのAIチップに対する規制強化の可能性</div>
-          <div class="origin">原文：US may tighten export controls on Nvidia, AMD AI chips to China</div>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xMkh3eUhiWG9IN2J2N2F2Qm1kMlFaOEJWRzUydXNhLXlzVWkyQXNZX1RSdG9QTnFJNjBxSkNWQ1N3bkhueVBFY1c1aTFnQU92ekRrdDZweldMcWU1OFE?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米議会が国防権限法案に中国に不利な内容を盛り込む、中国商務部は「断固反対」</a><div class="text-xs text-slate-500 mt-1">2026-12-11 ・ Google News</div></li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1VTeWRBRGQwSlkxcnVRVWFta3FObXdHMjlPUC1ZeVk3Z19nR3JBNXo2RFdGQ0x5YnR5VUpMUHMwWVZINnUyejlyWkdnMTRRbGZ2cjNyQmIyeGZWbTAxWWs4YzhZU3RZOFc0TkgtMGJUY21Db29iOV84UlJQTHU3Yml4UkJINFdDbU5xUy1ZWlNZWmpwTzRZcUhn?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、米国防法案のAIチップ規制に報復を表明</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-10 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：China Vows Retaliation Over US Chip, AI Curbs in Defense Bill</div>
         </li>
-        <li class="border-l-2 border-indigo-200 pl-4">
-          <a class="font-medium hover:text-indigo-600" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxObHF0LVBzY0NUZGlXVTQyS3g0TS03UzE5bFdFNmdmSnRlZjZjRTg2NG9DUEtqZUR5SjR0U3BpNmUybzFqcTdrOWRBblItUUV1eEEySEtNV0t5a2MybmtRcWdDc1ZyR1RteGpyZlIzdk9sNk1aUVZMRURPOHdzeElmX0cwRlFxUG1Ic2ZuNVdpaGhaVVVmdjJXSkd2UG1XeElPX21QTjdsNm9vLWdJeldsNDRR?oc=5" target="_blank" rel="noopener">議会、対中AIチップ規制の強化に前進</a>
-          <div class="text-xs text-slate-500">2026-12-04 ｜ 議会で中国向けAIチップ規制を強化する動きが前進</div>
-          <div class="origin">原文：Congress Moves Closer to Adopting Tougher China AI Chip Curbs</div>
-        </li>
-        <li class="border-l-2 border-indigo-200 pl-4">
-          <a class="font-medium hover:text-indigo-600" href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5yd05CYk92WkRpN3pjTmlKQVgxRk9CNFBZcGVvUjFMcjBlY3RvUmY3QmpIeXJSM05oX1pYT3lyU2d4OHlWWkhlbDNYMG5tajd4ZHlvcmtCbw?oc=5" target="_blank" rel="noopener">米議会、Blackwellチップの対中販売を18か月禁止する案</a>
-          <div class="text-xs text-slate-500">2026-11-30 ｜ 規制強化の一環としてBlackwellチップの対中販売禁止案</div>
-          <div class="origin">原文：US Congress pushes 18-month ban on Blackwell chip sales to China amid tighter export rules</div>
-        </li>
-        <li class="border-l-2 border-indigo-200 pl-4">
-          <a class="font-medium hover:text-indigo-600" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWHYwWlBBN1RHREtPZE9KTEg3NTA3VEU3UUpjUy00cjBhYjhoZ25Bdk1GTEhMMTFSLS0yaE9hTWpuV3NMME83TjltSkY5MEhJbG9NcWFRWWVGY3MxeXJKYlB5NFh6YWJpNEN2Q2JPVzlHejhabGhzRW1XMlJwdmZQTE4wY2QzS0FZU1h0NUJSRkJOMWZ4Rk1WaHdiOUtldG5RNFNHLTNBOGg?oc=5" target="_blank" rel="noopener">Huang氏、GTC基調講演を欠席し議会へ</a>
-          <div class="text-xs text-slate-500">2026-11-30 ｜ 対中AIチップ輸出をめぐり議会公聴会に出席</div>
-          <div class="origin">原文：Nvidia's Huang skips GTC keynote to face Congress on China chip exports</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ2JFS0dTT3ltOE9HTFEyWWNQX2gxX2EtQU53OHhPdDZ4XzVLZHY3NDFpOFB4ZFFLaU40TmRiZ1lvd2lsNkstT1prc0l1WkFaSTRPeWxxN3dmai1uWDNFYUY4X0pOZ1JtOXNTb0FBTVNPSzY0blNZbjlxU1E4NnZaZG1LMlV6S1U5dlJvcUVSUVpsR2o1VmJETDhjQ3R0SzZWaDVmdDdqRFVZNVplZEtwRjltTDdZUmVVREEwWUFpWVdTWlJEQ204aENn0gHKAUFVX3lxTE93cTNWdFlEbkk5VW50M3hMc1VaTW4yWjdTTVBFSjQ1OWc1UXdkZFlUNDNXcEZkQmxBUUwtWi0weE80SnNMaFFja1hzM090dG02WFVPWFozS3AyQnZoWndUckpuR1ZnNTNHamI4MUY5YUNiVktyWGFRLUZtaXhZQnpIRTdONFRQZ3NNMFdsYW1MZWxUVHd0UEVNYXcyd3FybWFQU0hjTW9UZTBYdzQ1VjR6ZW01NURHM0pEaUZPWF9jOUVvb0l4aDhfRkE?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、米国の包括的な新技術規制に対抗措置を警告</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-10 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：China threatens 'countermeasures' if US passes sweeping new tech controls</div>
         </li>
       </ul>
     </div>
   </section>
 
   <!-- Cluster 2 -->
-  <section id="cluster-2" class="scroll-mt-6">
-    <div class="flex items-baseline gap-3 mb-4">
-      <span class="bg-rose-600 text-white text-xs font-bold px-3 py-1 rounded-full">CLUSTER 02</span>
-      <h2 class="text-2xl font-bold text-slate-900">中国の輸出規制拡大（ロボット・関連ソフト）</h2>
-      <span class="text-sm text-slate-500">個別ニュース 5件</span>
-    </div>
-    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-7">
-      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
-      <p class="text-sm leading-relaxed text-slate-700">中国商務省は2026年11月末に、一部の高性能な脚式（歩行型）ロボットや人型ロボットを輸出管理の対象に加えると発表した。対象は機体だけでなく、AI学習ソフトや設計技術にも及ぶ。施行は12月29日からで、軍事転用の懸念が理由として挙げられている。米国企業のロボット調達への影響も指摘されている。</p>
-      <div class="grid md:grid-cols-3 gap-3 mt-5 text-sm">
-        <div class="bg-slate-50 rounded-lg p-3"><span class="font-semibold">許可制の導入</span><br>12月29日から輸出許可制を適用</div>
-        <div class="bg-slate-50 rounded-lg p-3"><span class="font-semibold">対象範囲</span><br>関節・手先技術、AI学習ソフトも含む</div>
-        <div class="bg-slate-50 rounded-lg p-3"><span class="font-semibold">市場の反応</span><br>中国ロボット株が下落、Unitreeは一時8%超安</div>
+  <section id="cluster-2" class="bg-white rounded-2xl shadow-sm ring-1 ring-slate-200 overflow-hidden">
+    <header class="px-8 py-5 bg-indigo-50 border-b border-indigo-100 flex items-center justify-between gap-4">
+      <h2 class="text-lg font-bold text-slate-900">2. エヌビディア製チップの中国流出・迂回問題</h2>
+      <span class="shrink-0 text-xs font-semibold bg-indigo-600 text-white rounded-full px-3 py-1">8件</span>
+    </header>
+    <div class="p-8 space-y-6">
+      <div>
+        <h3 class="text-sm font-bold text-indigo-700 uppercase tracking-wider">概要</h3>
+        <p class="mt-2 text-slate-700 leading-relaxed">エヌビディアのAIチップが東南アジアや欧州経由で中国に流れた疑惑が、今週の最大の注目点になりました。米司法省は中国人実業家を起訴し、Megaspeed関連の大規模な不正輸出事件として追及しています。台湾でもAIサーバー74台の中国向け密輸が発覚し、米台が共同捜査に入りました。内部告発者の解雇訴訟など、企業のコンプライアンス問題にも広がっています。</p>
+        <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">ハイライト：</span>米司法省が25億ドル規模のチップ密輸事件で起訴を進めた。台湾法人の社員が関与したとされるAIサーバー74台の流出が判明した。規制当局の対応をめぐり、米議員がラトニック商務長官を追及する動きも出ている。</p>
       </div>
-      <h3 class="font-bold text-slate-900 mt-7 mb-3">個別ニュース</h3>
-      <ul class="space-y-4">
-        <li class="border-l-2 border-rose-200 pl-4">
-          <a class="font-medium hover:text-rose-600" href="https://news.google.com/rss/articles/CBMigwJBVV95cUxNSkhpQkdpN1EwNGxBajh5eTlCeTRfTzltRElzeTgtcmRyN20zV0ZOa2dYZFozd1BpV3B2anZOOVR2bDhxZjZVT3pQMlh1OWZ6UG9FUkR4Yl8yMXo3ampGUmZBbGVNcDdXdWg1QnZ4YmJXVFNxTnZIWXBSTy1MbXhMNHd4aG9RanJOU3pzc2VCYUQ2S3JDZXlxM2I0ak1rd2xFRTJyOVl3dUVkcjBjX0stb2Y4LWU0MFMxWjNTcTJmcURzMlZqaFh5eFhVbjlFZHlkSHZ0dTBsWndrU2lYV0gtMnlKWnVVYWRRSldBcjMyd1RFY09zWG80dXhObzRkZV9lOXpSOW9iYVVLdw?oc=5" target="_blank" rel="noopener">高度な脚式ロボット、関節・手先技術の輸出に12月29日から許可制</a>
-          <div class="text-xs text-slate-500">2026-12-01 ｜ 許可制の詳細（関節・手先技術を含む）</div>
-          <div class="origin">原文：China to require export licences for advanced legged robots, robot joints and dexterous-hand technology from 29 December</div>
+      <ul class="divide-y divide-slate-100">
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdjMtenZlRGRXRHRuNTRocUtFSlQtOXRWQnhOTHdQanFNdEVZUmNlZTFXblN3eHBXalFaMWNMLWYtWVgzM3k5eTFDT2RickNUbjY0YmVETEFFZGdEeTBUcmg5dFZHcHVhTVhQM3FEMDJpLTBudEliNm5TcE1wR1B1SFVXUEc3TG1DYnhXc2RTQlNMbUFyTmNfNnRxckFINzdZb2I3TTJPSk1xT0pGMlhEOGVvWkVWNUlYdk9qbERpWERLUE56OWEwWm9VMm9Fdkhhd3EyTEtOanEwS25xbWx3LdIB4AFBVV95cUxPbW1nOGhoeWtjRm1TU0xXczJGVXlwOEphamhtLUp2UDFzVEdFUTJ2MTJpUUVVWnJlVWtWS1NEN2FmX1EzdkN2YVJsdjFtSXd6YzJtZEdDZWhDeFdtTkpraHJOWkFSUnd2VTNWT1YzMjl1dTJaWVlOTXhfUkJTSW9weVIyYjU5b1N3S0hPQ25ld1JHWGlzODNsc19jNExMdXByQktwb0dsaXVraGxGVGpGWFJCX2N5WFRWX1dvTXVqcE9UVnpIRWx0OWJLYmlQVFZ1czRkY1Y0a3IzNlhCYm02Mg?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米国、Megaspeed関連幹部を25億ドル規模のエヌビディアチップ密輸事件で起訴</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：US indicts Megaspeed-linked executive in US$2.5b Nvidia chip-smuggling case</div>
         </li>
-        <li class="border-l-2 border-rose-200 pl-4">
-          <a class="font-medium hover:text-rose-600" href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOVmxvZHdWVnNidjdDbTZnZ3gxRG9NcUllMzRSRVFYZmtWRk9TcVlTOF9wdHNVTFJYajJKN0w4LThKZ252TjNzX2dMMjh5VmRJYTFuT2p2d09vWnVDQ1pLbm1KdEpyUV9DcS1CbjNLTTlzTmRIVW41SkxraW90NlJodTV4RnVsU2VkSVNWZVY2bHdHMElsb2RLMk9pWXV1R2xIcUpfajZvMkE4am4tVEZXNDRLYTg3UjVkal9PTQ?oc=5" target="_blank" rel="noopener">中国、人型ロボットなどとソフトウェアを輸出規制</a>
-          <div class="text-xs text-slate-500">2026-12-04 ｜ 人型ロボット本体は一部対象外、ソフトウェアは対象に含まれるとの報道</div>
-          <div class="origin">原文：China Imposes Export Controls on Humanoid and Other Robots, Components and Software</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTExeFhHV0VMSnNtazhyd3ZPa0hpNDdfcFNDdWJkbFRuRm1Qc21Rd0l0eEhXWWdQODRoLUpCMERZM0VDdE55OVBTWWxxb0tPZUNHRjNpN3l0bU5wb1ppUFhhRWtPU1B3SDNEYmMzMnBGLWRCN3FwTnliWEZVUEMwcEE3ZDRuN25uanZtTlE5SGREMEh5ZVNqdDFFTVdyMlNxdG00ak1lekFoUjNBWWNTellRdHRhVTY5VHBzbDdNOUJGdWZLQ3N3UENxbEZaT2xn?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">Megaspeed代理の中国人幹部がエヌビディアAIチップを中国へ転用したと米起訴状が指摘</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges</div>
         </li>
-        <li class="border-l-2 border-rose-200 pl-4">
-          <a class="font-medium hover:text-rose-600" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTTJNc3NDdHFVVExLMGd5X2pLTjlIMEV2U2FRMTJBeTRNVTJ2TGlqZVl2TWVjU0Ewd0h1ZlVCMGhKV2VEQUp1UVlMcWpqWnNwYk5ENDVwVjBHSWcyX2t0by1fa28wMUFGVUdnMzdoMkFxVndlQzlpNHlZVnh1ZGlEYkdPbHNUUnE3c3lhbFdnS1N5UE95aVY2M25MNVBDa0l2YmtNU28yQ0Q?oc=5" target="_blank" rel="noopener">中国ロボット規制、Unitree株が8%急落</a>
-          <div class="text-xs text-slate-500">2026-12-02 ｜ 株価への影響</div>
-          <div class="origin">原文：China Tightens Robot Export Controls, Unitree Shares Plunge 8%</div>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBfWXlwQk9QTURENlFTc0V2V0tYX1RKc2I1bTV5aXJaYndfaE5ydlZ1ZDg4OVVDVzBpWHJ5NUVnOTZscWV2aUYtb2VwZ1VzRXZHTEN0dW9hcUFZcTJNSkh2c1ZVN3pEY2tyRk5YOU1xOXlqT0Nf?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">Nvidia台湾法人社員関与のAIサーバー74台が中国へ密輸出…米・台湾が共同捜査</a><div class="text-xs text-slate-500 mt-1">2026-12-07 ・ Google News</div></li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">台湾、米国と協力しAIサーバーの中国向け迂回輸出を調査</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-07 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Taiwan working with US to investigate transshipment of AI servers to China</div>
         </li>
-        <li class="border-l-2 border-rose-200 pl-4">
-          <a class="font-medium hover:text-rose-600" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2ZuWS1pWFpySHZuWDZhR1JPdG1pdEhuODF4V2hfSTBJNXMwSEtBRFBLcThjSkVaa19jQTUzQVJXLTFiZkF1ODRZTEdTR0REX2hEV2pqMlFNR2UyeGliNDk4dXB6dXgzbGZVQjhnUko5andYM1hlNlZEZXZxUjFlMUk2TGRsTEhIYll1bU5GZDVVTm5GYUo1M2wwZXRDei1ub3p6cy1KMjY?oc=5" target="_blank" rel="noopener">中国の新規制、米国のロボットハードウェア調達を阻む可能性</a>
-          <div class="text-xs text-slate-500">2026-12-01 ｜ 米国のロボット調達への影響</div>
-          <div class="origin">原文：China's new export rules may block US access to robotics hardware</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQSlRheEJUN2xUYVVyNEpBTG5Kdjc3d3RKdjRQVnVROFJkRU1iU2FMTW5hWlY3WnlsWVlkNElKRGZfNmtEWmZKV2pHSnRrVEw1enptM0hZRjN1a1VxcXBaWnRsUzNtV1NLN0tSQlpINmg4UEJ6NGNOWmx0TUhfdkhfNkxGVjkwMTVzdGFOeTZnNEJCNExya3lsY0VwZWhWUQ?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">エヌビディアの対中チップ問題が深刻化、台湾と米国が違法AIサーバー出荷を共同調査</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-07 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Nvidia's China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments</div>
         </li>
-        <li class="border-l-2 border-rose-200 pl-4">
-          <a class="font-medium hover:text-rose-600" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2ZVVUd4LUtDRVBFV2J1N3MxVU9lX0tNVXFJcnBQM2lNZ1R2NFFvOUIxZS1zSnVhck92V25qQWY1dm1LSl8wLWFROTcxVlpXa2I2Nnc1LUtlZnIzMUdRYV9SaWs1RFU5NmxfdGJqSm50Q1Bpams3blF0MVNfdi1rUzdIV3BFY3QyYW84bmdIXzlsemhMa1dQNTBsc0REc2ZGVkR4ZGkxTzR0MndQb0FITHF0NnBfd9IBuwFBVV95cUxQaVJzNlktZUNYZW1paEpQOFduUFBicXBlUm1lVFlQSDI1MU1uWWpZbDVBdjFpZ3hibkFmandNNjFhQndUVDZHUGM5bjEyQ3ZIVU1pZ0RBRTNZZThyS2V0TFVnZEdRUy1CYk15MTQ3RnVFSEhnb0hmWUtrN3M5QlZSS1BGZEUzdDRtSi1WdVAxYi14R280c01NZGRZTnFKOWhTODNjMTkydDFjTnZkcWRucFk3TUJlSWR3VEhz?oc=5" target="_blank" rel="noopener">米政府、中国事業のリスクについて企業に警告</a>
-          <div class="text-xs text-slate-500">2026-12-01 ｜ 米政府機関による企業向け警告</div>
-          <div class="origin">原文：Trump administration issues new warning to U.S. companies about risks in China</div>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQdTZHRGJsRDhZWGhGT3lYc2E2N1FDNzlDNHo5US1vVVpUbTJzc2pWMXN0VU1CcnVkVHVpUHpuZWtqaVA0MXdSUHpUclFnUFBqdW1pd2hMcVJrTTRURXV1VXpHM3BqX2tHSVlrWTNuejE5TV94SXR1V2tYMC0xd1kwRHRKZ2x1VGPSAYwBQVVfeXFMUHMybDBxZ2VyNzRrRnJNMVp3U0pTN2xJY1B2VWt3YVI1cmVDY083eU9SblpQNGJ6SXpNdlVXTkg0NzcxRGVrbERvZEtpb2FxdF9GbUh5aWxfYkw0QnlERVJfX3lSaWVLMjE1RXpoZHk5a2xZTlBzV2h4WU1tbFJxVEFEekZuS05Ub0F2NW8?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、エヌビディアのAIチップの東南アジア密輸ルートがふさがれ欧州経由で搬入</a><div class="text-xs text-slate-500 mt-1">2026-12-08 ・ Google News</div></li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNckxvRVFKQkVPYTdsM05hM1B5OWdTQXk0VWgtd25fQVU3OGdnN2c0ajRPdEd4amkxMXV1VWI1WF9oR1JRREhJYUR6WjJlUk5NejMwWHJSOGpCdGFNZHFLSkRkeU1XUGJoZFRuV1BGYnZFTFV2VDNfWEw2blBzMGxjd0tHcFR0NkpJOWU4bVhnR1Z0MjF0RmpFckhkVjlmQ2I4cFdjTVJqOA?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">Supermicro訴訟：販売担当者が中国向けエヌビディア取引を指摘していた</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-11 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Supermicro Lawsuit: Sales Director Flagged China Nvidia Deal</div>
+          <div class="text-xs text-slate-500 mt-1 italic">補足：同件は2026-12-10 にも別媒体で配信されています（<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYU10SmJiOEg1SExiZFYyekxsZVZBanZMdEhrb1M1djJvb1I4SFRfQU8tcllwTjBqaEIwRjZqaXlYYWNXeFNhZlE3NzN6dWFLOUliZzNnSl92QUhDQXQ1bjFmSnJhSlVNWnV3OFRVdnlxZ1p0cmNTdDQ2Q3JsN1dUcUN2aDU2ZkdzQXFibnI5Y2pjRHF2NmJiV1JWX2U1UWJuS1pXQkNlYUxDUU0?oc=5" target="_blank" rel="noopener" class="text-indigo-600 hover:underline">2026-12-10 の記事</a>）。</div>
+        </li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2xhcG5nOUdEaHlIQ1BsNWR3QWIzbTFJYVQ1YzZuSzBpVDhzVjdnNno5V3kwZHJPNmw1SlJxSnVDNW8wU1Z4WHNRWURJdmhGZ3VfWGM1aXMycTk0LWw2ZFV5VTBibkFfQ216UDBLREFqaG9KU2VycVpLc2wyZ0IyVXY2cG9vVHBMcDNRYXQ1N084RDdBVi1lQ2lpM2FzNjdST1NoNE9MNzE4RVlD?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">エヌビディア、米輸出規制を迂回する秘密合意を結んだと報道</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-08 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Nvidia made secret China deal to circumvent US export controls: report</div>
         </li>
       </ul>
     </div>
   </section>
 
   <!-- Cluster 3 -->
-  <section id="cluster-3" class="scroll-mt-6">
-    <div class="flex items-baseline gap-3 mb-4">
-      <span class="bg-amber-500 text-white text-xs font-bold px-3 py-1 rounded-full">CLUSTER 03</span>
-      <h2 class="text-2xl font-bold text-slate-900">中国のレアアース・重要鉱物の供給管理</h2>
-      <span class="text-sm text-slate-500">個別ニュース 5件</span>
-    </div>
-    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-7">
-      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
-      <p class="text-sm leading-relaxed text-slate-700">中国は供給網への影響力を強めている。米国向けの金属規制の一時停止は2027年1月27日まで延長されたが、AI関連の供給リスクは解消されていない。ゲルマニウムは輸出規制と減産により需給が逼迫し、1年で約99%上昇した。日本は南鳥島沖のレアアース開発に3000億円規模の投資を進め、中国依存からの脱却を狙う。</p>
-      <h3 class="font-bold text-slate-900 mt-7 mb-3">個別ニュース</h3>
-      <ul class="space-y-4">
-        <li class="border-l-2 border-amber-200 pl-4">
-          <a class="font-medium hover:text-amber-600" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWEhnVC0tV1pfZTRETE9ZcUZ0SkwwUUhYOGhmWWZmdURNOHhZYVZtMnM4YUtEckVwSTFvZlQ0dWpPX3BVWWRreHpabHNzNWJDV0NNSDM2VDFxd1FwRldjMUFMWVl5SUg3N1lHWTJlbGJoaWt0RVdPem55NzVMb3B6ZF94ZDRvNzlpU2M0QjBPNXpfUmlKSzVGd1NPaHh1dTJuUUJmNE9NcWlfQXZ4U3RYd2wwdE1HaUhs?oc=5" target="_blank" rel="noopener">中国、米国向け金属規制の一時停止を1月27日まで延長</a>
-          <div class="text-xs text-slate-500">2026-12-06 ｜ AI供給リスクは未解決のまま</div>
-          <div class="origin">原文：China extends U.S. metals-ban pause to January 27, leaving AI supply risks unresolved</div>
+  <section id="cluster-3" class="bg-white rounded-2xl shadow-sm ring-1 ring-slate-200 overflow-hidden">
+    <header class="px-8 py-5 bg-indigo-50 border-b border-indigo-100 flex items-center justify-between gap-4">
+      <h2 class="text-lg font-bold text-slate-900">3. 中国の対抗的輸出管理・資源規制</h2>
+      <span class="shrink-0 text-xs font-semibold bg-indigo-600 text-white rounded-full px-3 py-1">9件</span>
+    </header>
+    <div class="p-8 space-y-6">
+      <div>
+        <h3 class="text-sm font-bold text-indigo-700 uppercase tracking-wider">概要</h3>
+        <p class="mt-2 text-slate-700 leading-relaxed">中国は両用品目（軍民両用品目）の輸出管理を整備し、規制の対象を広げています。四足・歩行式ロボットの輸出規制は12月29日から実施されます。レアアースやガリウムなどの資源規制も、米中関係の交渉材料として運用されています。技術目録の改正草案にはAI関連技術も追加される見通しです。</p>
+        <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">ハイライト：</span>歩行式ロボット関連品目の輸出管理が12月29日から始まる。両用品目の調査・執行の規則案が公表され、意見募集が行われている。2023年以来初めて、米国向けのガリウム輸出が少量認められた（規制は維持）。</p>
+      </div>
+      <ul class="divide-y divide-slate-100">
+        <li class="py-3"><a href="https://www.jetro.go.jp/biznews/2026/12/ed42c3666c65b802.html" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、一部の歩行式ロボット関連品目について12月29日から輸出管理を実施</a><div class="text-xs text-slate-500 mt-1">2026-12-13 ・ JETRO（安全保障貿易管理）</div></li>
+        <li class="py-3"><a href="https://www.jetro.go.jp/biznews/2026/11/92c8066787f3657e.html" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国商務部、両用品目の輸出管理に関する調査・執行弁法案を発表、意見募集を開始</a><div class="text-xs text-slate-500 mt-1">2026-12-13 ・ JETRO（安全保障貿易管理）</div></li>
+        <li class="py-3"><a href="https://www.jetro.go.jp/biznews/2026/10/7ff8e9cb1624ef81.html" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国商務部など、輸出を制限・禁止する技術目録の第5次改正草案を公表、AI関連技術などを追加</a><div class="text-xs text-slate-500 mt-1">2026-12-13 ・ JETRO（安全保障貿易管理）</div></li>
+        <li class="py-3"><a href="https://www.jetro.go.jp/biznews/2026/10/2e5b9da6a2af43d6.html" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">両用品目輸出管理、税関の疑義確認に加え商務部の鑑別手続きを規定、当局の対応期限も明記</a><div class="text-xs text-slate-500 mt-1">2026-12-13 ・ JETRO（安全保障貿易管理）</div></li>
+        <li class="py-3"><a href="https://www.jetro.go.jp/biznews/2026/10/5bbba031dfd8b793.html" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">商務部と税関、中国との紛争を抱える国・地域に対してシールド掘削機の輸出管理を11月から実施</a><div class="text-xs text-slate-500 mt-1">2026-12-13 ・ JETRO（安全保障貿易管理）</div></li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVVFVFZzWl8xTW95UWRDcGFfN3lqYlhrQWs2SkVELUV3UnUzTnpUSzRQZkw2ZDk4aTk4SzdaX3E3VkR2NU9PanpBNmE1NzNmeWNJR0RSeXg5bkdqZE1DVWFuYnI5VnBYeTlkZEZ6R0l3Y2c3c1N4ekNRTkoyd09LTEtSWUFvNmtHWDAtUWFmZw?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、米国に対する貿易制限・輸出規制を拡大、ブルッキングス報告が指摘</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-13 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：China Expands Trade Restrictions and Export Controls Against US, Brookings Report Finds</div>
         </li>
-        <li class="border-l-2 border-amber-200 pl-4">
-          <a class="font-medium hover:text-amber-600" href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1TZlVzbUVEWjExQzc0Y2FXRVM1X0I5ekhXYS1qc2Z0cXpuNVlScVVCcG16X3c2MHdCTXZFS0I2WWJQb3c5NzVHRFRBTmpMdjhYRU85WXpuMUEwS1NhUkRGVlpPX0k4cVlQR1c1VUV2WUdBNE40?oc=5" target="_blank" rel="noopener">ゲルマニウム価格が1年で99%急騰、Korea Zincは来年から売上本格化</a>
-          <div class="text-xs text-slate-500">2026-12-04 ｜ 中国の輸出規制を背景に需給が逼迫</div>
-          <div class="origin">原文：ゲルマニウム価格が1年で99%急騰...Korea Zinc、来年から売上本格化</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFNHcjZXckhjUXNKYk9OVG1ZRFVZYXhRdWNqeUV3eUFVeE1oOVdDUjlIQURTRnNJZ1dzb18tSjUyQWhzZ1o3V1VNOE1HMzlPZ0lHd2RpRjBlMWUzY1ZNMlJRQkF6aEpoWmdXT1lBaVVkR0F0RDVlRUxQWml6SGF0NVIzSUJsWkNhX3JLU1hNOHLSAZYBQVVfeXFMTnV3V0lSOWZjbDFBQU5yOE9lZmFJWVVZN1FSa21RT2VLdGlSbDBmaWpQblJLLUt0Wmk3ZWwtclRDdGY1QW93ZmZ6TFJyNWRSejV6d0FUcExtZGxFd0RZQU9yTXI3eHBvdWo5MUUzalkwallPT1F0eXVhcEF6Y0lvQmpyUHZ3LVlJb0RGVGdKdGQxLUlRdTdB?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、「グレー」な迂回スキームへの対策として鉄鋼の輸出規制を強化</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-11 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：China tightens steel export controls to combat «grey» schemes</div>
         </li>
-        <li class="border-l-2 border-amber-200 pl-4">
-          <a class="font-medium hover:text-amber-600" href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DTU1hTjVBY0NtcC1mbHp2MXZ0RWs1RUpVenk0djNjd0hYaGlPSHVadXZMN3hNUlNYSWw5Y3NEZjFsaWJiMG5CNk83LUVXR1JpbkZJWA?oc=5" target="_blank" rel="noopener">日本、南鳥島沖レアアース開発に3000億円</a>
-          <div class="text-xs text-slate-500">2026-12-04 ｜ 中国依存からの脱却を狙う（仏メディア報道）</div>
-          <div class="origin">原文：日本が南鳥島沖レアアース開発に3000億円、中国依存脱却狙う―仏メディア</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxObllsX3YtVTFzS0lDODAwM3BpNGs2NVpVamIwRE9qQU5vdEFmQ3o5bmpvcUFKTVQ2S2hEUWZSZWxINmMtX3JwTEI4blMxS0tTOVRuTVcxczI3Y3Zka0VjZWxqamhsdGs4X05XUHZITW5HdE5IbDZHbHE1SDhDdnFZQk0wSFIyV2p5MzRFYV9nWEozMVlOU0dkYndTZERESTZRR2RIdjdnLTVfejdnYjROeWZNZjlsTmNpM1pJMlZNd1VUZlc4?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、2023年以来初の対米ガリウム輸出を承認も規制は据え置き</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-10 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：China approves first gallium shipment to US since 2023, but restrictions unchanged</div>
         </li>
-        <li class="border-l-2 border-amber-200 pl-4">
-          <a class="font-medium hover:text-amber-600" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSGVIbmtzQTFZeENmUUJfUy1CeGtvRFBLei1WR0ZZY2tyNWFna2h5QkVkSVNiSmpNNXVMQ2RXYVMyODBlYzVxNDNWUFIzM0NTLWF2aW5sUkFWYUlmd05DYkJvN096dU9zc3JGY0RKVVR2eTJYeHQ1c0dtX2tDVDhWMGZfRW9xRHR0?oc=5" target="_blank" rel="noopener">中国の輸出規制で変わる資源外交、日韓の対応は</a>
-          <div class="text-xs text-slate-500">2026-12-04 ｜ レアアースをめぐる資源外交への影響</div>
-          <div class="origin">原文：中国の輸出規制で変わりゆく資源外交の顔役 レアアースめぐり探り合い 資源乏しい日韓の方策は?</div>
-        </li>
-        <li class="border-l-2 border-amber-200 pl-4">
-          <a class="font-medium hover:text-amber-600" href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KS2NiOVFKS2J4WDBISUlrMjR3ejhUdVRGRVdWRXZtUHREWGFfTnpaRVM4aW0yQlZMNXR0bmQ1Z2ExRFVBYU5XUTlxQXFYQTBqUlZxUA?oc=5" target="_blank" rel="noopener">富士電機社員2人が中国で拘束、レアアース規制関連か</a>
-          <div class="text-xs text-slate-500">2026-12-06 ｜ 密輸容疑。レアアース規制との関連が報じられている</div>
-          <div class="origin">原文：富士電機社員2人が中国で拘束 レアアース規制関連か、密輸容疑</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTFBZRnZpRDdxU0VRT1lzZ1dqZ0ZTY0htMS00STllSmNrSXVjWGR1OXR5b1VvOHVTNmVvZ2VqTFU4am9qZ0FVVWFOZmdWekx0U2hFNGItdnd6Tjl4N1loVXZBNGVSRjhncHVHY1B6X25CU2F1M1UtYzZBU1pB?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国の新たな両用技術輸出規制、先進ロボットを対象に</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：New dual-use export controls target advanced robotics in China</div>
         </li>
       </ul>
     </div>
   </section>
 
   <!-- Cluster 4 -->
-  <section id="cluster-4" class="scroll-mt-6">
-    <div class="flex items-baseline gap-3 mb-4">
-      <span class="bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full">CLUSTER 04</span>
-      <h2 class="text-2xl font-bold text-slate-900">日独・日米豪比などの経済安保連携</h2>
-      <span class="text-sm text-slate-500">個別ニュース 4件</span>
-    </div>
-    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-7">
-      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
-      <p class="text-sm leading-relaxed text-slate-700">日本は半導体供給網の強化でドイツと連携し、中国を念頭に置いた経済安全保障の枠組みを広げている。日米豪比は協同調整センターの設置に向けて動いており、フィリピンとの経済連携も強化されている。来年7月には横浜で島サミットが開催される予定とされ、対中連携の場として位置付けられている。</p>
-      <h3 class="font-bold text-slate-900 mt-7 mb-3">個別ニュース</h3>
-      <ul class="space-y-4">
-        <li class="border-l-2 border-emerald-200 pl-4">
-          <a class="font-medium hover:text-emerald-700" href="https://news.google.com/rss/articles/CBMifEFVX3lxTE5hekxnODJkakZVek55ZEdiY0dVd0ZRUV85ejdNa0Vtd2trc05KeWRWVy1mTE1CNS1IYVNuR0lKb2wwU0RPc2MwRmNpTzZ3M0xUV3EwWmF6eWU1NzdOeGJwZ1RmYk5peHBnM0plbHhpMVhITjJrcVdzN25FUmY?oc=5" target="_blank" rel="noopener">日独、半導体供給網強化へ 中国念頭に経済安保で連携</a>
-          <div class="text-xs text-slate-500">2026-12-06 ｜ 日独の半導体連携</div>
-          <div class="origin">原文：日独、半導体供給網強化へ 中国念頭、経済安保で連携</div>
+  <section id="cluster-4" class="bg-white rounded-2xl shadow-sm ring-1 ring-slate-200 overflow-hidden">
+    <header class="px-8 py-5 bg-indigo-50 border-b border-indigo-100 flex items-center justify-between gap-4">
+      <h2 class="text-lg font-bold text-slate-900">4. 米中貿易休戦の延長・首脳協議</h2>
+      <span class="shrink-0 text-xs font-semibold bg-indigo-600 text-white rounded-full px-3 py-1">7件</span>
+    </header>
+    <div class="p-8 space-y-6">
+      <div>
+        <h3 class="text-sm font-bold text-indigo-700 uppercase tracking-wider">概要</h3>
+        <p class="mt-2 text-slate-700 leading-relaxed">トランプ大統領は米中の貿易休戦を延長する意向を示しました。中国も米中合意に基づく各種措置の暫定停止を2カ月延長しています。1月に予定されるトランプ大統領と習近平国家主席の会談（フロリダ州マイアミ）が、次の大きな節目とみられています。一方、AI分野の協議は停滞しているとの報道もあります。</p>
+        <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">ハイライト：</span>中国が米中合意に基づく措置の暫定停止を2カ月延長した。1月の首脳会談が、休戦の行方を左右する局面として注目されている。AI協議は停滞しており、半導体規制と切り離して進むかが焦点。</p>
+      </div>
+      <ul class="divide-y divide-slate-100">
+        <li class="py-3"><a href="https://www.jetro.go.jp/biznews/2026/11/dfd9100d347161f5.html" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、米中合意に基づく各種措置の暫定停止を2カ月延長</a><div class="text-xs text-slate-500 mt-1">2026-12-13 ・ JETRO（安全保障貿易管理）</div></li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaEhSM1hxX2k5N1o3eHVFdHFCWGF4UEdwWW1HTWxzdHNTeFhDZU9SRlczenhjTHp4czFrelVod19BWFRNajlKU0FRZEQxaUtfVktlT0dpbTMtaVhuaUpSQTIwLU4wVXk5OENuV2pHWHNvd19NSHk4aU5CSUhwdDYtUTFQRW5ZcXJKZWppYUFzVEZ1MTdOXzkxdnF0eTdqbER1ME1jemdPcnFleWh3Z0dzbWh3aVpxc1VRY2R5Um5nWkVIYmpUTHVuZg?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米中AI協議、トランプ・習会談を前に技術対立の高まりで停滞</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-13 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：US-China AI talks stall ahead of Trump-Xi meeting in Miami amid growing technology tensions</div>
         </li>
-        <li class="border-l-2 border-emerald-200 pl-4">
-          <a class="font-medium hover:text-emerald-700" href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DMW5DbDRQZlotM0MyS0ZEcDVwdjdmM3p2a2FIWkhXQ3RLeXJOd1FyNHYtVGFkNFYybkp4Qjd6NEtaOFAyMjFHekNacXYzTHBVTTRhX05EVWp6aHBDS01N?oc=5" target="_blank" rel="noopener">フィリピンを侮れない中国、日米豪比が協同調整センター設置へ</a>
-          <div class="text-xs text-slate-500">2026-12-03 ｜ 日米豪比の協同調整センター</div>
-          <div class="origin">原文：もはやフィリピンを侮れない中国、日米豪比が「協同調整センター」設置へ</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXBkVUFDUmc3ZTZLRkt5UE9WT1p0VU5wZG4tX2JVSXZiTXpRbjgwRjNxYUltOW1YRXY1eWpmRmRXUlNrUU9HLTJzVXJvc1hvQmctQk1fX1JfTmxGZnNTczhuUDdNZVB5VGRpc1ZnYjA0YkFqeHRIRjNfajF6NzhadXI2em9CUjVZeThBWlFtd2ZyRFNxR0oyRUpQLUt0a3hT?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">トランプ大統領、米中貿易休戦の延長意向を表明</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-11 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Trump: The U.S. and China intend to extend the trade truce</div>
         </li>
-        <li class="border-l-2 border-emerald-200 pl-4">
-          <a class="font-medium hover:text-emerald-700" href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ORENXVmdFUWxMRWFrdFQ1UFZDRzhWVHVSR0l0VDFtWnlKSERHNEFIRTAyTEt0WVE4aHczX3R3RDVCT1VCM0tNMDA2b2UxeE1icTdvTA?oc=5" target="_blank" rel="noopener">島サミット、来年7月に横浜開催へ</a>
-          <div class="text-xs text-slate-500">2026-12-04 ｜ 閣僚会合での合意。中国を念頭に経済安保で連携</div>
-          <div class="origin">原文：島サミット、来年7月に横浜開催=中国念頭、経済安保で連携―閣僚会合</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNRXl0Y21MUlNJaDMwcGdsSXptblhZbHl3RkFoUzJhV3hNVXVDcXBzaElTV1g2d2lFSkNoa0tGb3RnR2J6MDEtdkdWZUI1SjZYNFRsR04yQ0l4TjcwTUhyN2JjYlNDYnE5dEw4QWt2eHVuYlo1N29aVmJxY21pSUtlVjRhRkJtTzNuVUxJaTBsQjA3R1BWSW9vM2dDNA?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米中貿易休戦、1月の試練：トランプ・習のフロリダ会談へ</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-11 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：U.S.-China trade truce faces January test as Trump and Xi prepare Florida talks</div>
         </li>
-        <li class="border-l-2 border-emerald-200 pl-4">
-          <a class="font-medium hover:text-emerald-700" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxPNDNtUnBqbld6WHQwTTVCbXEwR1RyVTg1SlpkUmF1Z0cxXzhCeEZJZjc2WmRrYjBjVVRJSEIxbUZGSkxicWpIUEsyUU0yMTFtUS1SdVBveHJfNEFWQ000bHZXeklpdGR3djYza2wyNGdYcGRBSUVtLWZHWVN2NERua09KZkFrM2RZY09fU1cyYzYtcjk5dXRzaS1ndGNPY1RUZWIwREJLNVRUa2VzMWpKcFljT1lOWTBGel8ySXlWWnh2UWpYVEJaRFBYNWvSAcwBQVVfeXFMTTdxWFZSSzhVR2NYWVZzaHd1OVVjOFpFZlVUN2RyXzJzQU5mQmtpVGEzWEtWQTdLcFQtRU5Qd3h1SmdOdWxJZVZtUEZwNHo3SnVzazRLcFlBNW9Ib1VfSlFORjg0enNSYmE0Q3FhaVlnbnJsakliOHhXbmhoV3p2MmFOUW9wRVNrMTc1ZjgzZjg5VTdXcng2OV9CbDZfVHFfcnpzWUZ2MEhVUVJodXI2R1JDZy1QM1o5R2RHYjVYQU5qdFlIN3k4cDlqY1hI?oc=5" target="_blank" rel="noopener">米国、フィリピンと1.26億ドル規模の経済連携</a>
-          <div class="text-xs text-slate-500">2026-12-04 ｜ 経済安全保障の観点からの米比連携</div>
-          <div class="origin">原文：Not just security pals: US cements Philippine economic ties with US$126m deal</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTHNkNWpOYXFlMTVvTi1QdngzVXhVTVlNa1l0LVczWHZJaW5EbWp0Y0NYZVE3djJBTnJZNW1wWEJSb3NxWVFGbEtJRkhPM0RQYUtyUm1wSUl4TTFVY1VWeWJXX1dpcC1rS1VSdGxvSUxaTVRWMmdodmI2LXBhT3hnMENtem1wUERHVHlz?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米中貿易休戦延長がサプライチェーンに持つ意味</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-12 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：What The Us China Trade Truce Extension Actually Means For Your Supply Chain</div>
+        </li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">トランプ大統領、対中貿易休戦を延長すると表明</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-11 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Trump says US will extend trade truce with China</div>
+        </li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMiO0FVX3lxTE9XUFpoeE9GZzJZcDhReTJDZDRjbTAzdUZaTjNQTEdrTFpuQ01FWXhIaGpsakJXc3BVQmxB?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国の貿易黒字が1.16兆ドルに、ゴールドマンは休戦延長を予想</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-08 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：China's Trade Surplus Hits $1.16 Trillion as Goldman Sees Truce Extension</div>
         </li>
       </ul>
     </div>
   </section>
 
   <!-- Cluster 5 -->
-  <section id="cluster-5" class="scroll-mt-6">
-    <div class="flex items-baseline gap-3 mb-4">
-      <span class="bg-slate-700 text-white text-xs font-bold px-3 py-1 rounded-full">CLUSTER 05</span>
-      <h2 class="text-2xl font-bold text-slate-900">中国の対日姿勢の硬化</h2>
-      <span class="text-sm text-slate-500">個別ニュース 2件</span>
-    </div>
-    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-7">
-      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
-      <p class="text-sm leading-relaxed text-slate-700">中国政府は高市首相の発言に反発し、対日輸出規制を正当化する姿勢を示した。日本産ジクロロシランに対するアンチダンピング調査では暫定決定が出され、最大99.2%の保証金徴収が決まった。経済と安全保障の両面で日中間の緊張が続いている。</p>
-      <h3 class="font-bold text-slate-900 mt-7 mb-3">個別ニュース</h3>
-      <ul class="space-y-4">
-        <li class="border-l-2 border-slate-200 pl-4">
-          <a class="font-medium hover:text-slate-900" href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zVHZTWG11QXJmT1h3LTFOb19aU2NRZjc1aFo0aEJFWDAyYVYyeDd2R3NGcl9qbFNIUVNCVVpRRlZ5OXQxOXFlc3RjUU9UYVFpLVhNTHUzRmZ6TTBwRHB5djRtLTc?oc=5" target="_blank" rel="noopener">中国、高市首相に反発 対日輸出規制を正当化</a>
-          <div class="text-xs text-slate-500">2026-12-05 ｜ 高市首相発言への反発</div>
-          <div class="origin">原文：中国、高市首相に反発 対日輸出規制を正当化</div>
+  <section id="cluster-5" class="bg-white rounded-2xl shadow-sm ring-1 ring-slate-200 overflow-hidden">
+    <header class="px-8 py-5 bg-indigo-50 border-b border-indigo-100 flex items-center justify-between gap-4">
+      <h2 class="text-lg font-bold text-slate-900">5. 米国の中国製車両・通信・関税規制</h2>
+      <span class="shrink-0 text-xs font-semibold bg-indigo-600 text-white rounded-full px-3 py-1">8件</span>
+    </header>
+    <div class="p-8 space-y-6">
+      <div>
+        <h3 class="text-sm font-bold text-indigo-700 uppercase tracking-wider">概要</h3>
+        <p class="mt-2 text-slate-700 leading-relaxed">米国では中国製の連結車（コネクテッドカー）や中国車の市場参入を制限する法案が前進しました。上下両院の超党派議員が修正案で合意しています。中国商務部は米自動車大手を呼び出し、立場を表明しました。また米政府は、中国で事業を展開する米企業に事業リスクを勧告しています。</p>
+        <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">ハイライト：</span>中国車の米国市場への参入を禁じる法案で、上下両院の超党派議員が修正案に合意した。中国はGMなど米自動車企業を呼び出し、懸念を伝えた。対象はメルセデス・ベンツやボルボなど欧米メーカーにも及ぶとの見方がある。</p>
+      </div>
+      <ul class="divide-y divide-slate-100">
+        <li class="py-3"><a href="https://www.jetro.go.jp/biznews/2026/12/13e506449e52c3db.html" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国車の米国市場への参入禁止法案、上下両院の超党派議員が修正案に合意</a><div class="text-xs text-slate-500 mt-1">2026-12-13 ・ JETRO（安全保障貿易管理）</div></li>
+        <li class="py-3"><a href="https://www.jetro.go.jp/biznews/2026/12/9f0ce0e8970a6629.html" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">過剰生産に関する米301条関税案、中国と他国・地域の扱いに差異</a><div class="text-xs text-slate-500 mt-1">2026-12-13 ・ JETRO（安全保障貿易管理）</div></li>
+        <li class="py-3"><a href="https://www.jetro.go.jp/biznews/2026/12/aecda78fce0b7f3c.html" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米政府、中国で事業を展開する米国企業に事業リスクを勧告</a><div class="text-xs text-slate-500 mt-1">2026-12-13 ・ JETRO（安全保障貿易管理）</div></li>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE4zQ1RFbW5vc2Y3Q3NlLVZDTEtKQlRlZ1RQbTRlYTlZamZMcUxQaE5SX3YycG8wczFlaEkzcVFZNllhQk1GZy1VMG5nanh4dnRfZ3RzUWRxU3V2ZThoSUFTb2VpUHBKTTlROHczM3FVa28wYUln?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国商務部、GMなど米自動車企業を呼び出し「2026年コネクテッドカー安全法案」で立場表明</a><div class="text-xs text-slate-500 mt-1">2026-12-12 ・ Google News</div></li>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGdpRWZUUkpJdXphdVRIbnJLVnFxSG9DUDhLbW1GSlhHMzM5eXFFU3duaE8tbHMxeFFVaHhIclh2Q3dZMEI3S2pNd25hMFNwRGZZM0MtWnRmTnNpdXp1R2ZtSUZFZHNiNDluODF3ZXNTN1h1NmNaSUxrbXRrSVVHRUhkZw?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">メルセデス・ベンツやボルボまで射程圏内…米国の「中国車制限法案」の波紋に注目</a><div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div></li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOVS1kQlk2b0R1UkdITS11ZWgzMHdkUS1qMVZKazZQX0hoVDFlU1lhN3hrakswRTRja1pkRHV4UDdiSnc5U1RFSUJnYnltWUY4SUQ1VExlV1p1WGw5Nkx1TlVIMVhjWVlwVjUwNDM4RkFZR0xwVU1mcTVULUhFcUVZVzN3eV96dmRUNk5vZzhFbmlieXNSRDgxd1F2WE1wbnF5V0E?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米議会、中国製コネクテッドカーの排除法案を採決へ</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-07 ・ Google News</div>
         </li>
-        <li class="border-l-2 border-slate-200 pl-4">
-          <a class="font-medium hover:text-slate-900" href="https://www.jetro.go.jp/biznews/2026/09/d2f3568f66db6180.html" target="_blank" rel="noopener">中国、日本産ジクロロシランに対するAD調査で仮決定、最大99.2%の保証金</a>
-          <div class="text-xs text-slate-500">2026-11-30（データ掲載日／JETRO掲載・URL上は2026年9月） ｜ 対日アンチダンピング調査の仮決定</div>
-          <div class="origin">原文：中国、日本産ジクロロシランに対するAD調査で仮決定、最大99.2%の保証金を徴収</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZXFoVTVQdVpsWWpaYnZfc1VRVmEwX0t1TmJNR1M0Mk9zNDBMU190dGJkNXR2MWdiWHR1cjJfVkVfcW95ZmxPQ3h4N0NqRnN6NVo2ZjJmZWRpRExHcEhtVkl3V01oUDM5eW5tQ3Q0UFZ5Q2dBUGJ5WmtFVXljcnhLcE1aNXV2eWM5dUhNVWNJbHM3QWpXc3ViNHowNl8xR28xOC02V3dDU2NXWWt2WnZEMmNFclZybUdfOXNfOFhoWS1SRVJWM0RXVXdVUTdFYUtGRlNyMTJocVNRcEduS1Awbg?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国支配企業と結びつくコネクテッドカーやソフトウェアの販売を禁じる法案、上院での最終審議へ</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-11 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Detroit Free Press. The bill prohibiting the sale of connected cars or software linked to China-controlled companies is headed to the Senate for final passage.</div>
         </li>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82cEdfWjFEekY2c0FzYncxWVExZ09SZ3g0TU54dHR5cUhoanZTMm4yZF9lOFY1NUE3akpWZDFrOFZsOFJMbTJ0ak1ZVVhzeFZHeldsbENFaTV5dEtLcWR2QWFLS01QRnc?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国の関税率は全体で7.3%に低下、WTO加盟時の約束を下回る</a><div class="text-xs text-slate-500 mt-1">2026-12-11 ・ Google News</div></li>
       </ul>
     </div>
   </section>
 
   <!-- Cluster 6 -->
-  <section id="cluster-6" class="scroll-mt-6">
-    <div class="flex items-baseline gap-3 mb-4">
-      <span class="bg-violet-600 text-white text-xs font-bold px-3 py-1 rounded-full">CLUSTER 06</span>
-      <h2 class="text-2xl font-bold text-slate-900">中国の反発と米中対立構図</h2>
-      <span class="text-sm text-slate-500">個別ニュース 3件</span>
-    </div>
-    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-7">
-      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
-      <p class="text-sm leading-relaxed text-slate-700">中国政府は米国の半導体規制を「技術の鉄のカーテン」と批判し、対抗姿勢を強めている。米中の対立は半導体からロボット、AI分野へと広がっているとの分析も出ている。欧州では、米国のMATCH法案をめぐりオランダやEUが反対姿勢を示しており、同盟国との足並みが課題となっている。</p>
-      <h3 class="font-bold text-slate-900 mt-7 mb-3">個別ニュース</h3>
-      <ul class="space-y-4">
-        <li class="border-l-2 border-violet-200 pl-4">
-          <a class="font-medium hover:text-violet-700" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTlPS0JLcnNOVnVHSVpSTHlWLXlDYmNxV180VGxXcDZYbDNQSzd5SWw0MFRWNzJDWG1jRlJjRWI3bjAteG5fOEY3SnNDaDJFLVJzeXZSaVFGd2FhMHhKNHNvX1MycFRUTWkySzRCaWlxUEUtVEhvSkZ2c3BnSDliRm1VZ2pQWVVEMWVpNTFTU3hDR2FEQWc?oc=5" target="_blank" rel="noopener">中国、輸出規制を「技術の鉄のカーテン」と警告</a>
-          <div class="text-xs text-slate-500">2026-12-05 ｜ 中国の反発表明</div>
-          <div class="origin">原文：China warns of tech ‘iron curtain’ of export controls</div>
+  <section id="cluster-6" class="bg-white rounded-2xl shadow-sm ring-1 ring-slate-200 overflow-hidden">
+    <header class="px-8 py-5 bg-indigo-50 border-b border-indigo-100 flex items-center justify-between gap-4">
+      <h2 class="text-lg font-bold text-slate-900">6. 欧州の対中経済安保強化・ASMLの対中販売</h2>
+      <span class="shrink-0 text-xs font-semibold bg-indigo-600 text-white rounded-full px-3 py-1">7件</span>
+    </header>
+    <div class="p-8 space-y-6">
+      <div>
+        <h3 class="text-sm font-bold text-indigo-700 uppercase tracking-wider">概要</h3>
+        <p class="mt-2 text-slate-700 leading-relaxed">EUは中国への依存を減らすため、関税と輸出規制を組み合わせた計画に動き出しました。依存度が50%を超えた場合、不公正貿易調査なしで関税を課せる仕組みも示されています。オランダ政府は、ASMLの対中販売をさらに制限する米法案に反対しています。欧州と中国の経済摩擦が強まる中、欧州企業も難しい判断を迫られています。</p>
+        <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">ハイライト：</span>EUは対中依存の低減に向け、関税・輸出規制・キルスイッチ（遠隔停止）などを含む計画を発表した。米国のMATCH法案にオランダ政府が反発し、ASMLは中国向け販売への予期せぬ影響を警告している。</p>
+      </div>
+      <ul class="divide-y divide-slate-100">
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3enJaTFA2VWpGVHloSUtaOVdwMzVTYWprMTZRc0thYV85TzVGM2QxX0hKRjIzWUsyTk12bUotOXN0aUdjZ3BqVQ?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">EU、中国への依存脱却に向け関税・輸出規制計画を開始へ｜ブルームバーグ</a><div class="text-xs text-slate-500 mt-1">2026-12-07 ・ Google News</div></li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPOWVEWW1xT0NNeUJTYlhBb3ZYUklWS191ci1ROE5DSmJnazFXM1hFS3hScVZWT2NuRVVYNGFyS2FfRTI2dVMtWW93VTZJZUNXbTFEWkZNUlN3MU0tWFczcTRsZTZuTUg1bU8wM1VmOVJJS0ExbnBRMzVKQ00yQXJSaWFCQ0hBRWhwX1d2WnA0UTJtdHQxdGRPMXpFbkZCdWVIdmc?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">EU、事実上の対中経済防衛策を発表</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-10 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：EU rolls out economic defenses aimed at China in all but name</div>
         </li>
-        <li class="border-l-2 border-violet-200 pl-4">
-          <a class="font-medium hover:text-violet-700" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE0tLU16aE5qdWRxMnpjMmZTQ1hDWm5sdDBMcFVTbk96RXVpTTFyVHd4NVpKdGJUMXIzWU1qbU9pZS1uSE1HT0Q4ODNyMDVEX0l5OTBEb2ZYcHAwWlA0MUxqQk1wQVBXLXFDV2QxQWlfU0I?oc=5" target="_blank" rel="noopener">オランダ、ASMLの中国輸出規制を緩和する米MATCH法修正案を拒否</a>
-          <div class="text-xs text-slate-500">2026-12-05 ｜ 欧州側の反対姿勢</div>
-          <div class="origin">原文：オランダ、ASMLの中国輸出規制を緩和する米国のMATCH法修正案を拒否 - Investing.com</div>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ETVkwQnM2TDdpU2hyOXBmWnMwR3h4SUZINllQb2loZmlIeF9ORHVlM0ZnOXg5X3NZZnNtYjNOZThmdUpWbG9aRzBLaTlnbXM?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">EU、中国への依存度が50%を超えれば不公正貿易調査なしで関税賦課</a><div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div></li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1Yb01GV2hpSFhGYlIxQVllR0xrUHlkLXhZNXdGOXNjTUdqYlZSdmpOR0tmNTN5MVozeHYyd2d6bzF3NUZCbldyeE5RYjdXbE0yUnBTcjdsbFNMMlJVZ1dFMVI1MXo4NEpaZWJzQzgtZkpDTVhSSWc?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">EU、対中依存脱却へ「キルスイッチ」・関税・輸出規制の計画を準備</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-07 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：EU Moves to Break Free From Dependence on China! Plans to Deploy "Kill Switch," Tariffs and Export Restrictions</div>
         </li>
-        <li class="border-l-2 border-violet-200 pl-4">
-          <a class="font-medium hover:text-violet-700" href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBscGoxOU8xQmpTUGFQUTFHUnppa1BtekN1NFVOM3lDQUhzN29FemVVSzE0R3owcm4tbEhfUVVJVUg5OXF1Z0pFcUVfYXVKMXhqVFNWUGFWN18zdXE5OFc5VHdHemxiY3NzMGVlUXlrZWwwRDhjNUtn?oc=5" target="_blank" rel="noopener">米中の技術対立、AIチップからヒューマノイドロボットへ拡大</a>
-          <div class="text-xs text-slate-500">2026-12-03 ｜ 対立の拡大</div>
-          <div class="origin">原文：US-China Tech War Expands From AI Chips to Humanoid Robots</div>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaNzIwczUxSFdMMmxGMHpVckg0Z2tpQkRQWHpVNWtVNTdmUzRlZW1oY1VqTHVQV1EzSUFmT0liZGpRZV95ZGRzUHFzcnlGdDViZkF3MzdYS05Pc09tcmVnNHoxaFRZNzVQZWZjYmM4QUdDRmZaUGdvZXpHTktOQTVoR3ZWSTZnZEVoTDdFd0dTb0NZc3c?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">ASML、中国向け販売を制限しかねない米法案に警告</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-10 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：ASML warns on US bill that could curb its China sales</div>
+        </li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOX0VUWU43c3AzeS1vcXo5MjVRbW5fSXBjbUUzXzgyaEtDOWstakxmOFJXOFEyalZDZXU4dzM3ekJvalE3MzUwOHNlUUY1NEtJRzR4ODBKVkpVR185T1kzU3VHRVU2c2xjUVE2b05BdzdkUjNRbEZRLW1PZkpFZ3cxVTh4SDRmY2ZTaS0yaElxMnFCTFdHaFJ1eFVsaURrYUhFNUxoa3lrNW9vYWd0V0x3MXV3aFA?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">オランダ、ASMLの対中事業を厳しくする米法案に反発</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-08 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Netherlands Pushes Back Against US Bill Seeking Tighter Restrictions On ASML's China Business</div>
+        </li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3FaUkthMHZGaWFtWGZlT0F0bFljU20tNzhjR3lFTE5MOFVwa18xRWZNbWUyVmJERlhUbU55X0RQRm5KTEJ2Z2hocS1yd2dRbUpydDc3TWU2dnFtbTNoN20ydlBJWlRoMHJkTUp1LXdTUEpvRlBHZjNad19veUVLVUhTeXVJckNZLThmeXNOZ1lGNXMwSXpGQm0zMzRlcG5vOHBvazBURQ?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">EU、規制薬物の前駆体規制を前進、デザイナーケミカル対策も拡大へ</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-08 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：EU drug precursor rules advance as bloc backs broader controls on designer chemicals</div>
         </li>
       </ul>
     </div>
   </section>
 
+  <!-- Cluster 7 -->
+  <section id="cluster-7" class="bg-white rounded-2xl shadow-sm ring-1 ring-slate-200 overflow-hidden">
+    <header class="px-8 py-5 bg-indigo-50 border-b border-indigo-100 flex items-center justify-between gap-4">
+      <h2 class="text-lg font-bold text-slate-900">7. 日本の輸出管理・日本企業の現地リスク</h2>
+      <span class="shrink-0 text-xs font-semibold bg-indigo-600 text-white rounded-full px-3 py-1">5件</span>
+    </header>
+    <div class="p-8 space-y-6">
+      <div>
+        <h3 class="text-sm font-bold text-indigo-700 uppercase tracking-wider">概要</h3>
+        <p class="mt-2 text-slate-700 leading-relaxed">日本政府は、軍民両用技術の輸出管理を2027年1月から強化する方針を示しました。対象にはEV電池など6技術が含まれます。中国のレアアース規制に対応する措置です。一方で中国は、対日輸出規制を正当化する姿勢を強めています。中国で富士電機の社員2人が拘束されたことも報じられ、現地リスクが改めて意識されています。</p>
+        <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">ハイライト：</span>EV電池など6技術の輸出管理を2027年1月から強化する方針が示された。中国は高市首相への反発を背景に、対日輸出規制を正当化している。富士電機の社員2人が中国で拘束された（レアアース規制関連か、密輸容疑との報道）。</p>
+      </div>
+      <ul class="divide-y divide-slate-100">
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFByMXl1eUt0Rm1EbmF4OE8zcktlX1pWU284TF9UcTk0QzZib1duX1lTa1JMaEZnaXQyLUg2YkxSelF1THB1Q2hQblUycjVfXzh3T3cwRTQ1V0FEUUtNdTRWeGZCNjh6cDllWFpGYlIybThnQ3RKVUE?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">日本、中国のレアアース規制を受けEV電池など6技術の輸出管理を強化</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-08 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Japan to Tighten Export Controls on Six Technologies Including EV Batteries in Response to China's Rare Earths Restrictions</div>
+        </li>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9mU3lQMjlidlQzVE5wOFBfYW5Cd0RMaWxLU214VkVpd1F4ZjZabTFMZUhNOGx1T18xUWl1bHh0ckxUdmR5aFgyendvUWJvNFdFd3RjU19TeWNLa25aU09KazNTREpMVWtCNDZScDdldmtydkN3OUE?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">軍民両用技術の輸出管理強化へ 中国のレアアース対日規制念頭に 政府が27年1月開始</a><div class="text-xs text-slate-500 mt-1">2026-12-10 ・ Google News</div></li>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE91NEl2ME1YN3F1a0xZbGlRaS1pOHRuejMwdE04Ynd6cWU0OG1ERUh4LW1mUUdtRE1ONFdxeld0SjEtUUY4Vk8tRTJGa3pWSFNkaHRvVXg0Ul83X2NFV25meUxNOA?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、高市首相に反発 対日輸出規制を正当化</a><div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div></li>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KS2NiOVFKS2J4WDBISUlrMjR3ejhUdVRGRVdWRXZtUHREWGFfTnpaRVM4aW0yQlZMNXR0bmQ1Z2ExRFVBYU5XUTlxQXFYQTBqUlZxUA?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">富士電機社員2人が中国で拘束、レアアース規制関連か・密輸容疑</a><div class="text-xs text-slate-500 mt-1">2026-12-07 ・ Google News</div></li>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE1SMnlHQkJLWVA5X3lpYjkzQ1NxODBHVE1IZ2Z0R0VnV2tLX3RERmZfbnlvNG5HWmpJQ2QxU0NaWGZSVVQzNFN5bm5JZGtPUGFFR0lRZkxVcko0Rk4wUVA3UTJHaTZWSTJNZmc2YWVBN3l3bzR5ekVJ0gF8QVVfeXFMTXVuLXhxQWJGTmtkYks2R0VUeDJNRVNSWDNiLVhmc2R5RDdOOVlfaFc3MmFRcElFQmgwa096SnpOdGI0TnpMLTBVSDRKSi01c3RGZ09SUjl1dnZxVjk3dF9zNGpvQnl4QWxWY2l0YmpjTWdzM2N4dnFHWjBNSA?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">軍民技術、輸出管理強化へ 中国のレアアース規制念頭 政府、来月開始</a><div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Cluster 8 -->
+  <section id="cluster-8" class="bg-white rounded-2xl shadow-sm ring-1 ring-slate-200 overflow-hidden">
+    <header class="px-8 py-5 bg-indigo-50 border-b border-indigo-100 flex items-center justify-between gap-4">
+      <h2 class="text-lg font-bold text-slate-900">8. 中国の経済政策・AI自立の動き</h2>
+      <span class="shrink-0 text-xs font-semibold bg-indigo-600 text-white rounded-full px-3 py-1">6件</span>
+    </header>
+    <div class="p-8 space-y-6">
+      <div>
+        <h3 class="text-sm font-bold text-indigo-700 uppercase tracking-wider">概要</h3>
+        <p class="mt-2 text-slate-700 leading-relaxed">中国は2027年に向けて、経済の安定と成長を最優先にする方針を示しました。中央経済工作会議では、消費・雇用・所得を重視する姿勢が示されています。AI分野では、米国の半導体規制に対抗する国産化（AI自立）が加速しています。ただし、米国の規制が続けば、米中のAI技術格差は2027年に再び拡大するとの見方もあります。</p>
+        <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">ハイライト：</span>2027年の経済政策は、安定と成長、消費・雇用・所得を重視する方向。半導体規制に対抗して中国のAI自立が進んでいる。米中のAI技術格差は2027年に再び広がるとの分析がある。</p>
+      </div>
+      <ul class="divide-y divide-slate-100">
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNNVRzSjhHaVgwT1daMHQ4WEMyVS03MXRTQS1SYkdNaGY5Y3VJUVhfT3lmcE9uYjdjVG00eld3eHdhc0pIaUxHM2JVUkFiQ0F1VHpyM1R4WVNrUUZkTlhOSlBKZXpOMDhrWE9ydGdPT2tDUEdZRnI0cjFLNkwzQ1Z1SXNxUDlSZWc?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、2027年は経済の安定と成長を優先</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-07 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：China to prioritise economic stability and growth in 2027</div>
+        </li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBRV2MxOXNUZ2tYTVVDa1UzS2Y2SmJiSUNyME9qcDlQX1QxVDFNNW8zYlU1ZjlBczgyN0djdlRJalRkUU40R3Q3NUNfY29IMWdubFpBWExCNDVfeUh5emtud053ZFRGRmdHbkRZRw?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">2026年中央経済工作会議：安全保障・不動産・AIの三本柱</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-11 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Security Up, Property Out, and AI on Three Tracks at the 2026 Central Economic Work Conference</div>
+        </li>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE41Y1FyQlBScUlXU3F1STdmZzJnSEd3RWNuSzQ5U01fWmtEd0ozVTJ6ZHRQUFZuYzgzRlJ5Mk1lcmEtSHVBbVp2SkZfb1ZFQ0loTVFONGdLMlFLeVVO?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米中暗号戦争：米国の半導体規制に対抗する中国のAI自立</a><div class="text-xs text-slate-500 mt-1">2026-12-07 ・ Google News</div></li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiY0lGTnhwejlOY05XQW1ERUttSzBEOUFtYTE0VW1GZWwxc2pWbVhWdWxLTGY1eVhaT0tqUVNFRDNKYWJ1NHhYQlJXYmZzcHBkcjdFUA?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">ブルームバーグ・インテリジェンス、2027年に米中AI技術格差が再拡大と予測</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-07 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Bloomberg Intelligence Sees Wider US-China AI Technology Gap Next Year</div>
+        </li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9Nc3ZQa1UtYjM1aGhZM2I1cm5MVzF0RXp5N0d1RUhuLWIzamlPQWc3RlREd09PVUhTZmJkOTRWbVRjdnRETmRuSFdQZThzNUFKenJMZ09JMmpyb25yemNCVTR4Z0g4WXdrdklHaDhlQW1DNTAybnc?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">エヌビディア規制再開で米中AI格差が拡大、中国AI産業は2030年まで赤字の見通し</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-07 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Nvidia Restrictions Resume, Widening US-China AI Gap...China's AI Industry Seen Loss-Making Through 2030</div>
+        </li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUhIUVRBMkF6enlUUFhWaTVoMFlPTGhKaTAzM1lMOXZqMzV6MHpjWkpxa2xCaml5d1VTZnh5ZVlVamhLMTF2enc0Umh0OElIWGJDMjJ4eU10MF9mYzByV0wwMVZvclJTLWJWM1B6MEdUeUdZLVpOdDg5RW5ERWVhd3pXRjNMOTluSVNUVFB0WkQ1UUxuZEFGcXc5SVlXVEZ5?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国が世界の製造業の3分の1を占める、関係筋が明らかに</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-08 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：China Now Makes One Third of All Manufactured Goods, Sources Say</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Cluster 9 -->
+  <section id="cluster-9" class="bg-white rounded-2xl shadow-sm ring-1 ring-slate-200 overflow-hidden">
+    <header class="px-8 py-5 bg-indigo-50 border-b border-indigo-100 flex items-center justify-between gap-4">
+      <h2 class="text-lg font-bold text-slate-900">9. 違法調達・スパイ・化学品の摘発</h2>
+      <span class="shrink-0 text-xs font-semibold bg-indigo-600 text-white rounded-full px-3 py-1">5件</span>
+    </header>
+    <div class="p-8 space-y-6">
+      <div>
+        <h3 class="text-sm font-bold text-indigo-700 uppercase tracking-wider">概要</h3>
+        <p class="mt-2 text-slate-700 leading-relaxed">中国関連の違法な物資調達や情報活動の摘発が相次ぎました。米国ではメキシコの麻薬カルテル向けの化学品約46.8万キログラムが押収されています。中国当局は、敏感な化学品の違法取引に関わった26人を逮捕したと発表しました。オーストラリアでは、中国国家安全部のために香港の民主化活動家の情報を集めた疑いで男が起訴されています。</p>
+        <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">ハイライト：</span>米国で中国産化学品約46.8万kgが押収された（メキシコの麻薬カルテル向けの疑い）。中国が敏感化学品の違法取引に関わった26人を逮捕した。豪州では中国国家安全部のための情報収集容疑で起訴が行われた。</p>
+      </div>
+      <ul class="divide-y divide-slate-100">
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxNTk84YXV0UUQzX3oyMjc3dThyRS1pTENtcEZiVElxS212aXUwcmpodl9tUVFBVkxYQlVRRmxvTV9KZnZKbzdUZjlzc3FSTzVJZ1FoQ0NGeVhoYk9ZQmFVQjVvUVRlRzVZemctTzk2VDd6bVFNZG5JcjhhSTVOXzlFS1Z0dWpLdS0wdFptamZuWmZxT2lWYWhaSVRDUjV5SlZwTkpiVWJ3NlJLdUxBUUNnU2tZMWRNOXRkak81SUJ30gG-AUFVX3lxTFBVQm1lbFFwM0JrMjduNFhrMGl2Umw3d0FQbVRMdUdNTXU3Mm94QTFiODZoUlIwdVU3UjlWR0M5LTFYYV83Nzc0ZXdJVHg0WlBoRF8zZm1CQmlJTWM2S0dFdmVYZkFtUUZadHJzQTJiZlRUdFlxRHN1QklyS0VtNjdUYUhmWmpkbGpWM21aY1F4WklLUzRKWnYwV1NPSWdQREFGcHhoZzZUbmR5SDhvaFJtSmczQzd0d2RRUWJqb1E?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">米国、メキシコの麻薬カルテル向けの中国産化学品46.8万kgを押収</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：US seizes over 468,000kg of Chinese chemicals bound for Mexican drug cartels</div>
+        </li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxQM28yMXBMRXRnZ3RaWjlpTER4Zjd2bmcwY0syZHhmSW1JcVpENU05WEc4MEFja2lxQWZtXzJ1bWp2WEJCNlcwbVYyd2hVcmEzN0VKODNJbXZ6X2V6NUp3QlIwcS1fU1pXNjZLbXhSejNsMVFMZlhXbmZSS2FLTWtERDRNcw?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、敏感化学品の取引に関わった26人を逮捕</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-12 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：China arrests 26 suspects over sensitive chemicals trade</div>
+        </li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0kyM2wxa2pTY21jTTlwUHgyUlVDZnBqdkxGbS1KTVhKNzcwZ1d2VmdnZDFhNmdtekxEZV9iMUhuSjgwVkdMSVhWNVBPdnZTRE1mMkl6WS14RzZsNVl4cnQxRTVMRkk2aUV1WkR2X3BtRmdCbTVDMlpSQjd2V1dHaVc5bFlxOVpTcUg2NzJXQkNwN2c?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国産メタンフェタミン原料100万ポンド超を南部国境で押収</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-10 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：Over a million pounds of meth precursors from China seized at southern border</div>
+        </li>
+        <li class="py-3">
+          <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2xvd216cUpLM0R1UmNCZENyZVBxQXdMMThNZF9mSnNOZVQ4aXRPYTZpT2lGY1ZXWkVkY0R0TGZKSFRmZHgzN29lWklTSkhDOU5ZZEpFc0t1OVdZNEhPR1NuSUU2STF2NzctSlFJWFU2ZnlGcWI5WGNmbEszNjJWM3hLTm9HcVBBS2NJQUFwMkczRkM1eDJPaUlMTGVDOThEVHJzeG1MX2FlZWtLRHc?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国、敏感化学品の海外販売網を摘発</a>
+          <div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div>
+          <div class="text-xs text-slate-400 mt-0.5">原文：China dismantles network selling sensitive chemicals overseas</div>
+        </li>
+        <li class="py-3"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXBuSHR5cS1tSk5yblV0ekFxTGFDYWZwOXBhQ1lJVWpYSllmcElTczVHbnREaUROXzZRSGhIVUFJMGZmMEhQaGFsVjJaOHVmd01VN2hZVFJEWEdmM1FmVHVTRnBYNHAyLVRESjZOMDJJSGp1VUF1UFVlaGhjdXhZUXhPc2xCZHdwTXdpVldhUHAzLVlycUQyTmV4a05NY09QSFQzOWFPOA?oc=5" target="_blank" rel="noopener" class="font-medium text-slate-900 hover:text-indigo-700">中国国家安全部のために香港民主化活動家や政府高官の情報を収集した疑い、豪州当局が40歳の男を逮捕・起訴</a><div class="text-xs text-slate-500 mt-1">2026-12-09 ・ Google News</div></li>
+      </ul>
+    </div>
+  </section>
+
   <!-- 注記 -->
-  <section id="notes" class="bg-slate-900 text-slate-200 rounded-2xl p-8 scroll-mt-6">
-    <h2 class="text-xl font-bold text-white mb-4">全体の注意事項（注記）</h2>
-    <ul class="list-disc pl-5 space-y-2 text-sm leading-relaxed">
-      <li>本レポートは、対象期間（2026年11月30日〜12月6日）に収集された計399件の情報をもとに作成しています。個別ニュースは各クラスタの代表的な記事に絞っており、全件を網羅したものではありません。</li>
-      <li>掲載日は収集データの日付に基づきます。JETRO掲載記事の一部はURL上の年月（2026年9月・10月）と収集日が異なるため、記事の本来の公開日は原典をご確認ください。</li>
-      <li>ニュースのタイトルは日本語見出しはそのまま、英語見出しは日本語訳として掲載し、原文を併記しています。訳語は要約的な表現を含む場合があります。</li>
-      <li>各記事の内容は見出しと収集データの範囲に基づいています。記事本文は確認していないため、重要な判断の前には必ず原典にあたってください。</li>
-      <li>報道内容には未確認情報や当事者の見解が含まれる場合があります（例：流出疑惑、捜査、拘束事案）。事実関係は今後の公式発表で変わる可能性があります。</li>
-      <li>本レポートは情報の整理を目的としたものであり、法的助言や投資判断、取引判断の根拠として利用されるものではありません。</li>
+  <section id="notes" class="bg-slate-900 text-slate-200 rounded-2xl p-8">
+    <h2 class="text-lg font-bold text-white flex items-center gap-2">
+      <span class="inline-block w-1.5 h-6 bg-amber-400 rounded"></span>全体の注意事項（注記）
+    </h2>
+    <ul class="mt-5 space-y-3 text-sm leading-relaxed list-disc pl-5 marker:text-amber-400">
+      <li>本レポートは、2026年12月07日〜12月13日に収集されたニュース見出し（総件数293件）をもとに作成しています。見出しと配信情報に基づく要約であり、各記事本文の内容を確認したものではありません。重要な判断の前には原文をご確認ください。</li>
+      <li>掲載件数は、各クラスタ最大10件・内容の異なる記事を基準に抜粋した代表的な記事です。同一の出来事を複数媒体が報じたものは、代表的なものに統合しています。全件は含まれていません。</li>
+      <li>「Google News」の記事リンクは中継URLです。リンク先が直接記事に遷移しない場合があります。JETRO の記事は、JETRO サイトの直接URLです。</li>
+      <li>英語見出しの日本語訳は要約的な意訳であり、原文の正確な訳ではありません。原文は各見出しの下に併記しています。</li>
+      <li>報道内容には、政府・企業の発表、当局者の発言、関係者の情報に基づくものが含まれます。事実関係が未確定の内容（起訴内容、拘束事案、法案の審議状況など）は、今後の発表で変わる可能性があります。</li>
+      <li>本レポートは情報提供を目的とするもので、特定の投資判断や法的・行政的な判断を助言するものではありません。個別の案件については、専門家や関係当局にご相談ください。</li>
+      
     </ul>
   </section>
 
 </main>
 
 <footer class="max-w-5xl mx-auto px-6 py-8 text-center text-xs text-slate-400">
-  安全保障・輸出管理ニュース　週刊レポート（中国ver）｜対象期間：2026年11月30日〜12月6日｜情報件数：399件
+  安全保障・輸出管理ニュース　週刊レポート（中国ver）｜対象期間：2026年12月07日 〜 2026年12月13日
 </footer>
 
 </body>
