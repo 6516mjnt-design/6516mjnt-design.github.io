@@ -1,0 +1,201 @@
+/* ==========================================================================
+   1. 全ページ共通の基本設定
+   ========================================================================== */
+body {
+  font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  background-color: #f4f6f9; /* 落ち着いた薄いグレーの背景 */
+  color: #333333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 30px 20px;
+}
+
+/* 全体を中央に収めるコンテナ（ここをボタンの配置基準にします） */
+.container, .slide-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  position: relative; /* 【最重要】印刷ボタンが中央の枠線に揃うように基準化 */
+}
+
+/* ページ最上部のヘッダーデザイン */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+header img {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 15px;
+}
+header h1 {
+  font-size: 28px;
+  color: #1a365d;
+  margin: 0 0 12px 0;
+}
+header p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #4a5568;
+}
+
+/* 子ページ用のメインタイトル（画面中央上の文字）の位置微調整 */
+.main-title {
+  font-size: 28px;
+  color: #1a365d;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 40px;
+  width: 100%;
+}
+
+/* ==========================================================================
+   2. レイアウト設定（トップページ用・子ページ用の両方を完全にカバー）
+   ========================================================================== */
+
+/* 箱を並べるためのグリッド設定 */
+.category-grid, .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  width: 100%;
+}
+
+/* 各メニューカードの白いボックス */
+.category-card, .card {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* カード上部の青いタイトル部分 */
+.category-title, .card-header {
+  background-color: #2b6cb0; /* 綺麗な紺・青色 */
+  color: #ffffff;
+  padding: 14px 18px;
+  font-size: 16px;
+  font-weight: bold;
+}
+/* 子ページのh2やラベルの余白・文字サイズをリセット */
+.card-header h2, .row-label {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: inherit;
+  border: none;
+  padding: 0;
+  line-height: inherit;
+}
+
+/* カードの中の一覧を包む枠 */
+.link-list, .card-body, .button-group {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+/* 子ページの解説文（pタグ）の文字サイズ微調整 */
+.card-body p {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  color: #4a5568;
+}
+
+/* ==========================================================================
+   3. リンク（ボタン風デザイン）の共通設定
+   ========================================================================== */
+
+/* メニューへのリンクをすべて美しいボタン風にする設定 */
+.link-list a, .card-body a, .button-group a {
+  display: block;
+  padding: 10px 14px;
+  background-color: #f8fafc;
+  color: #2b6cb0;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* マウスを乗せたときの動き */
+.link-list a:hover, .card-body a:hover, .button-group a:hover {
+  background-color: #ebf8ff;
+  border-color: #bee3f8;
+  color: #2b6cb0;
+  transform: translateY(-1px);
+}
+
+/* 子ページ内（お釈迦様など）の箇条書き（ul/li）の点が出ないようにリセット */
+.card-body ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.card-body li {
+  margin: 0;
+  padding: 0;
+}
+
+/* ==========================================================================
+   4. 【改善】すべてのページで中央右上にぴったり揃う「印刷ボタン」
+   ========================================================================== */
+
+.btn-print {
+  position: absolute;    /* .container または .slide-container を基準に絶対配置 */
+  top: -30px;           /* 中央の箱の右上の綺麗な高さに配置 */
+  right: 0;              /* メインコンテンツの右端のラインにぴったり合わせる */
+  
+  /* ボタンをすっきりと小さく洗練されたサイズに */
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: bold;
+  
+  background-color: #6c757d; /* 落ち着いたグレー */
+  color: #ffffff;
+  border: 1px solid #5a6268;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+  z-index: 100;
+}
+
+.btn-print:hover {
+  background-color: #495057; /* マウスを乗せたら少し濃く */
+  border-color: #343a40;
+}
+
+/* ==========================================================================
+   5. 実際に紙へ印刷するときの最適化ルール
+   ========================================================================== */
+@media print {
+  /* 印刷時はボタンや不要要素を自動で非表示 */
+  .no-print, .btn-print, header img {
+    display: none !important;
+  }
+
+  /* ★ここに移動すれば、画面表示時は消えず、印刷するときだけ消えるようになります */
+  /* .no-print { display: none !important; } は上の行に含まれているのでこれでOKです */
+
+  body {
+    background-color: #ffffff;
+    padding: 0;
+  }
+  .category-card, .card {
+    box-shadow: none;
+    border: 1px solid #cbd5e0;
+    page-break-inside: avoid;
+  }
+}
