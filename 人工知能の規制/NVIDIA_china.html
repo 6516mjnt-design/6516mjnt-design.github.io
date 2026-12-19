@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NVIDIAの競合メーカー（米国・中国）</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      line-height: 1.6;
+      color: #333;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    h1 {
+      border-bottom: 2px solid #333;
+      padding-bottom: 10px;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #555;
+      font-size: 0.95rem;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+    h2 {
+      border-left: 5px solid #666;
+      padding-left: 10px;
+      margin-top: 40px;
+      background-color: #f9f9f9;
+      padding-top: 5px;
+      padding-bottom: 5px;
+    }
+    h3 {
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+      margin-top: 25px;
+      color: #444;
+    }
+    ul, ol {
+      margin-bottom: 20px;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .note {
+      background-color: #f0f0f0;
+      padding: 10px 15px;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      margin-top: 12px;
+      margin-bottom: 20px;
+    }
+    .toc {
+      background-color: #f7f9fa;
+      border: 1px solid #e1e4e8;
+      border-radius: 6px;
+      padding: 15px 20px;
+      margin: 20px 0 30px;
+    }
+    .toc-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #333;
+      border-bottom: 1px solid #d1d5da;
+      padding-bottom: 5px;
+    }
+    .toc-list {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin-bottom: 0;
+    }
+    .toc-list li {
+      margin-bottom: 8px;
+    }
+    .toc-list a {
+      color: #0366d6;
+      text-decoration: none;
+    }
+    .toc-list a:hover {
+      text-decoration: underline;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #f7f9fa;
+      color: #333;
+      font-weight: bold;
+    }
+    tr:nth-child(even) td {
+      background-color: #fcfcfc;
+    }
+    .tag-us { color: #0366d6; font-weight: bold; }
+    .tag-cn { color: #b31d28; font-weight: bold; }
+    .tree {
+      font-family: monospace, monospace;
+      background-color: #f7f9fa;
+      border: 1px solid #e1e4e8;
+      border-radius: 4px;
+      padding: 12px 15px;
+      margin: 15px 0 20px;
+      line-height: 1.7;
+      font-size: 0.92rem;
+    }
+    .caution {
+      background-color: #fff8e1;
+      border: 1px solid #f0d78c;
+      padding: 10px 15px;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      margin-top: 12px;
+      margin-bottom: 20px;
+    }
+    .src {
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>NVIDIAの競合メーカー（米国・中国）</h1>
+  <p class="subtitle">更新日：2026年12月19日（前版：2026年10月22日）</p>
+
+  <nav class="toc">
+    <div class="toc-title">目次</div>
+    <ul class="toc-list">
+      <li><a href="#section0">0. 要点サマリー</a></li>
+      <li><a href="#section1">1. 全体マップ：3つの競争軸</a></li>
+      <li><a href="#section2">2. 米国勢</a></li>
+      <li><a href="#section3">3. 中国勢</a></li>
+      <li><a href="#section4">4. 技術比較と留意点</a></li>
+      <li><a href="#section5">5. 規制と市場環境</a></li>
+      <li><a href="#section6">6. 今後の論点と見るべき指標</a></li>
+      <li><a href="#section7">7. 長期の異端領域（参考・未確定）</a></li>
+      <li><a href="#section8">8. 見解：日本の半導体開発に関する論点</a></li>
+      <li><a href="#refs">9. 出典</a></li>
+    </ul>
+  </nav>
+
+  <div class="note">
+    米国の代替チップ（ASIC含む）の存在感が増す一方、中国では国産GPU・NPUの出荷と上場が急拡大しています。NVIDIAは市場シェアで依然として優位ですが、その構図は変わりつつあります。<br>
+    <strong>一言でいうと：NVIDIAへの挑戦は「汎用GPU」「クラウド大手の自社チップ」「推論特化」の3方向から進んでいます。</strong>
+  </div>
+
+  <div class="caution">
+    <strong>読み方の注意：</strong>性能比較や出荷台数は、企業発表・業界誌報道・アナリスト推計に基づくものが大半で、独立検証された数値ではありません。AMDやファーウェイが示す性能は自社比較に基づきます。数値は比較の目安として扱ってください。
+  </div>
+
+  <h2 id="section0">0. 要点サマリー</h2>
+  <ul>
+    <li><strong>NVIDIAの市場シェアは依然として高い。</strong>あるアナリスト推計（2026年5月時点）ではAIチップ市場の約70%を占めるとされ、そのシェアは徐々に低下する見通しです。</li>
+    <li><strong>米国での最大の変化は「クラウド大手の自社チップ」。</strong>GoogleのTPUが外部販売・外部クラウド提供へ踏み出し、AnthropicやMetaが大規模採用を発表。AWS Trainiumも拡大中です。</li>
+    <li><strong>AMDは2026年後半にMI450/MI455Xとラックスケール製品「Helios」で本格的に挑みます。</strong>Metaとの大型契約（MI400系を含む）が報じられています。</li>
+    <li><strong>NVIDIAも自社の製品ラインを広げて対抗しています。</strong>2025年12月、推論向けGroq技術のライセンスとGroq主要人材の取り込み（約200億ドル規模）を実施し、GTC 2026で「Groq 3 LPU」を発表しました。Rubinと組み合わせて推論のデコード工程を担う構成です。</li>
+    <li><strong>中国では国産GPU・NPUの上場ラッシュが続いています。</strong>MetaX、Moore Threadsが科創板に上場（2025年12月）、Birenも香港に上場（2026年1月）。ファーウェイは超ノード（SuperPoD）による大規模集積で対抗しています。</li>
+    <li><strong>対中輸出は「H200のみ条件付きで解禁」の状態です。</strong>米国は2025年12月にH200の対中輸出を承認し（売上の25%を米政府が受領）、中国側もNDRCが個別承認する仕組みを整え、2026年に一部納入が始まりました。</li>
+  </ul>
+
+  <h2 id="section1">1. 全体マップ：3つの競争軸</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 22%;">競争軸</th>
+        <th style="width: 38%;">代表的な勢力</th>
+        <th style="width: 40%;">NVIDIAへの脅威の性質</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>汎用GPUで正面競争</strong></td>
+        <td><span class="tag-us">AMD</span>（Instinct）／<span class="tag-cn">摩爾線程・沐曦・壁仞・燧原・天数智芯</span>（国産GPU）</td>
+        <td>CUDAに代わる環境（ROCm、中国独自ソフト）をどこまで整えられるかが勝負。</td>
+      </tr>
+      <tr>
+        <td><strong>カスタムASIC（クラウド大手の自社設計）</strong></td>
+        <td><span class="tag-us">Google TPU</span>、<span class="tag-us">AWS Trainium</span>、<span class="tag-us">Microsoft Maia</span>、<span class="tag-us">Meta MTIA</span>、<span class="tag-cn">Baidu 昆侖芯</span>、<span class="tag-cn">Alibaba 平頭哥（T-Head）</span></td>
+        <td>大手顧客の社内需要を奪う形。NVIDIAの販売台数そのものを減らす力が大きい。</td>
+      </tr>
+      <tr>
+        <td><strong>国家主導の代替インフラ（中国）</strong></td>
+        <td><span class="tag-cn">ファーウェイ（Ascend＋Atlas超ノード）</span>、<span class="tag-cn">寒武紀（Cambricon）</span></td>
+        <td>規制で先端チップが入らない中、システム規模で補う戦略。中国国内の需要を吸収。</td>
+      </tr>
+      <tr>
+        <td><strong>推論特化の新アーキテクチャ</strong></td>
+        <td><span class="tag-us">Cerebras</span>（WSE-3／CS-3）、<span class="tag-us">Groq</span>（LPU。NVIDIAがライセンス取得）</td>
+        <td>学習より推論（トークン生成の速さ）で差別化。NVIDIAは買収ではなくライセンス＋人材獲得で取り込む形を選択。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="section2">2. 米国勢</h2>
+
+  <h3>2-1. 主要企業の比較</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 18%;">企業・製品</th>
+        <th style="width: 27%;">現状（2026年12月時点）</th>
+        <th style="width: 27%;">強み</th>
+        <th style="width: 28%;">課題・留意点</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>AMD<br>Instinct MI355X → MI450/MI455X／Helios</strong></td>
+        <td>MI355Xが現行。MI450系は2026年に投入予定で、サンプル出荷が始まったと報じられています。ラックスケール製品「Helios」は72GPU構成。</td>
+        <td>HBM4を1GPUあたり432GBと大容量。Ethernetベースのオープン規格のスケールアップ構成。Metaが数十億ドル規模のMI400系購入を報じられている（AMD株の取得オプションも付帯）。</td>
+        <td>AMDは「NVIDIAのRubinを上回る」と主張しますが、顧客による実機評価と、ソフト（ROCm）の成熟度が採用を左右します。MI500は2027年予定。</td>
+      </tr>
+      <tr>
+        <td><strong>Google<br>TPU（Ironwood＝v7）</strong></td>
+        <td>Ironwoodは2025年11月に一般提供開始。最大9,216チップの1ポッド構成。Anthropicは最大100万基のTPU（2026年、1GW超）に加え、2027年以降3.5GW規模に拡大と発表。Metaはクラウド経由のTPU利用契約を締結（2026年2月）、自社設置用の購入も協議中と報道。</td>
+        <td>学習・推論の両方で大規模運用の実績（Gemini 3の学習にも使用と報じられる）。Broadcomと組んで外部販売の流れを作り、大口顧客を獲得。</td>
+        <td>CUDA非互換のため、移行にはJAX/XLA等のソフト整備が必要。次世代v8は学習用と推論用に分ける方針と報じられています。</td>
+      </tr>
+      <tr>
+        <td><strong>AWS<br>Trainium 3 → Trainium 4</strong></td>
+        <td>Trainium 3（3nm）は2025年12月に発表。AnthropicのProject Rainierで大規模運用。外部販売は2027年に開始予定と報じられています。2026年3月、Cerebrasの推論チップをデータセンターに導入する提携を発表。</td>
+        <td>大規模な自社需要（Anthropic）により、顧客が容量を買い占めるほどの需要。Amazonは「同等GPUより価格性能比が高い」と主張（2025年の株主向け書簡）。</td>
+        <td>社外顧客への本格販売は2027年以降の見通し。GTC 2026では、Groq 3 LPUを百万基超のNVIDIA GPUと組み合わせて導入する方針も示され、NVIDIAとの併用も続きます。</td>
+      </tr>
+      <tr>
+        <td><strong>Microsoft<br>Maia 200</strong></td>
+        <td>2026年1月に発表。TSMC 3nm、1,400億超のトランジスタ規模。GPT-5.2の提供やMicrosoft 365 Copilotで稼働中と報じられています。</td>
+        <td>OpenAIとの協業もあり、自社モデルと社内サービスの推論コストを下げる狙い。</td>
+        <td>初代Maia 100は実稼働に至らず、Maia 200も設計変更で約6か月遅延したと報じられています。Nadella CEOはNVIDIAとAMDの購入継続を明言。</td>
+      </tr>
+      <tr>
+        <td><strong>Meta<br>MTIA</strong></td>
+        <td>MTIA 100／200が稼働中。2026年3月に300〜500世代（2027年までの展開）を発表。</td>
+        <td>推薦・広告など自社ワークロードに最適化。</td>
+        <td>大規模なNVIDIA（Vera Rubin含む）購入、AMD採用、Google TPUの利用も並行しており、自社ASICは「補完」の位置づけ。</td>
+      </tr>
+      <tr>
+        <td><strong>Intel<br>Gaudi／Jaguar Shores</strong></td>
+        <td>Gaudi 3はAIアクセラレータとして採用が限定的。後継のJaguar Shoresは2027年の投入予定とされます。</td>
+        <td>x86 CPUとの組み合わせによる既存顧客基盤。</td>
+        <td>AI GPUでの存在感は現時点で小さく、今後の製品計画の遅れが懸念されます。</td>
+      </tr>
+      <tr>
+        <td><strong>Cerebras<br>WSE-3／CS-3（CS-4発表）</strong></td>
+        <td>ウェハー1枚をチップとする構造。AWSとの提携により、Trainium（学習側）とCS-3（デコード側）の組み合わせで推論を高速化。</td>
+        <td>推論（特にトークン生成）の低遅延性能。</td>
+        <td>大規模な学習用途での実績は限定的。顧客集中のリスクあり。</td>
+      </tr>
+      <tr>
+        <td><strong>NVIDIA（参考）<br>Vera Rubin／Groq 3 LPX</strong></td>
+        <td>Vera Rubin（VR200 NVL144／NVL72）は2026年後半に出荷予定。GTC 2026で、Groq由来のLPUを256基搭載する「Groq 3 LPXラック」を発表し、Rubinと組み合わせる構成を示しました。</td>
+        <td>CUDAエコシステムの厚み。Groq技術のライセンス＋人材獲得で推論の新領域を取り込んだ。</td>
+        <td>Groq取得の形態（非独占ライセンス）が、競争を残す形式として規制当局や業界の注目を集めています。Rubin CPXは構想から外れた可能性が指摘されています。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>2-2. 米国勢の全体傾向</h3>
+  <ul>
+    <li><strong>「大手顧客が自社設計する」傾向が強まっています。</strong>学習・推論のコストを下げる狙いで、Google、AWS、Microsoft、Metaが相次いで自社チップを拡大。カスタムASIC市場は年率40%台で成長するとの推計もあります（推計値のため留意）。</li>
+    <li><strong>Broadcom・Marvellが設計パートナーとして重要です。</strong>自社設計の大手ASICの多くを両社が支えており、供給面で「NVIDIAの対抗インフラ」を担っています。</li>
+    <li><strong>AMDは「NVIDIAの第二の選択肢」として、大口契約で存在感を確保しつつあります。</strong>ただし、大規模な実運用での実績はこれからです。</li>
+  </ul>
+
+  <h2 id="section3">3. 中国勢</h2>
+
+  <h3>3-1. 主要企業の比較</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 18%;">企業</th>
+        <th style="width: 27%;">現状（2026年時点）</th>
+        <th style="width: 27%;">強み</th>
+        <th style="width: 28%;">課題・留意点</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>ファーウェイ（Huawei）<br>Ascend＋Atlas超ノード</strong></td>
+        <td>Ascend 950PR（2026年Q1、推論・推薦向け）、950DT（2026年Q4、学習・デコード向け）を投入予定。Huawei Connect 2026では、Atlas 950 SuperPoDが商用利用段階に入ったと発表。Atlas 950は8,192基構成（1,024基の超ノードも2026年10月に稼働と報道）。</td>
+        <td>自社開発のHBMを採用。チップ単体での遅れを、数千〜数万基を束ねる超ノードで補う。既存の「Atlas 900 A3 SuperPoD」は1,000台以上の導入と発表。第三者報道では2026年上半期のAscend出荷は約57.2万基（国内シェア28%）と推計。</td>
+        <td>先端プロセス（TSMC 3nmなど）へのアクセスが制限され、SMICの製造能力に依存。消費電力・発熱・規模拡大の制約が指摘されています。CANN（開発環境）はオープンソース化され、PyTorchやTritonに対応していますが、CUDAの成熟度には届かないとの見方が多い。</td>
+      </tr>
+      <tr>
+        <td><strong>寒武紀（Cambricon）</strong></td>
+        <td>2025年の売上は65億元（前年比+453%）、純利益20.6億元で黒字転換。2026年第1四半期の売上は28.9億元（+160%）。上位5社で売上の約9割を占めると報道（顧客集中が特徴）。</td>
+        <td>中国国内の大手テック企業向けに大口受注を獲得。主要なオープンソースモデル（DeepSeek、Qwen等）への対応を表明。</td>
+        <td>次世代「思元690」の量産が遅れていると報道。供給網の制約が業績の不確実性要因です。</td>
+      </tr>
+      <tr>
+        <td><strong>摩爾線程（Moore Threads）</strong></td>
+        <td>2025年12月5日に科創板（STAR Market）に上場。2026年上半期の売上は17.4億元（+147%）で、2025年通期を上回りました。香港での上場計画も発表。</td>
+        <td>汎用GPU「MTTシリーズ」（S5000等）が大規模販売段階へ。創業者は元NVIDIA中国代表。</td>
+        <td>研究開発費が巨額で、利益面ではまだ赤字の可能性が高い。2025年の売上は15億元（+243%）。</td>
+      </tr>
+      <tr>
+        <td><strong>沐曦（MetaX）</strong></td>
+        <td>2025年12月に科創板に上場。2025年売上は16億元（+121%）。2026年第1四半期は5.6億元（+75%）ですが、純損失は継続。次世代汎用GPU「C600」の量産販売を開始。</td>
+        <td>元AMDのエンジニアが創業。フルスタックのGPU・計算基盤を提供。</td>
+        <td>黒字化は未達。規模は寒武紀より小さい。</td>
+      </tr>
+      <tr>
+        <td><strong>壁仞科技（Biren）</strong></td>
+        <td>2026年1月に香港市場に上場（初値は発行価格を大きく上回る）。2025年売上は10.3億元（+207%）も、依然として大幅な赤字。</td>
+        <td>高性能GPU「BR100」シリーズ。大規模GPU市場を狙う。</td>
+        <td>損失が続き、量産規模と顧客基盤の拡大が課題。</td>
+      </tr>
+      <tr>
+        <td><strong>燧原科技（Enflame）</strong></td>
+        <td>科創板への上場申請が受理（2026年初頭）。テンセントが主要な支援者。</td>
+        <td>クラウド向けAIアクセラレータに特化。ByteDance・Tencentでの採用も報じられています。</td>
+        <td>上場後の業績開示が今後の注目点。</td>
+      </tr>
+      <tr>
+        <td><strong>天数智芯（Iluvatar CoreX）</strong></td>
+        <td>2025年売上は10.3億元（+91.6%）、損失継続。</td>
+        <td>汎用GPUを中国国内データセンター向けに展開。</td>
+        <td>利益化の見通しは不透明。</td>
+      </tr>
+      <tr>
+        <td><strong>昆侖芯（Kunlunxin／Baidu）</strong></td>
+        <td>Baiduが子会社の独立上場（香港でのIPO申請）を計画中。ByteDanceが一部で試験・採用と報じられています。</td>
+        <td>クラウド大手の社内需要を背景に、大規模な自社利用が可能。</td>
+        <td>外部顧客の拡大はこれから。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>3-2. 中国勢の全体傾向</h3>
+  <ul>
+    <li><strong>上場ラッシュと資金調達が続いています。</strong>MetaX、Moore Threads（いずれも科創板、2025年12月）、Biren（香港、2026年1月）に加え、Enflameや百度の昆侖芯なども上場準備中。香港の上場制度を活用する動きも目立ちます。</li>
+    <li><strong>売上は急拡大、利益はまだ限定的です。</strong>寒武紀のように黒字化した例もありますが、他は赤字が続きます。国内の代替需要（政府・大手テックの国産化方針）が売上を押し上げています。</li>
+    <li><strong>「数」で勝負する超ノード戦略。</strong>ファーウェイは「単体で劣る分、数千〜数万基を束ねる」路線を明確にしており、徐忠軍（Xu Zhijun）氏は2027年から、AI学習の多くが950DT搭載の超ノード上で行われると述べています。</li>
+  </ul>
+
+  <h2 id="section4">4. 技術比較と留意点</h2>
+
+  <h3>4-1. 性能比較の読み方</h3>
+  <p>単体チップの性能は、世代、製造プロセス、メモリ（HBM）の供給で決まります。米国の先端品（Blackwell、Rubin）と中国の国産チップの差は一般に「1〜2世代」とされますが、独立した比較は公開されていません。ファーウェイは、規模（超ノード）と統合性で差を埋める戦略を取っています。</p>
+
+  <div class="tree">
+    <strong>【比較時に見るべき指標】</strong><br>
+    ├── ① <strong>単体性能</strong>（FP8・FP4の演算性能、HBM容量・帯域）<br>
+    ├── ② <strong>システム性能</strong>（ラック・超ノード単位のスループット、トークン当たりコスト）<br>
+    ├── ③ <strong>製造・供給</strong>（先端プロセス、HBM調達、先端パッケージング）<br>
+    ├── ④ <strong>ソフトウェア</strong>（既存のPyTorch等からの移行コスト、学習・推論の安定性）<br>
+    └── ⑤ <strong>電力・冷却</strong>（データセンターの設置制約。超ノードでは特に重要）
+  </div>
+
+  <h3>4-2. ソフトウェア生態系（CUDAが依然として強い）</h3>
+  <ul>
+    <li><strong>NVIDIA CUDA：</strong>多数の開発者が依存する環境。学習・推論の双方で既存資産が多い。</li>
+    <li><strong>AMD ROCm：</strong>オープン化を進めていますが、CUDA資産からの移行は依然として課題。</li>
+    <li><strong>Google TPU（XLA／JAX）：</strong>Anthropic、Metaなどの大口顧客で本格運用。大手顧客がソフト整備を自ら担うことで、外部展開の障壁を下げています。</li>
+    <li><strong>ファーウェイ CANN：</strong>オープン化され、PyTorchやTritonに対応。推論では実用段階とされる一方、学習時の分散処理や細かい最適化では、CUDAに一日の長があるとの指摘が多い。</li>
+    <li><strong>中国の国産GPU各社：</strong>DeepSeek、Qwen、GLM、Kimi等の大規模モデルへの対応を表明。国内需要を背景に、ソフト面の対応は急速に進んでいます。</li>
+  </ul>
+
+  <h2 id="section5">5. 規制と市場環境</h2>
+
+  <h3>5-1. 米国の対中輸出規制</h3>
+  <ul>
+    <li><strong>H200の対中輸出を条件付きで承認（2025年12月）。</strong>売上の25%を米政府が受け取る仕組みで、チップは米国を経由して第三者機関の検査を受けてから中国に再輸出されます。</li>
+    <li><strong>2026年1月16日から個別審査（case-by-case）に移行。</strong>5月半ばまでに、アリババ、ByteDance、テンセント、JD.comなど約10社が承認されたと報じられています。</li>
+    <li><strong>Blackwell以降は対象外。</strong>NVIDIAは、H200の後継チップについて中国向け輸出ライセンスの申請をしないと表明しています。</li>
+    <li><strong>議会の動き。</strong>AIチップの対中輸出を一定期間禁止する法案（SAFE Chips Act等）が提出されていますが、現時点で成立はしていません。</li>
+  </ul>
+
+  <h3>5-2. 中国側の対応</h3>
+  <ul>
+    <li><strong>国家発展改革委員会（NDRC）が、購入ごとに個別承認する仕組みを整備。</strong>1社あたりの配分（1万基単位）を設け、国内チップとの併用を促す狙いと報じられています。</li>
+    <li><strong>2026年にByteDance・テンセント向けのH200納入が開始。</strong>ただし、NVIDIAの中国市場シェアは大幅に低下し、一部報道では「ゼロに近い」とされています。</li>
+    <li><strong>国産化の加速。</strong>ファーウェイは2026年に約75万基の950PR生産を目指すと報じられていますが、生産能力の制約から目標に届かない可能性も指摘されています。</li>
+  </ul>
+
+  <h2 id="section6">6. 今後の論点と見るべき指標</h2>
+  <ul>
+    <li><strong>AMD MI450／Helios の実機評価：</strong>2026年後半のデリバリー開始と、Metaなど大口顧客の本格展開が試金石。</li>
+    <li><strong>Google TPUの外部販売：</strong>Anthropicの3.5GW拡大（2027年〜）が実現するか。Metaが自社設置用に購入するかどうか。</li>
+    <li><strong>AWS Trainium 3の外部販売（2027年予定）：</strong>社外顧客の獲得が、クラウド大手の自社チップ戦略の成否を示します。</li>
+    <li><strong>ファーウェイの超ノード出荷と950DTの量産：</strong>2026年Q4の投入が計画どおり進むか。2027年以降の中国国内の大規模学習での採用状況。</li>
+    <li><strong>中国GPU各社の黒字化：</strong>寒武紀以外が損益分岐を超えられるか。上場後の四半期決算が判断材料。</li>
+    <li><strong>対中輸出規制の行方：</strong>H200の実際の出荷量、議会の規制法案の動き、中国政府による輸入承認の運用。</li>
+    <li><strong>推論分野の再編：</strong>NVIDIAのGroq 3 LPX、AWSのTrainium＋Cerebras、Google TPUの推論向け世代。推論コストを軸とした競争が次の焦点です。</li>
+  </ul>
+
+  <h2 id="section7">7. 長期の異端領域（参考・未確定）</h2>
+  <p>以下は現時点で商用化の見通しが立っていない研究段階の技術であり、競合の評価対象としては扱いません。</p>
+  <div class="tree">
+    <strong>【将来の代替候補（研究段階）】</strong><br>
+    ├── ① <strong>低ビット量子化LLM（1ビット化など）</strong>：安価な計算資源で大規模モデルを動かす発想<br>
+    ├── ② <strong>フォトニクス（光）コンピューティング</strong>：電気抵抗を避け、計算速度と電力効率の改善を狙う<br>
+    ├── ③ <strong>バイオコンピューティング</strong>：生体細胞を使った計算。低消費電力の可能性を探る<br>
+    └── ④ <strong>エッジAI</strong>：データセンターに依存せず、端末側で推論を完結させる方向
+  </div>
+
+  <h2 id="section8">8. 見解：日本の半導体開発に関する論点</h2>
+  <p>10〜20年前、NVIDIAのGPUやCUDAは「ゲーム用」として評価が低かった時期があります。当時、その後の成長を見通せた専門家は多くありませんでした。日本の半導体企業の撤退は、短期の経済合理性を優先し、規格外の挑戦を許容しにくい組織風土の影響も大きかったと考えられます。ラピダスなどの国家プロジェクトも、「過去の成功のなぞり」に留まらない発想をどこまで取り込めるかが問われます。</p>
+
+  <div class="note">
+    <strong>提言（筆者の見解）：</strong><br>
+    既存の大企業の枠組みに依存しない、常識外れのアイデアを持つ人材やベンチャーを育て、失敗を社会で受け止める仕組みを整えることが、次世代の半導体・AIハードウェアを生み出す上で重要と考えられます。
+  </div>
+
+  <h2 id="refs">9. 出典（主なもの）</h2>
+  <ul class="src">
+    <li>AMD Financial Analyst Day 2025・Helios／MI450の発表報道（TechPowerUp, TechRadar, Tom's Hardware, Wccftech, Fierce Network）</li>
+    <li>SemiAnalysis「TPUv7: Google Takes a Swing at the King」（2025年11月）、Broadcomを通じたAnthropicとのTPU契約（ITPro, 2026年）</li>
+    <li>SiliconANGLE「Google and Meta reportedly strike new, multibillion-dollar AI chip deal」（2026年2月26日）</li>
+    <li>SemiAnalysis「The Everything Store Now Sells Annapurna Silicon」（2026年12月4日）、Bloomberg Government（2026年12月1日）、AWS・Cerebras提携報道（2026年3月）</li>
+    <li>Tom's Hardware「Custom AI ASICs examined」（2026年5月）、Microsoft Maia 200関連報道（2026年1月）</li>
+    <li>Huawei Connect 2026、MWC 2026、WAIC 2026での発表・報道（TechRadar, TrendForce, Mobile World Live, udn.com）</li>
+    <li>SMM Flash「Huawei Ascend 950DT...」（2026年10月21日）：出荷・シェアは第三者推計</li>
+    <li>SCMP「China see major shift ... Ascend 950DT」、Tom's Hardware「Huawei expects 12 billion in AI chip revenue...」（2026年）</li>
+    <li>上海証券取引所（SSE）：Moore Threads 2026年上半期決算（2026年8月11日公表）</li>
+    <li>SCMP「Cambricon, Moore Threads post sales jump...」（2026年2月27日）、TrendForce（2026年3月9日）、Tom's Hardware「Cambricon's Q1 revenue...」（2026年）</li>
+    <li>China Daily HK（2026年2月11日）、Caixin Global（2026年2月6日）：中国GPU各社のIPO動向</li>
+    <li>Bloomberg Law / Bloomberg Tax（2026年2月26日）、Tom's Hardware（2026年3月・5月）、TechRepublic（2026年5月15日）、TechCrunch（2025年12月8日）：H200の対中輸出関連</li>
+    <li>NVIDIA GTC 2026（2026年3月16日）関連報道：Groq 3 LPU、LPX、Rubin CPX（SiliconANGLE, Tom's Hardware, ServeTheHome, Yahoo Finance）</li>
+  </ul>
+
+</body>
+</html>
