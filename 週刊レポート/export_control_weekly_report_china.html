@@ -1,489 +1,296 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="2026年12月14日から20日までの中国関連・安全保障貿易管理ニュース週刊レポート">
-<title>安全保障・輸出管理ニュース　週刊レポート（中国ver）</title>
+<title>安全保障・輸出管理ニュース 週刊レポート（中国ver）</title>
 <script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#172033;--muted:#657188;--line:#e4e9f0;--blue:#234b75;--pale:#f4f7fb}
-html{scroll-behavior:smooth}
-body{background:#f5f7fa;color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI","Noto Sans JP",sans-serif}
-.hero{background:radial-gradient(ellipse at 85% 5%,rgba(92,139,190,.28),transparent 35%),linear-gradient(135deg,#101f35,#203e60 65%,#315778);color:white}
-.wrap{max-width:1080px;margin:auto;padding-left:22px;padding-right:22px}
-.panel{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 28px rgba(25,42,67,.045)}
-.kicker{letter-spacing:.18em;font-size:11px;font-weight:700;color:#a8c7e5}
-.hero h1{letter-spacing:-.035em;line-height:1.35}
-.meta-pill{border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.09);border-radius:999px;padding:7px 12px;font-size:13px}
-.section-title{font-size:21px;font-weight:750;letter-spacing:-.02em}
-.cluster{background:white;border:1px solid var(--line);border-radius:20px;padding:25px;margin-bottom:22px;box-shadow:0 8px 28px rgba(25,42,67,.04)}
-.cluster-top{display:flex;align-items:center;gap:15px;margin-bottom:20px}
-.cluster-no{display:grid;place-items:center;flex:0 0 48px;height:48px;border-radius:15px;background:#eaf1f8;color:#254d75;font-weight:800;font-size:17px}
-.cluster-heading{flex:1;min-width:0}
-.eyebrow{font-size:10px;letter-spacing:.17em;color:#718198;font-weight:800;margin-bottom:4px}
-.cluster h2{font-size:clamp(18px,2.4vw,22px);font-weight:750;line-height:1.5}
-.count{font-size:12px;color:#244b73;background:#edf3f9;padding:6px 10px;border-radius:999px;white-space:nowrap;font-weight:700}
-.overview{background:#f6f8fb;border:1px solid #edf0f4;border-radius:15px;padding:19px 20px;margin-bottom:20px}
-.section-label{font-size:13px;font-weight:800;color:#315778;display:flex;align-items:center;gap:8px;margin-bottom:9px}
-.dot{width:7px;height:7px;background:#5684b1;border-radius:50%}
-.overview p{font-size:14px;line-height:1.95;color:#39465a;margin:0}
-.news-heading{display:flex;justify-content:space-between;align-items:center;margin:0 2px 10px}
-.news-heading h3{font-size:14px;font-weight:800}
-.news-heading span{font-size:11px;color:#8490a1}
-.news-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
-.news-item{padding:14px 3px;border-bottom:1px solid var(--line)}
-.news-meta{display:flex;gap:10px;align-items:center;font-size:11px;color:#8490a1;margin-bottom:5px;flex-wrap:wrap}
-.news-meta time{font-variant-numeric:tabular-nums;color:#52657e;font-weight:700}
-.news-item a{color:#1d3654;text-decoration:none;display:block}
-.news-item a:hover{color:#28669e}
-.jp-title{font-size:14px;line-height:1.65;font-weight:650}
-.original{font-size:12px;line-height:1.65;color:#7b8797;margin-top:3px;overflow-wrap:anywhere}
-.toc a{display:flex;align-items:flex-start;gap:10px;padding:9px 11px;border-radius:10px;color:#31445d;font-size:12px;line-height:1.5;text-decoration:none}
-.toc a:hover{background:#f0f4f8}
-.toc a span{font-size:10px;color:#6383a4;font-weight:800;min-width:18px;padding-top:2px}
-.note-list li{margin:7px 0;line-height:1.8}
-@media(max-width:640px){.wrap{padding-left:14px;padding-right:14px}.cluster{padding:17px 15px;border-radius:16px}.cluster-no{flex-basis:40px;height:40px}.cluster-top{gap:10px}.overview{padding:15px}.overview p{font-size:13px}.jp-title{font-size:13px}.original{font-size:11px}.count{font-size:11px;padding:5px 8px}}
-@media print{body{background:white}.hero{background:#203e60!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.cluster,.panel{box-shadow:none;break-inside:avoid}a{color:inherit}}
+  body { font-family: 'Noto Sans JP', system-ui, sans-serif; }
+  html { scroll-behavior: smooth; }
+  .news-link:hover .news-title { text-decoration: underline; }
+  section { scroll-margin-top: 1.5rem; }
 </style>
 </head>
-<body>
-<header class="hero">
- <div class="wrap py-12 md:py-16">
-  <div class="kicker mb-4">WEEKLY BRIEFING / CHINA</div>
-  <h1 class="text-3xl md:text-4xl font-extrabold max-w-4xl">安全保障・輸出管理ニュース<br class="hidden sm:block">週刊レポート（中国ver）</h1>
-  <p class="mt-5 text-sm md:text-base text-blue-100">中国をめぐる輸出管理・技術覇権・重要資源・通商政策の動向</p>
-  <div class="flex flex-wrap gap-2 mt-7">
-   <span class="meta-pill">対象期間：2026年12月14日 〜 2026年12月20日</span>
-   <span class="meta-pill">情報件数：366件</span>
-   <span class="meta-pill">8クラスタ / 個別ニュース66件を掲載</span>
+<body class="bg-slate-100 text-slate-800">
+
+<header class="bg-gradient-to-br from-slate-900 via-slate-800 to-red-900 text-white">
+  <div class="max-w-5xl mx-auto px-5 py-12">
+    <p class="text-xs tracking-[0.3em] text-red-200 mb-3">WEEKLY SECURITY &amp; EXPORT CONTROL REPORT</p>
+    <h1 class="text-3xl md:text-4xl font-black leading-tight">安全保障・輸出管理ニュース　週刊レポート（中国ver）</h1>
+    <div class="mt-6 flex flex-wrap gap-3 text-sm">
+      <span class="bg-white/10 border border-white/20 rounded-full px-4 py-1.5">対象期間：2026年12月14日 〜 2026年12月20日</span>
+      <span class="bg-white/10 border border-white/20 rounded-full px-4 py-1.5">情報件数：366件（うち掲載ニュース <span id="total-shown">59</span>件）</span>
+    </div>
   </div>
- </div>
 </header>
-<main class="wrap py-8 md:py-10">
- <section class="panel p-6 md:p-8 mb-6">
-  <div class="flex items-center gap-3 mb-4"><span class="text-xs font-extrabold tracking-widest text-blue-700">EXECUTIVE SUMMARY</span><span class="h-px bg-slate-200 flex-1"></span></div>
-  <h2 class="section-title mb-4">エグゼクティブサマリー</h2>
-  <div class="space-y-3 text-sm leading-8 text-slate-700"><p>今週の中心テーマは、米中のAI半導体をめぐる技術・輸出管理競争である。米国ではNVIDIA製AI半導体の中国流入疑惑を受け、第三国経由の迂回や関係企業の管理、議会による執行監督が焦点となった。</p><p>同時に、米中首脳会談や貿易休戦延長の動きが報じられ、外交面では緊張管理が試みられている。ただし、首脳間の協力表明と、米議会・行政による規制強化論は並存しており、政策が一方向に緩和したとみなすことはできない。</p><p>中国のレアアース・重要鉱物管理は、半導体・防衛・先端製造の供給網に直接影響する戦略カードとして存在感を増している。日本企業にとっては、輸出許可の変動、価格上昇、調達先集中への備えが重要である。</p><p>中国側でも輸出管理制度の整備と対象拡大が進み、同時に半導体装置・AI技術の国産化、内需・政府調達政策、物流インフラ整備が進められている。米中対立は個別製品の輸出入を超え、技術・資源・産業政策・市場アクセスを包括する経済安全保障競争へ広がっている。</p></div>
- </section>
- <nav class="panel p-5 md:p-6 mb-9 toc" aria-label="目次">
-  <div class="flex items-center gap-3 mb-3"><span class="text-xs font-extrabold tracking-widest text-blue-700">CONTENTS</span><span class="text-xs text-slate-400">目次</span><span class="h-px bg-slate-200 flex-1"></span></div>
-  <div class="grid sm:grid-cols-2 gap-x-4 gap-y-1"><a href="#c1"><span>01</span>米中AI半導体戦争：輸出規制・密輸・規制執行の攻防</a><a href="#c2"><span>02</span>米中首脳外交・貿易休戦とAI技術交渉</a><a href="#c3"><span>03</span>レアアース・重要鉱物：中国の資源カードと日本の調達リスク</a><a href="#c4"><span>04</span>中国半導体産業の自立化とAI技術開発</a><a href="#c5"><span>05</span>中国の経済安全保障政策・輸出管理の拡大</a><a href="#c6"><span>06</span>中国製自動車・過剰生産と米欧の市場防衛</a><a href="#c7"><span>07</span>欧州・ドイツと中国の経済関係、供給網の再編</a><a href="#c8"><span>08</span>中国経済・産業構造と国際的な経済安全保障</a></div>
- </nav>
- <div class="flex items-end justify-between gap-4 mb-5">
-  <div><div class="text-xs font-extrabold tracking-widest text-slate-400 mb-1">WEEKLY THEMES</div><h2 class="section-title">テーマ別レポート</h2></div>
-  <div class="text-xs text-slate-400">全8クラスタ</div>
- </div>
- 
-    <section id="c1" class="cluster scroll-mt-24">
-      <div class="cluster-top">
-        <span class="cluster-no">01</span>
-        <div class="cluster-heading">
-          <div class="eyebrow">CLUSTER 01</div>
-          <h2>米中AI半導体戦争：輸出規制・密輸・規制執行の攻防</h2>
-        </div>
-        <span class="count">10件</span>
-      </div>
-      <div class="overview">
-        <div class="section-label"><span class="dot"></span>概要</div>
-        <p>今週の最大の焦点は、米国の対中AI半導体規制が、輸出時点の許可審査から、第三国経由の迂回・転売、最終使用者、さらには中国国内での利用までを視野に入れた執行へ広がっていることにある。NVIDIA製AI半導体の中国流入疑惑をめぐり、米国は関係企業・第三国拠点への制裁的措置を進め、議会では商務省の監督責任や規制運用の遅れが追及された。一方、規制対象チップへの中国側の需要は軍事・AI用途を含め根強く、規制の実効性と技術覇権への影響が問われている。報道には疑惑・当局者発言・政策案が混在するため、確定した事実と主張を区別して読む必要がある。</p>
-      </div>
-      <div class="news-heading"><h3>個別ニュース</h3><span>10件を掲載</span></div>
-      <ol class="news-list">
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-20</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWDlaQld5dlpJeWgySE5ISm55MV95M2NIYTdoN2RfVDNBVWRMaWVKS0Jqd0JoYVJJenBNQlVjTDNmVi1LSHJwLURKUUNuYVM1dElKVkRKMUQ2NThMNWgxMTZ3VzFtUkV6UXExMVhOenk3Y1Rl?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米商務省、中国流出のAI半導体に「遠隔作動遮断」義務化を推進...輸出管理を超え使用先まで管理</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-20</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdWdiRUdIckVBQjBwcENNZTNJem9INU9kRHlUc3FnU0U3eWs4QmduNlZjbnFQNGRzMWFtbTNZZnRRVTRnZFdNT21ZMEFtc3M0dHp4N0F6UXVXelJTbjVBMFBuVjZIanRRYkx1YUJNS21rdnlXTnVkbHJzbTRoaVNPVW9zUVJsaXZqbmJfLWNqM19GV1Z1eDNWaEVzN2U5Nm9CNGdwUlRZaENaVkVxR09LVVdGWkJtY3lVVk8tSEN0QUdERmY4Yk9IZ3hSWWFZQUw5RElXUi1BOHNJQQ?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米国、中国への半導体密輸疑惑を受けAIチップ輸出管理を強化</div><div class="original">US Intensifies AI Chip Export Controls as China Smuggling Allegations Raise National Security Concerns</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-19</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1faWdLZXdiVkxDWFdBbDkybWZwOWI1OWZLcFBCRU9UcTJVSDU3NXhTVFdjWkdDenVjZHBpSjZic0k0TDl4dDR1WklxN1g1ZWtTMFJVQlU3cmFBRHhzRktkYVdvNHhNMWtHbWQxX0lrSVZ6MlQxWlE?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米国、中国への半導体密輸疑惑で47団体を輸出ブラックリストに追加、Megaspeedのインドネシア拠点も対象</div><div class="original">U.S. Adds 47 Entities to Export Blacklist Over Suspected Semiconductor Smuggling to China; Megaspeed&#x27;s Indonesia Unit Also Targeted</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-19</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5VQWQwcmYtU2J2S2lvb1JncWVCal9VU0RfRHFZUFpkdXd6bEkxMkQ1UFNPWWotWUR0TGx5dVNQM3NDcURuQ2hlQWtVUDZLWmJIbXdJUGdWY1dfV1FCRXJMTEdmaHpVVldpbHlr?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国へのNVIDIA半導体密輸疑惑をめぐり、ラトニック商務長官が厳しい議会審問を受ける</div><div class="original">Howard Lutnick grilled in hostile hearing over Nvidia chips allegedly smuggled into China</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-19</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPNjZDa3Y1VVJjRTE5THJPVmwtd3lpSU5XdmFZRk0xWG1KeTJhc2ZYaVMxY1RWbjd4LWNKZVpoNlBoOXE2NzBFcV9GMnJjNjlIblZoN2NrMHI3T3dTNmtTYnZhMk1IakhGVkFWX0xaS1ZGTGN6N3hRRlFPbUpXcFdVWVJWZGtOUGVFZE9kb19LdTNfejhEeDFOLTVzYXBuSjJyb04xTlBmdTlKT3lvZ0xsa3VGV2ZjSXV0MHc?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米商務省、中国国内で輸出規制対象チップの使用を阻止する規則を策定</div><div class="original">US Commerce Department develops rule to block export-restricted chips in China — Fortune</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPb293NkttNVlBcEltbUd5bzFaSThMc1Roc1RObXE5bGVaNHQzZUNSYk9zVkkydDVzaU9BUDA2bzdvUmJjb1A0Wkg1bUxCS3hGSGRlOTQ5TGM3NXIyMWx4LW5TOF9maGFDM0ZLdUFlUUZYY1RCOThIWG1sYVdtRW5iQjln?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米国の輸出規制にもかかわらずNVIDIAのAIチップが中国に渡った経路</div><div class="original">How Nvidia&#x27;s AI chips reached China despite U.S. export controls</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQdDZ3dHQ4NkRNYzZ3WDNEa0pJeFFDTm5kR0NzVEdVOEd1YXZHQl9aOUU4M1BqVWVBdlVpNjFLbXJnS21WQTZsSHU2SERnTTZYYnhUT1c5VnlHeExSRHg1WHZtVFA0UHl2OEtuYzZpZHdtakxzUXRUcjVCMzRxR3hKQmhVWm85MlBaN29MelBjNDg0U3Q3WHp6Tmo2Wm1tSE81?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米国商務長官は、AIチップが依然として中国に密輸されていることを認めた。</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFpxYU01cUVfTTNQRTJYR2RzS19JNVFnbWNXREc5MUh1bkV1VS1lMUJWeXlsTE12eHdqSkFMZ3hpc2RLLVlwby1YYXAzRURIMDZIMEdIdXphWTd4X1RwQWZpY2wtNGVab2k0d1FocTBXZV9KemFDZzY1dTMydmNkZzRJcUNfdHpZVFV2VzBzTG95SjFncjZpZ1d3?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米国務省電報、NVIDIAチップの中国への「組織的・大規模な迂回」を指摘</div><div class="original">State Dept. cable revealed &quot;systemic, industrial-scale diversion&quot; of Nvidia chips to China</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmNGSC03b2FnWXkyamdUMzhGSXNCZTdRV2t3ME5lMTQwLXlMQ0FZOHBqckx4ajJpeGJYS0d0QXBreXd2LU9ReXM2cGZXeElaSVFIRWJWS0pwMTg1bTdqcUhnZHl0ZjlPTkNVNmhqOEN0ODBDOU4wZE9sNjd5ZlpJVVNUcklmX01E0gGcAUFVX3lxTE1VUV90MS1DeUs1QUVkeFVHNUZVcExiNnVJM1Q5SWdQN1FsT3l2eVBvVlJ4bFh6NVpzN2tLNFNJZzZNUDUxRWFGQkYxd2tyUE9wWDBHZVc5TmxGT3pPZWJqUFRGc3YzalF4QTYwY25CRERfaV82T2NjQnp6OGFNVkVhWElPM2x5WjlBUWRxdkhoSTF1NGU5MGNnZWEzeQ?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米議会が規制を調査するなか、中国軍が規制対象のNVIDIAチップを求める</div><div class="original">China&#x27;s military seeks restricted Nvidia chips as US lawmakers probe controls</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-16</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUkUxMFc0dlBMVjdNZXJDRWFyQjFuVm9BeWVxNW5LWE5VcWE5NXNpZUFlRDQtaXcwOU5QYjNDNDhXbC1Ncjg0XzducmtxQ3JVMjhlQ1FXc1lWLXVpRWtKUjlIZVZjanVnWkNNNUU5R0MwRGg5SENxb21KaWhGamh1aTBuQ0RLODcx?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米国、中国のAI半導体向け裏面電力供給技術による迂回策を阻止</div><div class="original">U.S. Blocks China&#x27;s Backside Power Delivery Workaround for AI Chips</div></a>
-        </li></ol>
-    </section>
-    <section id="c2" class="cluster scroll-mt-24">
-      <div class="cluster-top">
-        <span class="cluster-no">02</span>
-        <div class="cluster-heading">
-          <div class="eyebrow">CLUSTER 02</div>
-          <h2>米中首脳外交・貿易休戦とAI技術交渉</h2>
-        </div>
-        <span class="count">8件</span>
-      </div>
-      <div class="overview">
-        <div class="section-label"><span class="dot"></span>概要</div>
-        <p>米中首脳会談を背景に、関税・重要鉱物・半導体をめぐる対立を管理するための「貿易休戦」延長や、半導体分野での協力に関する発表が相次いだ。ただし、首脳会談後も米国議会や行政機関では輸出規制の強化・厳格執行を求める動きが続き、外交上の融和と実務上の規制強化が同時進行している。中国側発表と米国側説明に食い違いが見られる論点もあり、合意の範囲・期間・実施条件は慎重な確認が必要である。</p>
-      </div>
-      <div class="news-heading"><h3>個別ニュース</h3><span>8件を掲載</span></div>
-      <ol class="news-list">
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-20</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/12/0bd222d539d0becd.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">G20首脳会議に合わせて年内4回目の米中首脳会談開催、中国側は半導体協力で双方が合意と発表</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-20</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/11/dfd9100d347161f5.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国、米中合意に基づく各種措置の暫定停止を2カ月延長</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-19</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oX2dRQzdqLU1SWF9feFJETjQ3aE5CTkJydkllN2ZiWU1rNHdJamxyOWZDUS13cWlZOXBFbW90MGNJTjVGU1NmdnVudDRGTnQ4M2ZjNXpzbWZNMG8?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">トランプ氏「AIは米中が先行」 過剰規制否定も「中国次第」 半導体分野で合意か</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOMzhmang1NVA5Z0RRUVlFTWJ0SzljSlg4Q2Utb0Y5TjdWRHVEVlNncjdDVWFOazZpbG92Tkg5QWwwZElSazVVaEd3OFhUSkw5MXZGbFlIaUs4T3pyenJqSUpqQXVFWkluSy1nWm5pZ3dDY0dPYXFOcDFucmltUS13emFaOWZmWmZVR0QyRGdn0gGTAUFVX3lxTE8ySWRVWko0TGo2VWtSTTdhNlM5em1nS2pabjl1T1NyRFBjdi1hNkJqaEg5c0Yxd2d6bll1ckNFblZMMXZBeXNhMHNSMzkzaGptLXI3emgxMERIc1hwU09aclE0V1VQVTM3NzExOERzSkJFcTRfcDAzLW9mSkloQVNyUWxJbkV1MURkdGpadncySDRhNA?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国との「貿易休戦」延長の意向 トランプ米大統領、首脳会談後初</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTUxcWlHQ0NaR09IQXo2RGRXc3lQbVJQM0lwVE13c1JIdXROZ2QtTC1qS182cGtnTEZHSjIyQzVGb3hqUGlWRG5YR2x6ZXhfRmdfVjdVd3lVemREajloclB6eTdVNGdJZzJKWUpvWkJnalVjZU1pUkYzNVdobmhFMmQ0YmdfbWN3c1MtTXozTC1SQWFUazlRb2s3bw?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">北京発表：米中、貿易休戦の延長に向けて協議</div><div class="original">U.S. and China working to extend trade truce, Beijing says</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-16</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5sTHdialVWc3lWSXI2THo1RmMwSkZRd2ZZR1JCZDVlTS14M2l6a1BTUzRBbVpVSjZCYWN6U2hhaHl6NEVucm9qUHR2MjBObHlBbV9EVElVaXdwdGRseUwwOEM1TkRaYVhKRjlGZk9hZmFnVjZyb2c?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">トランプ氏、夕食会で習氏に中国向け半導体輸出拡大の用意を伝達、台湾指導者への支持は否定</div><div class="original">Trump Tells Xi at Dinner He Is Willing to Expand Semiconductor Exports to China; Denies Supporting Taiwan&#x27;s Leader</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-16</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE51UXk2MFVuZFpRUGxxa3dHdlpiaFVWa3RFNjUtQlkxdWFwQVliLUhVODI0bGwwMm1EbEdfbHR4ZUc5WjBXekNjTmsyYURzQ1h2RWfSAVRBVV95cUxOZ2hYWlNDckJvdF8zcnhIeGJxWDAwWTVxWWVTTEtON2dvaWl4Q3lmQmRhdnF1R1hsdXp3YTZSVC1sNmdLenZoYXZxWmE1UjRBbEstUE8?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米中首脳、半導体分野での協力に合意 中国国営メディア</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-16</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hLU5MMjFvS05RdTRVYnhuNWp1MXRiRDRKN2ZNeUdZUVJ5RFBPUlZ1QUZ3Q3VIbkhGRjlnejdDN2RsWDFDYVVMeEFQNHgxNGdKTnJYVmFEWWRZUjlnTmF1X3djMA?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">トランプ氏、台湾総統「支持せず」 習氏との首脳会談で・中国側発表―日本や半導体輸出も議題に</div></a>
-        </li></ol>
-    </section>
-    <section id="c3" class="cluster scroll-mt-24">
-      <div class="cluster-top">
-        <span class="cluster-no">03</span>
-        <div class="cluster-heading">
-          <div class="eyebrow">CLUSTER 03</div>
-          <h2>レアアース・重要鉱物：中国の資源カードと日本の調達リスク</h2>
-        </div>
-        <span class="count">8件</span>
-      </div>
-      <div class="overview">
-        <div class="section-label"><span class="dot"></span>概要</div>
-        <p>レアアースやイットリウム、タングステンなどの重要鉱物は、単なる資源取引ではなく、半導体・先端製造・防衛産業を左右する経済安全保障上の戦略資源として扱われている。中国の輸出許可・管理が供給の予見可能性を左右し、日本向けの輸入量や価格、企業の調達計画への影響が注目された。米中間でも半導体規制と重要鉱物供給が相互の交渉カードとなっており、代替調達・リサイクル・備蓄・供給源の多角化を並行して進める必要性が浮き彫りになっている。</p>
-      </div>
-      <div class="news-heading"><h3>個別ニュース</h3><span>8件を掲載</span></div>
-      <ol class="news-list">
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XTzh6QmNlQ19zQXZhOHhpWUQzTXJ2ZVhkU0Y5UnhOYmw4ZFJLMGVaaWdrb0hKSnJRdE92VDlBYzhsTVFBM19fUFlvbTlpS3NHaXNQNGJB?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国のレアアース輸出規制、日本向けイットリウムは98%減、韓国向けは増加...高市政権への露骨な圧力</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPMHEzVXg3ck1JX0FXMU5uTkhaQWI4VGJ2UDVtTjNYVGZxZHh6MW41VXBhZDlzZ0NqQU8tUmNQTzY0Z09USWtJSmtHS0JIQjctcTIwOHVkbU5DLTdaclNfMWw2Z0FIR3RWU0RvRG1iM2Rub3pXa0xwMzNhQlVXQkNDYVdEMmFVRHhHQldlQklEVXpGMTdWT1Vnbm5uRklfbXhGb1Y5QzFrUFNqNjRo?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国は1月27日までにガリウム・ゲルマニウム輸出禁止措置の停止を延長するか</div><div class="original">Will China extend its gallium and germanium export ban pause by January 27?</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxORHF5c1Nhek5qcEhJdjhSejFuZXZrbjhzYVc5MjY4T1JsR3pkSzI5UkxicGxIMENlc01XNHRPOWtIZWZYZTlvRUFHelZJUjZQZHFPSF9YNW9Gd2tQNnZ1cjhHVzBIN0tVcnlsOV9mTzFyTnJzNno5bFRlRTJBbTVjTWFR0gGHAUFVX3lxTE1RUWhUSmIwYlZsZXdiU1F0WGVHTWMtckNOUG1LUERBQ2FJeHhubXYzMFlsUzJJNHYyZHRRUzYzQnB4eVJXeWxoaWdBT1BkSkNJbjJwM3B5eHJ2U2pJVFYxLWJTZzJKbDhYRnBTeTlRaFR4Ny1WaXZxV0o1U2VJcHR6aUdPYkd6NA?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">世界はなぜ中国のレアアース支配をこれほど懸念するのか</div><div class="original">Why is the world so worried about China’s control of rare earths?</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE5LQVpuRzhTN013SVNZbENlZ09OX3FacjEtTnotanhWY21abUotZXhRa3pqZDF6RTJ0VWZMNTlaeHdqTDFEZG9HVVR4UU9SSHh1ZGo1SmlIS2pIUTBtQk5oc1Z2Ny1TbVJhM2tob2pfRW10dw?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">許可制度が続くなか、中国のレアアース輸出管理がG20の議題に</div><div class="original">China’s rare earth export controls land on the G20 agenda as licensing rules stay in place</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-16</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1teDIwaGU3Y1NDWFpndXJrRTFkWFA2M21jaUJ3MUNITldnTENKcGtXa05OOExJdUFuOHIzMlMwZFNuMl9SUlJaV2dnRXJsT2lTRUg1WGlubkk?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">重要鉱物、問われる安定調達 中国の対日輸出規制実施1年</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-15</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE10by0xd0FFWDFCdWVwRUZnbC1jRlBpRmx6YzJhaDB0Z3Zwb2VpdjJYb2hNTDZzZXhHLWd0YnNORmFSX3hudXVjdC1aZENtdDZfd09YZVlFQ2VUY2tycmpKREFRMG5xOU16SEp1UTlYYjVIenFUNFE?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">タングステンを再資源化 京セラ、安定供給へ新設備 世界シェア8割握る中国が輸出規制</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-15</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1SY0xxbWVYQkpqc2loN0xVOEkyUnVVVWNiajY1Z0xITXRDcnBUaGJCUFExUGZXUzRRbE4xVWxIS29ncENrTk5lN09McmlrcVVlaFBsdWhIOTZOZnJBWUMyT3FGc0VsSTNCcllRcGlXc2JjUGtXQUE?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国の対日輸出規制でイットリウム輸入単価100倍以上に 南鳥島レアアースに高まる期待</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-14</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWhBc0FmbjctbmdIUG52OGVYUDNMVzR5alo3VFlKRjhsbC15bkFDMV9HUHlSdUJNNGZlc1puUXBGbmNGRnJhaVRPcXZmY1VxZTBLTFpDY0R3aEViTmNiR2xaWGpRQXZ6NDdfeXByUVd4VDdIUXZKelhxOTNDXzV3V0ZaRnNpQk5KU2hPTHltbDU5czJjQ0kySG1INkFPUjRF?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国国外のイットリウム価格は100倍、半導体メーカーがそのコストを負担</div><div class="original">Yttrium costs 100 times more outside China, and chipmakers are paying it</div></a>
-        </li></ol>
-    </section>
-    <section id="c4" class="cluster scroll-mt-24">
-      <div class="cluster-top">
-        <span class="cluster-no">04</span>
-        <div class="cluster-heading">
-          <div class="eyebrow">CLUSTER 04</div>
-          <h2>中国半導体産業の自立化とAI技術開発</h2>
-        </div>
-        <span class="count">8件</span>
-      </div>
-      <div class="overview">
-        <div class="section-label"><span class="dot"></span>概要</div>
-        <p>米国の先端半導体・製造装置規制が続くなか、中国企業は国産装置の採用拡大、設計・製造工程の工夫、規制対象技術を代替する設計などを通じて技術的な自立を模索している。製造装置の国産化率上昇を示す報道や、液浸式DUV露光装置をめぐる議論は、先端量産に必要な装置・材料・工程のボトルネックが依然大きいことも示す。規制は中国のAI開発を制約する一方、国産化投資と代替技術開発を促すという二面性を持つ。</p>
-      </div>
-      <div class="news-heading"><h3>個別ニュース</h3><span>8件を掲載</span></div>
-      <ol class="news-list">
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5EZUJtdXBwUjlzaUVybEltSTNmZ1hNZlZYYTJwNzhjSDJIWWdubG1BX1NrUGtHVzVsbFBXbDNxeVV5SGhNRFN4NEthblFWcm9VSkcwdVFxZE54X2htcDRiRGYxejh1OG5pS3NOMWhla2xfaEw4cFRWVFl1V3VlRTQ?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米国の輸出規制は「中国半導体」を強くするのか? ファーウェイやSMICが探る「脱エヌビディア」の活路、先端量産を阻む「EUV露光装置の壁」</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPclVITURuZkdNd25IM21nVXVxVm0yekhaa0hVZm4xVGpqSmNOQ01LcEFiQmhzS3JmMkF1UmFuNm5FVlktTmMzaURvMU04R01kZHlVbVVRRzRvYkM0WC1ZaGU4WDNxSjlMRGdIMlB1TnIySU5xc2p3NjBXN21WQzI1ME5TOGVoVVU?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国半導体、製造装置の国産化4%→30%に データで解説 - 日経テックフォーサイト</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5iM1FDY3NyMjJITkJMeE1KSXNZeW9xbE80Wk5jYU5OUkJUVjkyUDdsTWU4R096d1dmN2hpcWlpUF9mWGJfdjRtZjA1VHVDZ3hFbFlBbTA4UXBHV3E1ZzYxSXEyekE0TWktbHJwVnpscjhLSl9E?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米中半導体「融和」の裏で進む中国343台の浸没式露光機、ASML「NXT:1980i」封鎖論が浮上</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQV202SnJ1V0xweVpPaW40TV9RamVvaEVWb0c3VHdNc3VOVkJzWmgycjJ0YW9qVmxwMnIyd2EzRkRjWVl5UzRwMnNBbXVYeFY3NDAzUUw3RlQ1NU15Qlg0Y1l6RnotdkpfV3J3SkxhdEhPcTJnd0lhS0JNaDR2bXg5bV9rZHBCQ202M1hDdFREMzBQWUtMQXBQbUFMM3JPRUI0N3BxRW5TUkZlYnBrT09Z?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国、米国の技術規制を乗り越えるため新たな半導体設計を活用</div><div class="original">China Leans on Novel Chip Designs to Outsmart US Tech Curbs</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE92ZnBubXBrQmNudnktQjd1aWVlOG05d3ZWSklRc2NYdzhYVm5NaHQxWFB5a3Ezc3Q0RE9NSmtiQkhZOFhnTi1INGZsRlh6OVlYQ3NHTEIwSWdqWHQyb0VXNUZMVC05UEdWemFPYklubktHejZaLUZnUXEzUVhBQQ?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">アングル:中国企業、AI半導体確保へ規制の抜け穴探る 米国とのいたちごっこ | ロイター</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE10emVuQXZwOWZNeENmbHEySURkamIwM01ubURBWWhCU2RqZ285RkhlMi16Q1VhbVU1b0JYRm43UURzZlIzUWE0Mk9abw?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米国、中国半導体の成長に強い警戒 液浸式DUV露光装置を輸出規制の「最後の砦」に</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-16</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQeHdEN2QtaDl1NzA5a0Q0YjMxLW4wbFJrak05dUVHamdlcm15aXlzdmktWjRlRExoVlBRMHd4WW9lREJzQjZkSVowQzdia005WVU0dGdmMXFrSDJmQTAzbXQ0TkFsQ0NiQnJ6eEQ3el9NUnVjdHY5dkNPOWU4Tk1DdUJYeWE?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国浪潮関連企業、バイトダンスに40億ドル超機器供給 規制強化後も</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-16</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kaHJGcjZnd0V1MEFYM3BZUmprczVFbjBHdnlQeVNFNDZSb3d3MEZmeTRyVlFTNlFVVERydi1yeE00Ry0wUkNuWUtvRmJrRzRKaks2SUcza3ozMVc3VFBoZ3lmai0xdzA?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">NVIDIAフアンCEOが中国に描いた、AI産業「共通の土台」と誤算</div></a>
-        </li></ol>
-    </section>
-    <section id="c5" class="cluster scroll-mt-24">
-      <div class="cluster-top">
-        <span class="cluster-no">05</span>
-        <div class="cluster-heading">
-          <div class="eyebrow">CLUSTER 05</div>
-          <h2>中国の経済安全保障政策・輸出管理の拡大</h2>
-        </div>
-        <span class="count">9件</span>
-      </div>
-      <div class="overview">
-        <div class="section-label"><span class="dot"></span>概要</div>
-        <p>中国側では、両用品目の輸出管理、調査・執行手続き、税関による確認、特定のロボット関連品目やシールド掘削機などへの管理が報じられ、輸出管理の対象と執行の仕組みが広がっている。技術輸出目録の改正案ではAI関連技術も論点となり、輸出管理は物品だけでなく技術・ソフトウェア・知的財産や取引実務に及ぶ可能性がある。企業にとっては、品目分類、最終用途・需要者確認、許認可、契約条項、サプライチェーンの可視化を一体で見直すことが重要になる。</p>
-      </div>
-      <div class="news-heading"><h3>個別ニュース</h3><span>9件を掲載</span></div>
-      <ol class="news-list">
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-20</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/12/ed42c3666c65b802.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国、一部の歩行式ロボット関連品目について12月29日から輸出管理を実施</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-20</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/11/92c8066787f3657e.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国商務部、両用品目の輸出管理に関する調査・執行弁法案を発表、意見募集を開始</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQckNJZkFjRlpWSFRwZDlUbndRaHBNLUx4RVU1VjR4X0lCcU1tM2laWjdjZDVEZGE0R1hTQWs2VG81bWxXc21YZ3NmNW16ekgtSHZIcjcyQTFEOHVXT1E4OEJkU2FyWF8xYmJEUFJtbmJBYWlsbkYweWdVMTBpR2oyVzhzQUpZb1U3eGlpQWZYdFBybEd6cEZTNVp5U0Qta0lHVjlCdzcyR1NrZnl3T2o2ZDhycjBoaWxDSkdz?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国、米国の半導体・量子技術輸出規制の影響を調査</div><div class="original">China investigates impact of US export restrictions on semiconductor and quantum technology</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/10/5bbba031dfd8b793.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">商務部と税関、中国との紛争を抱える国・地域に対してシールド掘削機の輸出管理を11月から実施</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/10/2e5b9da6a2af43d6.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">両用品目輸出管理、税関の疑義確認に加え商務部の鑑別手続きを規定、当局の対応期限も明記</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9GTzViZ3F5emoyZDlCcmMzT0wyZnllSTBrSk5VS2lzZEQ5ZTJKejNpWUhXdnBPaWNtUUZZVnM0UEdsMWlONi1XZnFyMjh4R1dCWVdaMUhYWlBFdk1Pa2hOU2txX1E0eTF4Zkc5MVk2WkZ1cUhN?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国国家税務総局と商務部が連携し大口商品貿易を規範化、実取引のコンプライアンス境界を明確化</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qWDBqT0Q4ZFU3SHV4OXN6MHVISDlVZGZkSEg5XzVjZDY2S05sbTNoaGV1aENwWU9lR1c5Z3NkVjJvVjJDLWdpeEJ2RE5pZXZqMFBzQg?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国の輸出規制、規制対象品目の必要量を 確保できているのは5.1%、約半数は7割未満</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQUtaWVAxZnZGVDNsVGFfSG5sNDZtcjN2T0dDOEdNdk9VWUVOMkJHQTY4Y0NpcG9EV0xZNDVVR2didWpoODV4eFVQRm5NWDJPTWZVNl9nTl9WcFp2NTR5QTk0bVRlZkNaLV93a3pBNXkzYW5FMUVBU3JMVW53ZTUxRnZmX2EtS3k0QTUzTVF3UjdWUUlkUWJ3SV9qWDhVcjU5aDF6bmNRcHBwYXluTXBZbUV5REh2dlNwYmNDaXVzckJZbDZpaDdydE95UWZfbVUxZzRxclhHZw?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国、特定の脚式ロボット・部品・ソフトウェア・技術に新たな輸出管理を導入</div><div class="original">China Announces New Export Controls on Certain Legged Robots, Components, Software, and Technology</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQmVnMUpJbWRmOFhfdm5qZDAtUFl5Ry1uYm5mdlFnR0x6ZEVBVGFQbTE0QjBVazFUX3M0UUk0WW1VRmhLQ19MUVRJbXJQcDVRY09BTzd5R0FNVFZBbzZPcW9uUVhSTE9uRFZ2bWVGaTJVd2hIaHJhUzdESlN6NUxEazFINDRQeW5Jb2xOOTF1UlppYzQyYTY0Wm85TWlEbEMzRXVtaGU3OFFHeDlITENYaEg4UFpWYXdnM3BycWM5ZXNfNFRkNXJ2NEJzUW9lYVNFelFSNE1TY01lNjMzNUNSY1Focm1hRHYwcWdPQ2Fn?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国の技術輸出管理改正案：ライフサイエンス企業が押さえるべき要点</div><div class="original">China’s Proposed Technology Export Controls Amendments: Key Takeaways For Life Sciences Companies</div></a>
-        </li></ol>
-    </section>
-    <section id="c6" class="cluster scroll-mt-24">
-      <div class="cluster-top">
-        <span class="cluster-no">06</span>
-        <div class="cluster-heading">
-          <div class="eyebrow">CLUSTER 06</div>
-          <h2>中国製自動車・過剰生産と米欧の市場防衛</h2>
-        </div>
-        <span class="count">6件</span>
-      </div>
-      <div class="overview">
-        <div class="section-label"><span class="dot"></span>概要</div>
-        <p>中国製自動車の米国市場参入を制限する法案の審議・可決が進み、コネクテッドカーやデータ・安全保障上の懸念と、国内産業保護の論点が結びついている。また、中国の過剰生産をめぐる米国の通商法301条関税案など、価格競争力や補助金、市場アクセスをめぐる摩擦も続く。中国側は米自動車メーカーへの働きかけや対抗措置を示唆しており、自動車分野は通商政策・投資審査・技術安全保障が交差する領域となっている。</p>
-      </div>
-      <div class="news-heading"><h3>個別ニュース</h3><span>6件を掲載</span></div>
-      <ol class="news-list">
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-20</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/12/d8e3f22559173728.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">米連邦議会、中国車の米国市場への参入禁止法案を可決、成立にはトランプ大統領の署名が必要</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-20</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/12/9f0ce0e8970a6629.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">過剰生産に関する米301条関税案、中国と他国・地域の扱いに差異</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE96YUhLRnpHQlFXZkpjdHZiTDZxV3loSm1PSjEzMXlvdmpJVmNUS0JjNkpHVUJkMFk2V2w5cm51bGVqYk4tNzFHd0s0QUw1clduVWkydlFCTUtTTEdHSzVv?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">共和党上院議員「自動車版フェンタニル」と痛烈非難...アメリカでついに安すぎる中国車販売の禁止法案が下院で可決</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE00YTQwejhQTzNNU2NlbzVSX0Q0S1ZFZkxmbkczNFRPVW1MQ2RwOGs5SUl2dTZ6ZWZuZXhscGJZcE12cVlxdE1qQ2steXlqSlF2N2VDSVJCak5FcXBxRkIwWGpDd3I1RS15YUJJSGQwaUc1cFczZDdJ?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国車禁止法案、米上院が可決-輸入・販売・製造を15年間認めず</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-14</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVNvSVQ4NF8zdXJWN18wM25RR3EtcVV5ZFFlWl93OWFMcHZVX1BaNUJIZDZzb29nV0lZbk5lUUVMZjRvYXBhWjFVcWI5N0hFdUpqa2VHTE1WRGM4dVlic000YkhaekZSWFpMMzYtWktVQWRiMkt4SDJWZGFibXJGaXYxZmNENWtPeU51YUpn?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国、GMなど米自動車メーカーに警告-中国車輸入・販売禁止法案巡り</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-14</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOYjM0Y21qZWN4MUFqR2VFVnhHTFZNNk5GSk03cXo5N2N1Ylg2dFNYRnFBWlRBaGgzX1FmM2FNREtXeS05dWxNenFDU2NWb2RScFEtODNZQUtBMm9NZ0RnTmZXc1kzMDZUT2VTY2VsZjc0akQ5OWlVVDFyOUxIbktudHRGMzhQM3M?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国:商務部がGMなど米車メーカー呼び出し、規制強化巡りけん制</div></a>
-        </li></ol>
-    </section>
-    <section id="c7" class="cluster scroll-mt-24">
-      <div class="cluster-top">
-        <span class="cluster-no">07</span>
-        <div class="cluster-heading">
-          <div class="eyebrow">CLUSTER 07</div>
-          <h2>欧州・ドイツと中国の経済関係、供給網の再編</h2>
-        </div>
-        <span class="count">7件</span>
-      </div>
-      <div class="overview">
-        <div class="section-label"><span class="dot"></span>概要</div>
-        <p>欧州では、中国依存を下げる供給網多角化策と、中国との経済関係を維持する対話の両方が進んでいる。ドイツ企業の輸出管理リストからの除外は、首脳外交・企業側の是正措置・重要鉱物調達などが絡む個別事例として注目される一方、EU企業への調査やCBAMをめぐる意見募集など、摩擦の火種も残る。欧州各国はデリスキングを掲げつつ、産業競争力や供給安定の観点から中国との関係を一律に断ち切れないという難しい政策判断に直面している。</p>
-      </div>
-      <div class="news-heading"><h3>個別ニュース</h3><span>7件を掲載</span></div>
-      <ol class="news-list">
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-20</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/12/6f9008a365fadd98.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国、供給網多角化を図るEUの政策パッケージ「DiversifyEU」を批判、対話と協議を通じた摩擦の解決を希望</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-20</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/12/7e5c24c00f4d90ae.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">習国家主席がドイツのメルツ首相と会談、中国・EU間の貿易摩擦改善にも言及</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-20</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/12/4851e1d4d317b7d3.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">ドイツ外相が訪中、中国・ドイツの経済対話メカニズムも始動</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFA5dVI5RWxOYkVTNWVtUWRWQm5YLVRMZzlNd3BHN2taNzdYdHIxTzlCbm9sWVhlYUYxcEM4eGlCQTRwcTVydXJHbG9Fc2RqT21kbXdXUDBtZWZNbTQ5a3YzM0FCSTFYRkFnY2pyRGx2Z3ptZkpj?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国商務部、EU企業3社の中国国内事業体に対し外国補助金影響の予備調査を開始</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-15</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaDNSVEIxSVVNdXJxWGVtRGl0b2xPRy1oRGJEUjFXUlNYSWhBeVJQUE1EU0c0Z1hXYjc2LVVxNmVHaF9rM3M3Q3lrU0x3LVhrckxlb2czMlkwbmdKZ3czdTBUQ1hPUkIxM2pobXlsQkFIQ3llT0NqZWhocVRRdGFTR0VvLTJleUxmbHJ2amlPUEVhU0p5RmJFczc2NENkODZiWE5CS2o5dk4waU1TMlVXM1hRV1Z0VzNscC1v0gFaQVVfeXFMTXpuWEZKNVd2a3V1SG9VVmxUcnhWZV9iQ0ZhOEJfeTdoeU1teUoydkYwSkdnU0F1MUo1TEJPLTk4VEVnbWJkMGtFcnI4NmE5SW5EN1dLa0NvNThR?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国、ドイツのシンドルハウザー・マテリアルズを輸出管理リストから除外</div><div class="original">China removes Germany’s Sindlhauser Materials from export-control list</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-15</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmVMYlFtS0xHblVsRUdHRnFYTmtrdW9iX3oyVVBldElpQ0VlckpPUE1rX0V3RWV2ck5QRTBLRkpyckpVdzc2LTREcUJRaGFvSVJ6RnI4R2VJMEFUVEZNOXNFaDlxZkk1bjJRcFpaLUtTQllZSDBvSXRsZFMxSWxsd29hY1NVN2p0ZjU4blViUk00cDdyQmZXTHNaOA?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">対中政策で仏独は接近するか：共通のデリスキング戦略に向けて</div><div class="original">Franco-German convergence on China: Toward a common de-risking strategy?</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-14</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE14bzh0YmF2TlRqTUFhZVM2Z3NSYWhsYWlDUklvVFY0Q2ptYzZnUkRLbFJNeHVxQ29aLXlzWEpaX3JjdV9DeVNZMUZkZmktU1NQekExTTlOM1RyQQ?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">「中国の輸出管理猶予は時間を稼ぐ」が、コスト・規制・価格が対中依存低減を妨げ、EUの供給網自立は難題に</div><div class="original">“China’s Export Control Reprieve Buys Time,” but EU Supply Chain Independence Faces a Dilemma as Costs, Regulation and Pricing Hinder Efforts to Reduce Reliance on China</div></a>
-        </li></ol>
-    </section>
-    <section id="c8" class="cluster scroll-mt-24">
-      <div class="cluster-top">
-        <span class="cluster-no">08</span>
-        <div class="cluster-heading">
-          <div class="eyebrow">CLUSTER 08</div>
-          <h2>中国経済・産業構造と国際的な経済安全保障</h2>
-        </div>
-        <span class="count">10件</span>
-      </div>
-      <div class="overview">
-        <div class="section-label"><span class="dot"></span>概要</div>
-        <p>中国の経済安全保障は、半導体や重要鉱物に限らず、食料・原子力・産業用ロボット・物流回廊・内需政策など、幅広い産業基盤と結びついている。政府調達における国産品基準や内需拡大策は、国内産業の育成と外部依存の低減を目指す政策として位置づけられる。また、鉄道・物流インフラや対外経済関係の強化は、供給網・輸送経路の脆弱性を減らす取り組みとして注目される。マクロ経済の減速懸念と産業政策の強化が並存している点が、今週の背景として重要である。</p>
-      </div>
-      <div class="news-heading"><h3>個別ニュース</h3><span>10件を掲載</span></div>
-      <ol class="news-list">
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQcGI1WEFBT0RsejljOW5KU19zUFVBemthYko5c3duUnVTanJfVDhwdUVOS2JDZVlpNlR5UllXLVlOel9RQnllcnBUaDA0VGE0aWpJUDJhcDQ5LVBNTVc0eER2ckRzZjBBTVFtd1g2WUw5MjY0S3hPbXJwQXJUUzI1aUc3VWxvWGw4OW1YZk42eHl3TGFvNk5kbjgtMEdPLURIVVFWUjZ3ME41czVvdk9vamY5ZFlLZkl5eV96M2RUekVlQkRtanfSAcYBQVVfeXFMUFhDSDd4WnFsV3FwaG1BS0lTU0ZlMzhicW5pQnBDcUxFTFZIRklLa1piLU9QTG1qY0x3eTdCaWRrVVNIN1h1aU9EOW9iUU1LV1kxeFk4b3lQY0lYeEhPVUM1MmxFOUZrRG5CNkJnOHljWjJCNmtMZWZacENLclVkcEMxZWN4M05sRllIQm15dGVBeVZ4d3o2b0xlZ0lUU3B4dFN0RVdLX1JYb2EzYTY4TmFtZEhrTVJxcm8tV0k2bUdpMGNPbXBR?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">強いエルニーニョが2027年の収穫を脅かすなか、中国は食料安全保障を強化</div><div class="original">China steps up food security push as strong El Nino threatens 2027 harvest</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-18</time><span>JETRO (安全保障貿易管理)</span></div>
-          <a href="https://www.jetro.go.jp/biznews/2026/11/4ebe0274809ea167.html" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国、初の製品別政府調達国産品基準案を発表、固定式多関節産業用ロボットや逆浸透式水処理設備など5種類が対象</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-17</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1VTVZJcDk1NUxwd21WZXBuTHZMUFN3d3BGa2k1R25udnFXSlNkQXdKekkxOFFYck1aYmlfOWFfdUZ5THNjUnpsM1RLWTVjTVJtNUV5bWV0a0xvanFQVm9wbjl4MFZvZG9mNXZPX2xpUkhmVFNZMXJpdmRtSFFsdw?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">安全な海上輸送ルートがG20の経済議題の鍵に</div><div class="original">Secure shipping routes key to G20&#x27;s economic agenda</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-16</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPNkxyMU1sLVNsNkhiX0x1eXoyMHF0Z2ZlMEFONE1GU1pDTk45NkRCelRhNlNxSXRabWRLcTFHSWpPb3doNThianp0NkRqZ2VTNm94THBxVFJrOFRmbUQ5VHFsOTVNOUNtTUhCc3oyWHJrWFFHMUdxUl9Wek44LXhoRmRPdDEtbU54ejVIMVM2Wk04YURhd2E3d3E4d3hIQXFCZktfYXNVT0FycFY5LVptU0Fn?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">産業・安全保障上の懸念があるなか、カーニー首相が中国との経済関係を強化</div><div class="original">Carney strengthens economic ties with China amid industry and national security concerns</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-16</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGYTdsQXNXREt1d0Nfdi13WjFvNmhVQ3k3dXIzTVVYclVEcmhiNDNDRkVnWGNMc2wxU1NUR1ppV3F3TGluYk94YUJjT2F2ZkpkMFFsZF9RNE1yMG5zak14Y0lXSXRVMTg?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国、マレー半島「横断」鉄道を開通 マラッカ海峡リスクを資本の力で軽減</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-16</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb3BhUm5uOVlKYl83RGpYYVZON2VtQlkyY19USUYzOUxNY25MY0tUN3BYV3hlekdpRHF1cHhTRVI4aWxiOE1sd1RwMHFZNVVEQ3o4TzctTnJWbEJhRk4wb05NeWVlYnF1QWxmMGZDeTVzYy1Fc0hISm1KVVZocUt2dEt4VzRRYjNTT3N2TDMxYWs2eHYydjJGVjZzdW9kM1B4UzdaNUxKTnNKeDVwaTA1LWVwLVQtSDVBbll5SjFPWUNzeVJOQzQ2Sg?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">米中通商摩擦がトランプ戦略の限界を示すなか、中国はより有利な立場で2027年へ</div><div class="original">China Enters 2027 with Stronger Hand as US Trade Tensions Expose Limits of Trump&#x27;s Strategy</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-15</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBCbUdXQU12S1M2Z1FTQ09TQlktbm84dElmYlhpa0NleWRNNWg0TlBQMFNjVC1LUElQNVdyU0twdnNrSzh6OEIyT0diN2FrY2J2NEtuOW1PM29Jb0FyOTgzWndoV0xWSzdyT1I0T18xQVMyWUtqbnFfb2VqYjRuQQ?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国政府は消費を促すが、消費者の支出は慎重</div><div class="original">China Wants to Encourage Spending, but Consumers Are Holding Back</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-15</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE40blpBRVhPM1FVTkZpbE9ZaVo3aUZ6WWhKZHJxTXkybV9GbTF2VFVyYjhDaHlHSk1XbVU2TGpHRnd0RnJLMXRVRUc5OGJnSm94NlFGVkZETXVMVWNJVmJGSUVEZnhZRk9DMTRjM0ZPaGJfdzhY?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">中国、2027年の内需拡大策を各省庁が具体化 「人への投資」が核心に</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-15</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOSFBpQWkzak1GaHVBOVd0TXRWcEJLYkxZb21GSHB6UzFOMldWaUNicnV5S3lmMXVsSU1fM2FObWFPVnBfVEFGLWdDdVVTWUFSUndBSS1DSVduaU1zUmlhaXJBU1dHQXZ6dXlOZXdsTktwamU4NlotcVoxTkotNGcwZTdB?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">2026年、中国の経済安全保障を画する10の転換点</div><div class="original">China’s 10 economic security watersheds of 2026</div></a>
-        </li>
-        <li class="news-item">
-          <div class="news-meta"><time>2026-12-14</time><span>Google News</span></div>
-          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9UTThmLWNjRllpQVAtMXpGV19pMW14R2IwN1RXdWJVd1hGVmd0aUpRT3Njb0VVdi1xUzJWeXJ5UmYxaTgtakd2WUJvd2JtMWh5R1JXZGpjcm5NNVJyZTdLX3RRM3NWbWgyZVRjbWZHSS15c0pj?oc=5" target="_blank" rel="noopener noreferrer"><div class="jp-title">KPMG中国の呉旭初氏:2027年の中国社会消費品小売総額伸び率は2〜3%、3大構造指標が鍵に</div></a>
-        </li></ol>
-    </section>
- <section class="panel p-6 md:p-8 mt-8">
-  <div class="text-xs font-extrabold tracking-widest text-blue-700 mb-2">NOTES / DISCLAIMER</div>
-  <h2 class="section-title mb-4">全体の注意事項（注記）</h2>
-  <ul class="note-list list-disc pl-5 text-sm text-slate-600">
-   <li>対象期間は元ファイルの記載に基づき、2026年12月14日から12月20日までとしています。元ファイルの総件数表記は366件です。</li>
-   <li>元ファイルから日付・タイトル・URLが確認できるニュース項目は365件でした。したがって、366件という総件数表記と、URL付きで抽出できた件数には1件の差があります。</li>
-   <li>本レポートの個別ニュースは、同一事象を扱う複数媒体の重複を整理し、各クラスタの論点を代表する内容の異なる記事を選定したものです。全365件のURLを網羅掲載する形式ではありません。</li>
-   <li>英語タイトルには日本語訳を付し、その下に元の英語タイトルを併記しています。日本語タイトルは元の表記を維持しています。</li>
-   <li>リンク先は元ファイルに記載されたURLです。Google NewsのRSSリンクは、記事本文ではなくGoogle News上の配信・検索ページに遷移する場合があります。</li>
-   <li>概要は収録ニュースの見出し・説明をテーマ別に整理した編集上の要約です。報道機関の見解、当局発表、企業発表、疑惑・推測を同一の確度として扱うものではありません。特に捜査・密輸疑惑、外交合意の範囲、政策案は、確定事項と区別して確認してください。</li>
-   <li>本レポートは情報整理を目的とするもので、法務・通関・輸出管理上の個別判断を代替するものではありません。実務では各国当局の最新法令・告示、品目分類、最終需要者・用途、許認可条件を別途確認してください。</li>
-  </ul>
-  <div class="mt-6 pt-4 border-t border-slate-100 flex flex-wrap justify-between gap-2 text-xs text-slate-400">
-   <span>安全保障・輸出管理ニュース　週刊レポート（中国ver）</span>
-   <span>2026.12.14 — 2026.12.20</span>
-  </div>
- </section>
+
+<main class="max-w-5xl mx-auto px-5 py-10 space-y-10">
+
+  <!-- Executive Summary -->
+  <section id="summary" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-7">
+    <h2 class="text-xl font-bold flex items-center gap-2 mb-4">
+      <span class="w-1.5 h-6 bg-red-700 rounded"></span>エグゼクティブサマリー
+    </h2>
+    <p class="text-slate-700 leading-relaxed mb-4">
+      今週は、<strong>Nvidia製AIチップの対中流出（Megaspeed関連）を巡る米上院でのラトニック商務長官追及</strong>と、
+      <strong>G20マイアミでの年内4回目となる米中首脳会談</strong>が全体の軸となった。中国側が「半導体協力で合意」と発表した一方、米側は「対中半導体輸出に変更なし」と反論しており、
+      規制の緩和と強化が併存する不安定な局面が続いている。
+    </p>
+    <ul class="space-y-2.5 text-sm leading-relaxed">
+      <li class="flex gap-3"><span class="text-red-700 font-bold">①</span><span><strong>流出対策の強化</strong>：47事業体をエンティティリストに追加。流出チップの遠隔作動遮断義務化の検討や、台湾経由の迂回（18カ月で約12億ドル）も表面化。</span></li>
+      <li class="flex gap-3"><span class="text-red-700 font-bold">②</span><span><strong>米中の認識差</strong>：貿易休戦は延長の方向だが期間は未公表。トランプ氏の「台湾製チップは中国製」発言も波紋。</span></li>
+      <li class="flex gap-3"><span class="text-red-700 font-bold">③</span><span><strong>規制の対象拡大</strong>：米国は量子・次世代AI半導体技術、裏面電源供給などの「迂回路」、液浸DUVまで規制を拡大。中国は報復示唆と国産化加速で対応。</span></li>
+      <li class="flex gap-3"><span class="text-red-700 font-bold">④</span><span><strong>中国の制度整備</strong>：両用品目の調査・執行弁法案、技術目録第5次改正草案（AI関連追加）、歩行式ロボット関連品目の規制（12月29日施行）。</span></li>
+      <li class="flex gap-3"><span class="text-red-700 font-bold">⑤</span><span><strong>日本への影響</strong>：日本向けイットリウムが98%減、三菱重工・JAXAなど20法人が対日規制リストに。高市首相はG20で恣意的な輸出規制を牽制。</span></li>
+      <li class="flex gap-3"><span class="text-red-700 font-bold">⑥</span><span><strong>対欧・対米通商</strong>：中国車禁止法案が米議会を通過（大統領署名待ち）、中国は対抗措置を表明。対EUではEPDMのAD延長、外国補助金調査、独企業の規制リスト除外と硬軟両面。</span></li>
+    </ul>
+  </section>
+
+  <!-- CONTENTS -->
+  <nav id="contents" class="bg-white rounded-xl border border-slate-200 px-5 py-4">
+    <h2 class="text-xs font-bold tracking-[0.25em] text-slate-500 mb-3">CONTENTS</h2>
+    <ol id="toc" class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm"></ol>
+  </nav>
+
+  <!-- Clusters -->
+  <div id="clusters" class="space-y-10"></div>
+
+  <!-- Notes (end of report) -->
+  <section id="notes" class="bg-amber-50 border border-amber-200 rounded-2xl p-7">
+    <h2 class="text-lg font-bold text-amber-900 mb-3">全体の注意事項（注記）</h2>
+    <ul class="list-disc pl-5 space-y-2 text-sm text-amber-900 leading-relaxed">
+      <li>本レポートは、対象期間（2026年12月14日〜12月20日）に収集された366件のニュースデータ（主にGoogle NewsおよびJETRO安全保障貿易管理）を基に、テーマ別に分類・要約したものです。</li>
+      <li>同一事象の重複報道は代表記事に統合しています。また、1クラスターあたり内容の異なるニュース最大10件に絞っているため、全件を網羅するものではありません。日付とURLが確認できるニュースのみを掲載しています。</li>
+      <li>各日付は収集データ上の日付であり、事象の発生日や原典の公表日とは異なる場合があります。JETRO記事のURL内の年月は原典の掲載月を示す場合があります。</li>
+      <li>英語記事の見出しは日本語訳を主表記とし、原文を併記しています。訳は参考訳であり、正確性は原文でご確認ください。</li>
+      <li>「概要」「主要な動向」は収集された見出し情報に基づく整理です。記事本文の精査は行っていないため、中国側発表と米側説明が食い違うものなど、内容の確認が必要なものは必ず原典を参照してください。</li>
+      <li>本レポートは情報提供を目的としたもので、法令解釈、該非判定、取引の可否など、個別の輸出管理判断に代わるものではありません。実務上の判断は関係法令・所管官庁の公式情報、専門家の助言をご確認ください。</li>
+    </ul>
+  </section>
+
 </main>
-<footer class="py-8 text-center text-xs text-slate-400">Weekly report · China · Security & Export Controls</footer>
-</body></html>
+
+<footer class="text-center text-xs text-slate-400 pb-10">
+  安全保障・輸出管理ニュース 週刊レポート（中国ver）｜対象期間 2026/12/14〜2026/12/20
+</footer>
+
+<script>
+const clusters = [
+  {
+    id: "c1",
+    name: "Nvidia製AIチップの対中密輸・流出問題とラトニック商務長官の議会追及",
+    overview: "Megaspeed関連企業を経由したNvidia製AIチップの中国流出疑惑を受け、12月17〜18日に上院公聴会が開かれ、ラトニック商務長官が超党派議員から厳しく追及された。長官は責任をベッセント財務長官やバイデン前政権に転嫁し、議会はNvidia取締役会の証言召喚も示唆している。12月19日には商務省が47事業体をエンティティリストに追加し、中国への迂回供給の遮断を図った。国務省公電は台湾が中継拠点化していると警告している。",
+    highlights: [
+      "公聴会で長官は「政策主導は財務長官、自分は実行役」と主張し、Megaspeedのリスト追加の遅れを巡り応酬となった",
+      "47事業体のエンティティリスト追加（Megaspeedのインドネシア拠点含む）",
+      "中国軍が規制対象のAI半導体を繰り返し調達しようとしていた事実が報じられた",
+      "商務省が、流出したチップの遠隔作動遮断を義務化する規則を検討している"
+    ],
+    news: [
+      {t:"エヌビディア半導体の中国密輸疑惑で米商務長官が証言 輸出規制強化の責任は「財務長官らにある」", d:"2026-12-18", u:"https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0RvTWdpZEhHenk3dW8xeUdhODdVdFIwdHE4SUFMZkpxRG0xWFZEclVMQjJGczBfcEJJV3VuVWJVUmtrQUx5SVE2NE10dklHRWlTYWpCdnNtRXN6V2p1enpwd0ZaRE1EcVZJZVg2dXNzbU9fQTdPOGFVcFZScUY3WjJ0R0stNTFLNkNmNQ?oc=5", c:"公聴会での責任転嫁発言"},
+      {t:"米国、中国向け流出対策で47事業体を輸出規制対象に追加", o:"US Adds 47 Entities to Export Controls to Block Chip Diversions to China", d:"2026-12-19", u:"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VTmEwMHZyelNFbHJZdFVqZDA1b09zX2VfR2E3cHBGTmx2M1lUa3Z0V1ZXNUQxNlM2ZThsSTUyVGJzODYtaHNpWWlBRHl5RGY0LVJ4cnhtZ0g?oc=5", c:"Megaspeed関連が中心"},
+      {t:"米上院委員会、Nvidia取締役会の証言召喚を示唆", o:"US Senate panel threatens to compel Nvidia board to testify on China chip exports", d:"2026-12-18", u:"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT2g3ZUJiQXFQR2swUDk5UFV1elRwQ3hXZzdpZ2ZrekNjYjVmbnF5Vk94NzUwWllocExHb2xMbFFTUUFuQXdiY2MycDVWRVVqYWstN2JKR205Q3AzOS1fdC04dG9Rb1FBWjBPcm5TSnZBSEczZVZ0eDhNbkdKem1ZV2NtQ2pDeEFXRGo3VXAyRzBqaVAzd2gtV1VRTVF5dEhhZkxjQUJJNFA?oc=5"},
+      {t:"米商務省、中国流出のAI半導体に「遠隔作動遮断」義務化を推進...輸出管理を超え使用先まで管理", d:"2026-12-20", u:"https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWDlaQld5dlpJeWgySE5ISm55MV95M2NIYTdoN2RfVDNBVWRMaWVKS0Jqd0JoYVJJenBNQlVjTDNmVi1LSHJwLURKUUNuYVM1dElKVkRKMUQ2NThMNWgxMTZ3VzFtUkV6UXExMVhOenk3Y1Rl?oc=5", c:"使用先管理への拡張"},
+      {t:"米駐台外交官の機密電報が警告:台湾がチップ密輸の中継拠点に、18カ月で少なくとも12億ドル相当が中国へ", d:"2026-12-17", u:"https://news.google.com/rss/articles/CBMidEFVX3lxTE1WMzNEeENwWVUxcFFkN21DZEVTelJ1WVNxY2QwV0xGNFd4Y0x2bTVuMElreHdqUWMwRkR2R3JQOUVHVURTTWFNdmxFQ2dRZ0lidVpHLUlTc0dzRkpOWnFqWGRtWDZkc09ZWDFidnFHR0FHMFJ4?oc=5"},
+      {t:"中国軍、米規制対象のAI半導体を79回以上要求―エヌビディア需要根強く", d:"2026-12-17", u:"https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wQ0VRZGRXQ1ZpenZmUWhrRmtNSzZWUS1pZllZUnBLU1RWMG9FTmVQS3BQMnM2am51S194RlhlTTdrRGFVOFBVNDM1YnA2UmNBU09zaE90ZDh4bndZS25zZnZyd9IBaEFVX3lxTE52VllxNVlSNDRCSG9kVkUzWC1NWTJqekpnTXU5VHVNbTNrdnNmMDJtVW1tUERPYU05V0FCQ09GeHdnS3hzUElwZ3FoUnl1VUlWQ2NCYk5YeHVxV2tVcmVoaVE3Q2c3b2Vv?oc=5"},
+      {t:"NVIDIA、規制適合のAIチップも中国向け出荷停止へ - 対中戦略を転換か", d:"2026-12-16", u:"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KN3RiaDRFX2VybXZWQXprMjhYWS1xSko4dWNOaUtPMjk0ZkxjeEI0aEdqdWlveVljOEQtVlRHVGI5dS0tcjFKcmhDemF6NlhybGg0MjdxczJGNkRxcmNSdGQtWTVQNVAy?oc=5", c:"H200に続きL20など4製品"},
+      {t:"中国浪潮関連企業、バイトダンスに40億ドル超機器供給 規制強化後も", d:"2026-12-16", u:"https://news.google.com/rss/articles/CBMihAFBVV95cUxQeHdEN2QtaDl1NzA5a0Q0YjMxLW4wbFJrak05dUVHamdlcm15aXlzdmktWjRlRExoVlBRMHd4WW9lREJzQjZkSVowQzdia005WVU0dGdmMXFrSDJmQTAzbXQ0TkFsQ0NiQnJ6eEQ3el9NUnVjdHY5dkNPOWU4Tk1DdUJYeWE?oc=5"},
+      {t:"Hawley上院議員、米国製AI技術の中国への輸出・迂回を阻止する動き", o:"Sen. Josh Hawley moves to stop American AI tech from being exported, diverted to China", d:"2026-12-14", u:"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmlkOE1YeUo1LWtQb0tKTFJXSUlBMVpSVDA5Uzd1bnpXVEQ1V1p0dTJFeUFNSTBLc1ltaGxhT3hjN05qcGNyb192M3ZEZEN3bzd4ZTdsZ0RhUzZXd3YxSXJnUXRQeTd3SzJzY0lyMm1DNGRMN1RUM3FfMWJrYVFwMFZodDNlNzZpaUpNSDhqTjlLaFVWS1lteWptaUtXN0Nhel81bmlKcVpEUQ?oc=5"}
+    ]
+  },
+  {
+    id: "c2",
+    name: "米中首脳会談（G20マイアミ）・貿易休戦延長と「半導体協力」を巡る認識差",
+    overview: "G20に合わせて年内4回目の米中首脳会談が開かれ、中国側は「半導体分野での協力で合意」「トランプ氏が対中半導体輸出拡大の用意を表明」と発表した。これに対し米側は対中半導体輸出と台湾政策に「変更なし」と反論しており、認識に食い違いがある。貿易休戦（クアラルンプール取り決め）は延長される方向で、期間は未公表である。トランプ氏が台湾製チップを「中国製」と呼んだ発言も波紋を呼んだ。",
+    highlights: [
+      "中国側発表と米側の説明の食い違い（半導体協力、台湾）",
+      "米中合意に基づく措置の暫定停止を、中国が2カ月延長",
+      "G20首脳宣言に「不要な輸出規制の回避」が盛り込まれたが、全会一致には至らなかった"
+    ],
+    news: [
+      {t:"米中首脳、半導体分野での協力に合意 中国国営メディア", d:"2026-12-16", u:"https://news.google.com/rss/articles/CBMiUkFVX3lxTE51UXk2MFVuZFpRUGxxa3dHdlpiaFVWa3RFNjUtQlkxdWFwQVliLUhVODI0bGwwMm1EbEdfbHR4ZUc5WjBXekNjTmsyYURzQ1h2RWfSAVRBVV95cUxOZ2hYWlNDckJvdF8zcnhIeGJxWDAwWTVxWWVTTEtON2dvaWl4Q3lmQmRhdnF1R1hsdXp3YTZSVC1sNmdLenZoYXZxWmE1UjRBbEstUE8?oc=5"},
+      {t:"G20首脳会議に合わせて年内4回目の米中首脳会談開催、中国側は半導体協力で双方が合意と発表", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/12/0bd222d539d0becd.html"},
+      {t:"米、対中半導体輸出と台湾政策に「変更なし」―米中首脳夕食会の中国側説明に反論", d:"2026-12-18", u:"https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zaklpb0xXSG9UekpBbFVZSC1lZ016WGhPSjJvOEo4M3l3Rm1zZ29BSmRPWmdnckFYeVdEZWw5MXlIa2FwU3k2YkdOTXZvcFNoa0dqU3Q3MzJlVkZCYml3UFVzNNIBaEFVX3lxTE9WUmVydUJpckpES1JRVW5HNV9oa05EUFN4anZtbXB2VjF4c2dqSmFvSmNYZkJjdEVJa3h5ekNHOUJHX2ZnSlg5elFscGFsTkdFbXl3N2pyZnhPMTl5dTNnVGRYSW5EYU9o?oc=5"},
+      {t:"中国との「貿易休戦」延長の意向 トランプ米大統領、首脳会談後初", d:"2026-12-18", u:"https://news.google.com/rss/articles/CBMijgFBVV95cUxOMzhmang1NVA5Z0RRUVlFTWJ0SzljSlg4Q2Utb0Y5TjdWRHVEVlNncjdDVWFOazZpbG92Tkg5QWwwZElSazVVaEd3OFhUSkw5MXZGbFlIaUs4T3pyenJqSUpqQXVFWkluSy1nWm5pZ3dDY0dPYXFOcDFucmltUS13emFaOWZmWmZVR0QyRGdn0gGTAUFVX3lxTE8ySWRVWko0TGo2VWtSTTdhNlM5em1nS2pabjl1T1NyRFBjdi1hNkJqaEg5c0Yxd2d6bll1ckNFblZMMXZBeXNhMHNSMzkzaGptLXI3emgxMERIc1hwU09aclE0V1VQVTM3NzExOERzSkJFcTRfcDAzLW9mSkloQVNyUWxJbkV1MURkdGpadncySDRhNA?oc=5"},
+      {t:"中国、米中合意に基づく各種措置の暫定停止を2カ月延長", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/11/dfd9100d347161f5.html"},
+      {t:"トランプ氏、台湾製チップを「中国製」と発言 台湾外交部「誤った主張」と反論", d:"2026-12-20", u:"https://news.google.com/rss/articles/CBMie0FVX3lxTE11eFMxN0ZtNk5CaTZMY0RhaUZfRUJPeVd2MzlLcWJSRFh5cFdRNW10UFdZakQxYkN2LWduUmlRN0xONXhiclM3dWYyNjBCdnJlOEJGQUE3dTJBbVU4d1ctSGlNWXpkZEFlSEV4djNERlB4SWdIeUI1RDI3VQ?oc=5"},
+      {t:"G20サミット閉幕、「ドラル宣言」で中国念頭に「不要な輸出規制の回避」盛り込まれる", d:"2026-12-16", u:"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Qbm5zMHhKZ0FMM0ZpTk53M3V5dkNsTEprOHM0UE16eXBvb25rbEtpN1ZtSWNmRmwtVXJBZ1daLWlXc0VYc2cycVdmbVl1c0V1UVBpekZmS0xNX0FlYnNyWnZR?oc=5"}
+    ]
+  },
+  {
+    id: "c3",
+    name: "米国の対中半導体・量子規制の強化と、中国の反発・自給化",
+    overview: "米国は量子・次世代AI半導体技術まで輸出規制を拡大し、裏面電源供給（バックサイドパワー）などの「迂回路」も遮断した。液浸DUV露光装置が規制の「最後の砦」と位置づけられている。USTRのグリア代表は中国の報復警告に屈しない姿勢を示し、中国商務部は「企業利益を損なう」と反発して対抗措置を示唆した。一方で中国は製造装置の国産化を加速しており、規制がMicronなど米企業の需要にも影響している。",
+    highlights: [
+      "規制対象が量子・次世代AI半導体技術へ拡大",
+      "中国は米規制への対抗措置（レアアース規制再強化の観測を含む）を示唆",
+      "製造装置国産化率は4%から30%へ上昇（日経テックフォーサイト）"
+    ],
+    news: [
+      {t:"米国、中国念頭に次世代AI半導体技術まで輸出規制", d:"2026-12-17", u:"https://news.google.com/rss/articles/CBMijgFBVV95cUxOTEEtWE9xRlNOc0REUXpia1FXQWFFRFFBRlJFdG0zYkRMWjhHdkZkMkl4NDBfTEdjSFV4YjFoWGZjUmoxcDBBU0c4YmhrclZpOFJ5OHM3NEpHLVdxY3QwZU45bFBaelhMcm92OHAtZUJIVXgyODFVUXhHa3JnUDlWMm43Q2tHSFRIU25IQkl3?oc=5"},
+      {t:"米国、中国の半導体技術追撃「迂回路」も遮断", d:"2026-12-16", u:"https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWN4NWVyOENGT1U0VGJEUFJSeDBTYmRjZU5QX1Zsa2xxM0RjUlBNNW5JeXcwSzNYeGN5RF9MdlRsVGNfODBFYXpMeHVmdVg0dlYtWEdveGhPRHJkeEpvbVBpVVAwWWRhUkRuTDY5TU9jNDJCQlVmVjBPTklDUkx2Ug?oc=5"},
+      {t:"米国、中国半導体の成長に強い警戒 液浸式DUV露光装置を輸出規制の「最後の砦」に", d:"2026-12-17", u:"https://news.google.com/rss/articles/CBMiS0FVX3lxTE10emVuQXZwOWZNeENmbHEySURkamIwM01ubURBWWhCU2RqZ285RkhlMi16Q1VhbVU1b0JYRm43UURzZlIzUWE0Mk9abw?oc=5"},
+      {t:"米、半導体輸出規制強化巡る中国の報復警告に屈せず-グリアUSTR代表", d:"2026-12-14", u:"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JbjhWRFI3VHpPQk5ibVdNd000MDdGQnRJRDBLOURQZkNRMk16bjVQVUlYdVBRTjZETV9CTU5DUU1tTFFiRDVRbGEwdGwtXzd4aUIxempkVTFuZzFLaFdJdGN3YW8wZmM?oc=5"},
+      {t:"中国商務部、米国の量子・半導体規制を批判 「企業利益を損なう」", d:"2026-12-15", u:"https://news.google.com/rss/articles/CBMib0FVX3lxTFBlUFJsaE1TVkt3UGc0OWIxM253Yi1sVzh5Rl9ZZk8zNjBlVnA0Z3Z3M19uZEJ4MUR3S3ZGOGRpblRlZTlfWTlXdUhrZ0hjc3o5OEJqTUl1VFNneHY2c3ZDSmtydWlDczd5ekg5QUdmRQ?oc=5"},
+      {t:"米中半導体「融和」の裏で進む中国343台の浸没式露光機、ASML「NXT:1980i」封鎖論が浮上", d:"2026-12-18", u:"https://news.google.com/rss/articles/CBMidEFVX3lxTE5iM1FDY3NyMjJITkJMeE1KSXNZeW9xbE80Wk5jYU5OUkJUVjkyUDdsTWU4R096d1dmN2hpcWlpUF9mWGJfdjRtZjA1VHVDZ3hFbFlBbTA4UXBHV3E1ZzYxSXEyekE0TWktbHJwVnpscjhLSl9E?oc=5"},
+      {t:"中国半導体、製造装置の国産化4%→30%に データで解説", d:"2026-12-18", u:"https://news.google.com/rss/articles/CBMihwFBVV95cUxPclVITURuZkdNd25IM21nVXVxVm0yekhaa0hVZm4xVGpqSmNOQ01LcEFiQmhzS3JmMkF1UmFuNm5FVlktTmMzaURvMU04R01kZHlVbVVRRzRvYkM0WC1ZaGU4WDNxSjlMRGdIMlB1TnIySU5xc2p3NjBXN21WQzI1ME5TOGVoVVU?oc=5"},
+      {t:"マイクロン、輸出規制・中国需要低迷が半導体需要圧迫 株価6%超安", d:"2026-12-18", u:"https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFBaRDJjSE5oWDh3X0dkRDEzM1A1MHM2YzdXbmZKOGpaS0xFaWJwd2pDZ0x6aDBSbTVscWNCUzctcS1iRWYwVXZTTnN5cm5xRm1IUUNJQlBNdDJma0Z0YmRJdXZhUFF3b2ptTjQzNXp2Q3dPdlpyM05fMXVhNEdqdlh3d1E1Vm1Ic0VDOXg3M1JMUQ?oc=5"},
+      {t:"半導体装置株の明暗分ける対中規制、中国依存度高い前工程に逆風", d:"2026-12-16", u:"https://news.google.com/rss/articles/CBMid0FVX3lxTE1od0lCWTNBMnJ6Tk9YbE9fWjRGeW5sUVpLSHZmTk1lSkh1MGpqNEI4RjMyalRpdU54cVQwUkVlOG5LME00NWktcWhyNUhQeTFwZWZKczhIVHVLRVFCRUhCX1M5aUhJTnNvMzZiencxYndDcFFrUkJF?oc=5"}
+    ]
+  },
+  {
+    id: "c4",
+    name: "中国の輸出管理制度整備・レアアース等の重要鉱物規制",
+    overview: "中国は両用品目の輸出管理について、調査・執行弁法案、税関の疑義確認と商務部の鑑別手続、技術目録の第5次改正草案（AI関連技術を追加）などの制度整備を進めている。品目面では歩行式ロボット関連が12月29日から、シールド掘削機が11月から規制対象となった。レアアースは許可制が継続しており、調達への影響調査では回答企業の93.7%で調達に変化があったとされる。ガリウム・ゲルマニウムの輸出禁止の一時停止は1月27日に期限を迎える。",
+    highlights: [
+      "両用品目規制の手続面（鑑別・調査・執行）が体系化されつつある",
+      "ロボット（12/29施行）、シールド掘削機など新規品目の追加",
+      "独Sindlhauser Materialsを掲載から5カ月足らずで輸出管理リストから除外（習・メルツ会談後）"
+    ],
+    news: [
+      {t:"中国、一部の歩行式ロボット関連品目について12月29日から輸出管理を実施", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/12/ed42c3666c65b802.html"},
+      {t:"中国商務部、両用品目の輸出管理に関する調査・執行弁法案を発表、意見募集を開始", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/11/92c8066787f3657e.html"},
+      {t:"両用品目輸出管理、税関の疑義確認に加え商務部の鑑別手続きを規定、当局の対応期限も明記", d:"2026-12-18", u:"https://www.jetro.go.jp/biznews/2026/10/2e5b9da6a2af43d6.html"},
+      {t:"中国商務部など、輸出を制限・禁止する技術目録の第5次改正草案を公表、AI関連技術などを追加", d:"2026-12-14", u:"https://www.jetro.go.jp/biznews/2026/10/7ff8e9cb1624ef81.html"},
+      {t:"商務部と税関、中国との紛争を抱える国・地域に対してシールド掘削機の輸出管理を11月から実施", d:"2026-12-18", u:"https://www.jetro.go.jp/biznews/2026/10/5bbba031dfd8b793.html"},
+      {t:"中国商務部、独シンドルハウザー・マテリアルズを輸出管理リストから除外 掲載から5カ月足らずで解除", d:"2026-12-14", u:"https://news.google.com/rss/articles/CBMidEFVX3lxTE5EZi1IUnl2aUlQcmlONXZpdExNR19tbzIySWV5WnVYdE1JcHlYUXhyQW4tVTJiR0E0a005c09UdENrRGhlaWVzd0d0b0E1OVNMN3pFWE56M0RnZWRsZkZfRlRiU0Q3YnplX2lMZkF3eFdmT3RU?oc=5"},
+      {t:"中国輸出規制で93.7%の調達に変化、28.0%が一部停止", d:"2026-12-17", u:"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5teVBqczlvX2kxNUFNcDdzV1ZvNXhUTTF2aTE5Q0JqS1pfNkRPVENlVl9Yb2FWNUIzUHB0dC1vdzRRXzF0TzNV?oc=5"},
+      {t:"中国の輸出規制、規制対象品目の必要量を確保できているのは5.1%、約半数は7割未満", d:"2026-12-17", u:"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qWDBqT0Q4ZFU3SHV4OXN6MHVISDlVZGZkSEg5XzVjZDY2S05sbTNoaGV1aENwWU9lR1c5Z3NkVjJvVjJDLWdpeEJ2RE5pZXZqMFBzQg?oc=5"},
+      {t:"中国のガリウム・ゲルマニウム輸出禁止の一時停止は1月27日までに延長されるか", o:"Will China extend its gallium and germanium export ban pause by January 27?", d:"2026-12-18", u:"https://news.google.com/rss/articles/CBMirAFBVV95cUxPMHEzVXg3ck1JX0FXMU5uTkhaQWI4VGJ2UDVtTjNYVGZxZHh6MW41VXBhZDlzZ0NqQU8tUmNQTzY0Z09USWtJSmtHS0JIQjctcTIwOHVkbU5DLTdaclNfMWw2Z0FIR3RWU0RvRG1iM2Rub3pXa0xwMzNhQlVXQkNDYVdEMmFVRHhHQldlQklEVXpGMTdWT1Vnbm5uRklfbXhGb1Y5QzFrUFNqNjRo?oc=5"}
+    ]
+  },
+  {
+    id: "c5",
+    name: "日中関係・日本の経済安保（対日輸出規制と日本側の対応）",
+    overview: "中国の対日輸出規制は実施から1年となり、日本向けイットリウムは98%減少し、韓国向けは増加したと報じられている。中国は三菱重工やJAXAなど20法人を輸出規制リストに指定した。高市首相はG20で、中国を念頭に恣意的な輸出規制や過剰生産への懸念を表明し、日米韓外相も経済的威圧への対抗で連携した。民間では京セラがタングステンの再資源化設備を新設するなど、調達多角化が進んでいる。",
+    highlights: [
+      "日本向けのみ極端に絞られたレアアース供給と、輸入単価の高騰",
+      "対日規制リストへの重工・宇宙機関の指定",
+      "G20・日米韓の場で経済的威圧への対抗姿勢を打ち出した"
+    ],
+    news: [
+      {t:"中国のレアアース輸出規制、日本向けイットリウムは98%減、韓国向けは増加...高市政権への露骨な圧力", d:"2026-12-18", u:"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XTzh6QmNlQ19zQXZhOHhpWUQzTXJ2ZVhkU0Y5UnhOYmw4ZFJLMGVaaWdrb0hKSnJRdE92VDlBYzhsTVFBM19fUFlvbTlpS3NHaXNQNGJB?oc=5"},
+      {t:"中国「輸出規制リスト」に三菱重工・JAXAなど20法人指定し高市政権を揺さぶりに", d:"2026-12-16", u:"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaRDg3TnAyVVkwTmJ4MjgtM09SYm5ya3dwdEVtdy1ReExxQzA5M0FoVDY3Q09HVkZ1MDdmR0VITUNfUW4tczhiejUyaExiWkhnTC1WWmJn?oc=5"},
+      {t:"高市首相、G20で過剰生産や輸出規制に懸念 中国を牽制「国際社会の協調対応必要」", d:"2026-12-15", u:"https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFlUbmJRcjdPX3RrR25SZnRtdDJOdUxWT19udHlKTXhRTTBHN2RRUnVaLVNFZ1ExUEl2VU1lcTJGYmt1a2NEQnA5WTd1UlJaV3E4Q19wMzhtcDRTTzROb21BT0JQMVk1UldLRkw1WEVmQ1gxUFNTZnc2MmMyUjhhVlVQbUxxZTBVMVFRYg?oc=5"},
+      {t:"日米韓外相、経済威圧に対抗 中国念頭、経済安保で連携", d:"2026-12-18", u:"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFbWo2LUFlUFd1MHVWajF1YU5ZbzNIdE82WHFDeEZKcXZYUHdUUm1VZnI2MlQtUGotQVNaaVBQNUFRSy1mM1dPS2F3WmU1WnFacDNyaEcwQ1c?oc=5"},
+      {t:"重要鉱物、問われる安定調達 中国の対日輸出規制実施1年", d:"2026-12-16", u:"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1teDIwaGU3Y1NDWFpndXJrRTFkWFA2M21jaUJ3MUNITldnTENKcGtXa05OOExJdUFuOHIzMlMwZFNuMl9SUlJaV2dnRXJsT2lTRUg1WGlubkk?oc=5"},
+      {t:"軍民技術、輸出管理強化へ 中国のレアアース規制念頭に", d:"2026-12-17", u:"https://news.google.com/rss/articles/CBMiZEFVX3lxTE83VHFmVkdoRDlWd0NPWnBFekFTQTBMcmk1cFRVTzJraVNiS0VmNkNJWGdwMndnZ0Q5WFA4R2pCZEptbUktNkhNVFg3MGhyMVNTWHJYaUdJZWlSaGpvWGRTNE1yeWI?oc=5"},
+      {t:"タングステンを再資源化 京セラ、安定供給へ新設備 世界シェア8割握る中国が輸出規制", d:"2026-12-15", u:"https://news.google.com/rss/articles/CBMidkFVX3lxTE10by0xd0FFWDFCdWVwRUZnbC1jRlBpRmx6YzJhaDB0Z3Zwb2VpdjJYb2hNTDZzZXhHLWd0YnNORmFSX3hudXVjdC1aZENtdDZfd09YZVlFQ2VUY2tycmpKREFRMG5xOU16SEp1UTlYYjVIenFUNFE?oc=5"}
+    ]
+  },
+  {
+    id: "c6",
+    name: "米国の対中通商・安全保障立法（中国車禁止法・301条・国防権限法）",
+    overview: "米連邦議会は中国製コネクテッドカーの米国市場参入を禁止する法案を、上下両院で可決した。成立にはトランプ大統領の署名が必要である。中国は同法案と2027年国防権限法案に断固反対し、実施されれば対抗措置を取ると表明した。過剰生産に関する301条関税案や、下院中国特別委の航空宇宙規制提言など、対中圧力の立法・行政措置が並行して進んでいる。",
+    highlights: [
+      "中国車の輸入・販売・製造を15年間認めない内容（上院可決）",
+      "中国商務部がGMなど米自動車メーカーを呼び出して牽制",
+      "米政府が中国事業を展開する米企業に事業リスクを勧告"
+    ],
+    news: [
+      {t:"米連邦議会、中国車の米国市場への参入禁止法案を可決、成立にはトランプ大統領の署名が必要", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/12/d8e3f22559173728.html"},
+      {t:"中国車の米国市場への参入禁止法案、上下両院の超党派議員が修正案に合意", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/12/13e506449e52c3db.html"},
+      {t:"中国車禁止法案、米上院が可決-輸入・販売・製造を15年間認めず", d:"2026-12-17", u:"https://news.google.com/rss/articles/CBMid0FVX3lxTE00YTQwejhQTzNNU2NlbzVSX0Q0S1ZFZkxmbkczNFRPVW1MQ2RwOGs5SUl2dTZ6ZWZuZXhscGJZcE12cVlxdE1qQ2steXlqSlF2N2VDSVJCak5FcXBxRkIwWGpDd3I1RS15YUJJSGQwaUc1cFczZDdJ?oc=5"},
+      {t:"中国、米国の2027年国防権限法案やコネクテッドカー法案に断固反対、実施なら対抗措置を表明", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/12/0422ebf7400c0669.html"},
+      {t:"中国、GMなど米自動車メーカーに警告-中国車輸入・販売禁止法案巡り", d:"2026-12-14", u:"https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVNvSVQ4NF8zdXJWN18wM25RR3EtcVV5ZFFlWl93OWFMcHZVX1BaNUJIZDZzb29nV0lZbk5lUUVMZjRvYXBhWjFVcWI5N0hFdUpqa2VHTE1WRGM4dVlic000YkhaekZSWFpMMzYtWktVQWRiMkt4SDJWZGFibXJGaXYxZmNENWtPeU51YUpn?oc=5"},
+      {t:"過剰生産に関する米301条関税案、中国と他国・地域の扱いに差異", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/12/9f0ce0e8970a6629.html"},
+      {t:"連邦下院中国特別委、中国の航空宇宙産業への規制強化を提言", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/11/82a0e70ff42d5767.html"},
+      {t:"米政府、中国で事業を展開する米国企業に事業リスクを勧告", d:"2026-12-17", u:"https://www.jetro.go.jp/biznews/2026/12/aecda78fce0b7f3c.html"},
+      {t:"中国、米国のDeepSeek利用禁止措置に反発", d:"2026-12-18", u:"https://www.jetro.go.jp/biznews/2026/11/079d4f498de1857e.html"}
+    ]
+  },
+  {
+    id: "c7",
+    name: "中国・EU（独）関係と欧州の通商防衛措置",
+    overview: "習主席とドイツのメルツ首相の会談、ドイツ外相の訪中、中独経済対話の始動など、中国は対欧関係の改善を図っている。一方でEUは供給網多角化策「DiversifyEU」を打ち出し、中国は批判しつつ対話での解決を求めた。中国は米韓EU産EPDM（三元乙丙ゴム）の反ダンピング措置を5年延長（最高税率222%）し、EU企業3社の中国事業体への外国補助金調査も開始した。CBAMの影響に関する意見募集も始まっている。",
+    highlights: [
+      "独中接近（首脳会談後に独ASML供給業者を規制リストから除外）と、EU全体との摩擦の併存",
+      "貿易救済措置（AD、外国補助金調査）が相互に発動されている"
+    ],
+    news: [
+      {t:"習国家主席がドイツのメルツ首相と会談、中国・EU間の貿易摩擦改善にも言及", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/12/7e5c24c00f4d90ae.html"},
+      {t:"ドイツ外相が訪中、中国・ドイツの経済対話メカニズムも始動", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/12/4851e1d4d317b7d3.html"},
+      {t:"中国、供給網多角化を図るEUの政策パッケージ「DiversifyEU」を批判、対話と協議を通じた摩擦の解決を希望", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/12/6f9008a365fadd98.html"},
+      {t:"商務部、EUのCBAMによる影響に関する意見募集を開始", d:"2026-12-20", u:"https://www.jetro.go.jp/biznews/2026/12/3c546cd24142a154.html"},
+      {t:"中国、米韓EU産EPDMの反ダンピング措置を延長", d:"2026-12-20", u:"https://news.google.com/rss/articles/CBMingFBVV95cUxPVllwZUJJUXRYLTFUZ1RwNTVoQXQ2Z2NFMDJqeEFpQWxhQzliT0VlNnFhd2g5VlBGZHFaUjRDOVNDU21MMlI4T0Y1YTFBZlk3Q1ZEOHhJSFVIZEtrbUNiRHd1X2d2UXhzZU5tdnJMQlFVQzNHODBSbS01WTFjT0hTakhmYzI5UlJReHhhcnBxbEJ5YXZPc3o3QTVWOHdwd9IBkAFBVV95cUxNTVhITkxkc0VNMnBnaldocWlVa1hnMHlGbTAyOV9CbUJSWHJ5STIxMlhFNndEMkFWVG9rU0ZGZjRWYkVGOEphaWFsRkFXeHotUXVweXkyX1ZwMUliMnQ4dUdIaEJvb0tkamZMZTZZT2gweTkzQTlKdTVHVzFFeVV1ZGJDZEs3Rm1iRjNnMTdhVHY?oc=5"},
+      {t:"中国商務部、EU企業3社の中国国内事業体に対し外国補助金影響の予備調査を開始", d:"2026-12-18", u:"https://news.google.com/rss/articles/CBMidEFVX3lxTFA5dVI5RWxOYkVTNWVtUWRWQm5YLVRMZzlNd3BHN2taNzdYdHIxTzlCbm9sWVhlYUYxcEM4eGlCQTRwcTVydXJHbG9Fc2RqT21kbXdXUDBtZWZNbTQ5a3YzM0FCSTFYRkFnY2pyRGx2Z3ptZkpj?oc=5"},
+      {t:"中国EU貿易投資協議第2回会合を北京で開催、市場アクセスに関する協議継続などで合意", d:"2026-12-14", u:"https://www.jetro.go.jp/biznews/2026/10/392311f0bc1db93f.html"}
+    ]
+  },
+  {
+    id: "c8",
+    name: "その他の個別重要事案",
+    overview: "主要クラスターに入らないものの、輸出管理・安全保障貿易管理の観点で見落とせない事案。中国の国産品優先の政府調達基準案、タイの麻薬密造組織による前駆物質の自家製造といった、規制の実効性に関わる動きが含まれる。",
+    highlights: [
+      "中国が初めて製品別の政府調達国産品基準案を公表（産業用ロボット、逆浸透式水処理設備など5種類）",
+      "タイの麻薬密造組織が前駆化学品を自ら製造するようになっており、前駆物質規制の迂回が懸念される"
+    ],
+    news: [
+      {t:"中国、初の製品別政府調達国産品基準案を発表、固定式多関節産業用ロボットや逆浸透式水処理設備など5種類が対象", d:"2026-12-18", u:"https://www.jetro.go.jp/biznews/2026/11/4ebe0274809ea167.html"},
+      {t:"タイの麻薬密売組織、前駆物質を自家製造するように", o:"Thailand drug traffickers now make their own precursor chemicals", d:"2026-12-15", u:"https://news.google.com/rss/articles/CBMie0FVX3lxTE8td0NYUFlTS0dqV21Zb0FWbWtfRUo0cldka2hWQW5IQjctVE82R0NDR0doUzBDRXY1WWZNTjZndDhUdXM2VF9rQ1Y0b3ZkdnM3R0dJOXU4b2Zla2hGUFgtWWJUNmpXQzNON2l0aVFWNHNhN1kyaUNFaUxPMA?oc=5"}
+    ]
+  }
+];
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const toc = document.getElementById('toc');
+const root = document.getElementById('clusters');
+let total = 0;
+
+clusters.forEach((c, i) => {
+  const n = i + 1;
+  total += c.news.length;
+
+  toc.insertAdjacentHTML('beforeend',
+    `<li><a href="#${c.id}" class="flex items-baseline gap-2 py-0.5 text-slate-600 hover:text-red-700">
+      <span class="font-bold text-red-700 w-5 shrink-0">${n}</span>
+      <span class="flex-1 truncate">${esc(c.name)}</span>
+      <span class="text-xs text-slate-400 shrink-0">${c.news.length}件</span></a></li>`);
+
+  const items = c.news.map(x => `
+    <li>
+      <a href="${esc(x.u)}" target="_blank" rel="noopener noreferrer" class="news-link block rounded-lg border border-slate-200 hover:border-red-300 hover:bg-red-50/40 transition px-4 py-3">
+        <div class="flex flex-wrap items-center gap-2 mb-1">
+          <span class="text-xs font-mono bg-slate-100 text-slate-600 rounded px-2 py-0.5">${esc(x.d)}</span>
+          ${x.c ? `<span class="text-xs text-slate-500">${esc(x.c)}</span>` : ''}
+        </div>
+        <p class="news-title font-medium text-slate-900 leading-snug">${esc(x.t)}</p>
+        ${x.o ? `<p class="text-xs text-slate-400 mt-1 leading-snug">原文：${esc(x.o)}</p>` : ''}
+      </a>
+    </li>`).join('');
+
+  root.insertAdjacentHTML('beforeend', `
+    <section id="${c.id}" class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+      <div class="px-7 pt-6 pb-4 border-b border-slate-100 flex items-start gap-4">
+        <span class="shrink-0 w-9 h-9 rounded-full bg-red-700 text-white font-bold flex items-center justify-center">${n}</span>
+        <div class="flex-1">
+          <h2 class="text-lg md:text-xl font-bold leading-snug">${esc(c.name)}</h2>
+          <p class="text-xs text-slate-500 mt-1">個別ニュース ${c.news.length}件</p>
+        </div>
+      </div>
+      <div class="px-7 py-5 space-y-5">
+        <div>
+          <h3 class="text-sm font-bold text-red-800 mb-1.5">概要</h3>
+          <p class="text-sm leading-relaxed text-slate-700">${esc(c.overview)}</p>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-red-800 mb-1.5">主要な動向・ハイライト</h3>
+          <ul class="list-disc pl-5 space-y-1 text-sm text-slate-700 leading-relaxed">
+            ${c.highlights.map(h => `<li>${esc(h)}</li>`).join('')}
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-red-800 mb-2">個別ニュース一覧（${c.news.length}件）</h3>
+          <ul class="space-y-2">${items}</ul>
+        </div>
+      </div>
+    </section>`);
+});
+
+document.getElementById('total-shown').textContent = total;
+</script>
+</body>
+</html>
