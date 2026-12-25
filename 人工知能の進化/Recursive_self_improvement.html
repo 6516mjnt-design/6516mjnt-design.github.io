@@ -81,6 +81,9 @@
         @media print { .container.page { max-width: none; padding: 0; } .no-print { display: none !important; } }
         /* フォント：Meiryo UI（共通CSSより優先） */
         body, .page, .page * { font-family: "Meiryo UI", Meiryo, "Hiragino Kaku Gothic ProN", sans-serif; }
+        .page h3.red { color: #b91c1c; }
+        .explain { border-left: 3px solid #2b6cb0; padding: 2px 0 2px 12px; margin: 12px 0 16px; font-size: .92rem; }
+        figure .explain { margin: 0 0 14px; }
     </style>
 </head>
 <body>
@@ -109,16 +112,16 @@
         <div class="item"><div class="meta">2021～2023年</div><h3>最初のクロードを建造する</h3><p>社員がノートパソコンでコードや文書を書く、一般的なテクノロジー企業と同じ働き方。</p></div>
         <div class="item"><div class="meta">2023～2025年</div><h3>チャットボット</h3><p>短いコードを生成させ、人がエディタにコピーするなど、作業の一部を補助。</p></div>
         <div class="item"><div class="meta">2025～2026年</div><h3>コーディングエージェント</h3><p>AIが自らコードを記述・編集し、ファイル全体を書き換えることも。</p></div>
-        <div class="item"><div class="meta">2026年6月</div><h3>自律エージェント（アンソロピック「When AI builds itself」）</h3><p>コードを実行し、他のエージェントに何時間もの作業を任せる。2026年5月時点で、本番コードベースに取り込むコードの80%超をClaudeが作成。</p></div>
+        <div class="item"><div class="meta">2026年6月</div><h3 class="red">自律エージェント（アンソロピック「When AI builds itself」）</h3><p>コードを実行し、他のエージェントに何時間もの作業を任せる。2026年5月時点で、本番コードベースに取り込むコードの80%超をClaudeが作成。</p></div>
         <div class="item new"><div class="meta">2026年9月<span class="new-tag">追加</span></div><h3>測定と「ペース調整」の提唱(アンソロピック「We Must Pace the Frontier」)</h3><p>ダリオ・アモデイCEOがエッセイ「We Must Pace the Frontier」で能力向上を遅らせるべきだと主張（12日）。アンソロピックはAI開発の自動化度などの指標を公表（17日）し、原典にも成功率の新データを追記（18日）。</p></div>
         <div class="item new"><div class="meta">2026年11月<span class="new-tag">追加</span></div><h3>第三者評価と自主規制の表明</h3><p>評価機関METRが、同社の能力向上は以前の約2倍の速さになった可能性が高いと報告（5日）。アモデイ氏は第2弾エッセイで、次期モデルの事前学習を6週間以上延期し、新モデルを能力研究に使うまで14日間待つ方針を表明（30日）。</p></div>
         <div class="item new"><div class="meta">2026年12月<span class="new-tag">追加</span></div><h3>経済モデル・安全措置・試験結果</h3><p>経済学者らが将来予測の論文を公表（10日）。次のOpusモデルではLLMの事前学習研究を拒否させる方針を発表（18日）。14日間待機の初回結果を公表（21日）。</p></div>
-        <div class="item"><div class="meta">20XX年？</div><h3>ループを閉じる（再帰的自己改善）</h3><p>AIが自らモデルを構築・訓練し、後継を作り続ける段階。開発の主導権がどこにあるかという点で、従来とは決定的に異なる。</p></div>
+        <div class="item"><div class="meta">20XX年？</div><h3 class="red">ループを閉じる（再帰的自己改善）</h3><p>AIが自らモデルを構築・訓練し、後継を作り続ける段階。開発の主導権がどこにあるかという点で、従来とは決定的に異なる。</p></div>
     </div>
 
     <h2 class="sec"><span>2</span>「ループ開発」と「再帰的自己改善」</h2>
     <figure>
-        <figcaption>図1：主導権の違い</figcaption>
+        <figcaption>図1：主導権が人間からAIへ</figcaption>
         <div class="loops">
             <div class="loop">
                 <h3>ループ開発<br><small>主導権：人間（現在）</small></h3>
@@ -137,8 +140,10 @@
     </figure>
 
     <h2 class="sec"><span>3</span>数字で見る現在地</h2>
+    <p>ここでは「AIはいま、どこまで自分で仕事ができるのか」を3つの角度から見ます。<strong>①どれだけ長い仕事をこなせるか</strong>（図2）、<strong>②手直しなしで成功する割合</strong>（図3）、<strong>③社内のAI開発をどれだけ任されているか</strong>（図4）です。</p>
     <figure>
         <figcaption>図2：AIが単独でこなせる作業の長さ（人間の所要時間、対数目盛）</figcaption>
+        <div class="explain">「12時間」はAIが12時間動くという意味ではなく、<strong>人間の熟練者なら12時間かかる作業</strong>を、50%の確率で最後までやり遂げられるという意味です。2年で約4分から12時間へ伸びました。ソフトウェア作業での測定で、あらゆる仕事に当てはまるわけではありません。</div>
         <div class="row"><span class="label">2024年3月 Opus 3</span><div class="track"><span class="bar gray" style="width:21%"></span></div><span class="val">約4分</span></div>
         <div class="row"><span class="label">2025年3月 Sonnet 3.7</span><div class="track"><span class="bar gray" style="width:68%"></span></div><span class="val">約1.5時間</span></div>
         <div class="row"><span class="label">2026年3月 Opus 4.6</span><div class="track"><span class="bar" style="width:100%"></span></div><span class="val">12時間</span></div>
@@ -147,6 +152,7 @@
 
     <figure>
         <figcaption>図3：自由度の高い課題でのClaude Code成功率</figcaption>
+        <div class="explain">「自由度の高い課題」とは、手順も答えの形も決まっていない問題です（例：原因不明の不具合を調べて直す）。「成功」は、人が途中で訂正しなくても目的を達したことを指します。約4回に1回だった成功が、約10回に9回になりました。</div>
         <div class="row"><span class="label">2025年後半</span><div class="track"><span class="bar gray" style="width:26%"></span></div><span class="val">約26%</span></div>
         <div class="row"><span class="label">2026年5月</span><div class="track"><span class="bar gray" style="width:76%"></span></div><span class="val">76%</span></div>
         <div class="row"><span class="label">2026年9月</span><div class="track"><span class="bar" style="width:91%"></span></div><span class="val">約91%</span></div>
@@ -155,6 +161,7 @@
 
     <figure>
         <figcaption>図4：社内のAI研究開発はどこまで自動化されたか（2026年8月時点）</figcaption>
+        <div class="explain">AIにAIを作らせる流れが、どこまで進んだかを示します。帯は社内の研究開発作業全体です。大半でAIが大きな役割を持ちますが、最も多いのは<strong>人が細かく指揮する「協働」</strong>で、任せきりの段階ではありません。</div>
         <div class="stack">
             <div style="width:26%;background:#1a2340;color:#fff">主導 26%</div>
             <div style="width:65%;background:#bee3f8;color:#1a2340">協働（合わせて90%超）</div>
@@ -164,9 +171,16 @@
     </figure>
 
     <h2 class="sec"><span>4</span>これからの速さ（12月10日の論文）</h2>
+    <p><strong>何の論文か：</strong>アンソロピックの経済学者らが「AIがAI研究を手伝うと、進歩はどこまで速くなるか」を経済モデルで試算したものです。</p>
+    <p><strong>AECIとは：</strong>多数の性能テストをまとめた「AIの総合点」です。目安として、5点上がるごとに、こなせる作業の長さが約2倍になります。</p>
+    <p><strong>300点とは：</strong>現在の約186点より114点高い水準です。論文によれば、その差は、ほとんど文章がつながらなかった2019年のGPT-2から現在までの差と同じか、それ以上です。最優秀の専門家も超える可能性がある水準とされます。</p>
     <p>同社の総合能力指数（AECI）の伸びは、2025年10月を境に<strong>年約15点から約32点へ</strong>加速し、現在は約186。論文は、ペース調整をしなければ、検討したケースの<strong>69%で2028年末までに300を超える</strong>としています。</p>
     <figure>
         <figcaption>図5：対策別「2028年末までにAECIが300に達するケース」の割合</figcaption>
+        <div class="explain">棒が<strong>短いほど、急速な進歩が起きにくい</strong>ことを示します。<br>
+        ・<strong>待機</strong>：新しいモデルができても、決めた期間はAI研究に使わず、一つ前のモデルを使う。<br>
+        ・<strong>投入資源を凍結</strong>：研究用の計算機と研究者の数を増やさない。<br>
+        最も効くのは両方の組み合わせですが、それでも20%のケースは300点に達します。</div>
         <div class="row"><span class="label">対策なし</span><div class="track"><span class="bar gray" style="width:69%"></span></div><span class="val">69%</span></div>
         <div class="row"><span class="label">1か月待機</span><div class="track"><span class="bar" style="width:57%"></span></div><span class="val">57%</span></div>
         <div class="row"><span class="label">2か月待機</span><div class="track"><span class="bar" style="width:47%"></span></div><span class="val">47%</span></div>
@@ -175,6 +189,7 @@
         <div class="row"><span class="label">凍結＋3か月待機</span><div class="track"><span class="bar" style="width:20%"></span></div><span class="val">20%</span></div>
         <p class="note">割合はモデルの設定値の組み合わせに占める比率で、<strong>実現確率ではありません</strong>。「資源」は研究用の計算資源と研究者数、「待機」は新モデルをAI研究に使うまでの期間。対策は2027年1月開始の想定。論文は査読前で、見解は著者個人のものです。</p>
     </figure>
+    <p>下の表は、対策をすると300点への到達が<strong>どれだけ後ろにずれるか</strong>を示します。「爆発的な場合」はAIの改良が次の改良を加速し続ける状況、「定常化する場合」は加速がいずれ落ち着く状況です。どちらになるかは、まだ分かっていません。</p>
     <div class="table-wrap">
         <table class="data">
             <tr><th>300到達の遅れ（中央値）</th><th>全体</th><th>爆発的な場合</th><th>定常化する場合</th></tr>
@@ -187,18 +202,22 @@
     <p class="note">なお、Financial Timesは関係者の話として、同社が早ければ2027年半ばにも再帰的自己改善を見込んでいると報じました（報道ベースで、論文の予測とは別）。</p>
 
     <h2 class="sec"><span>5</span>自主規制「14日間の待機」</h2>
+    <p><strong>何をしたのか：</strong>新しい社内モデル（Model 8）が完成してから14日間、<strong>次のAIをより賢くする研究には使わない</strong>という社内ルールを試しました。安全性の研究などには使えます。</p>
+    <p><strong>なぜするのか：</strong>「新しいAIがすぐ次のAIを作る」という循環にひと呼吸おき、そのモデルに問題がないかを調べる時間をつくるためです。図5の「待機」を短い期間で実践したものにあたります。</p>
     <figure>
         <figcaption>図6：完成後14日間の利用のうち、停止対象の能力研究が占めた割合（計算量ベース）</figcaption>
+        <div class="explain">前のModel 7は、最初の14日間の利用の約12%が能力研究でした。待機を課したModel 8では約0.3%で、<strong>約98%減った</strong>ことになります。ルールがおおむね守られたことを示す数字で、AI開発全体が98%遅くなったわけではありません。以前のモデルを使った研究は続いています。</div>
         <div class="row"><span class="label">Model 7（制限なし）</span><div class="track"><span class="bar gray" style="width:12%"></span></div><span class="val">約12%</span></div>
         <div class="row"><span class="label">Model 8（待機あり）</span><div class="track"><span class="bar" style="width:0.3%"></span></div><span class="val">約0.3%</span></div>
         <p class="note">目盛は0～100%。アンソロピック自身の暫定推計で、外部検証は受けていません（12月21日公表、報道を通じて確認）。Model 7・8は社内の呼び名です。</p>
     </figure>
 
     <h2 class="sec"><span>6</span>原典が示した3つの未来</h2>
+    <p>原典「When AI builds itself」は、<strong>この先AIの進歩がどうなるか</strong>について、少なくとも3つの筋書きを示しています。分かれ目は「今の伸びが続くか」と「続く場合に社会が何を選ぶか」です。どれになるかは決まっていません。</p>
     <div class="cards">
-        <div class="card"><h3>① 停滞</h3><p>能力の伸びがS字で頭打ちになる。それでも現行AIの普及だけで社会は大きく変わる。原典は可能性が低いと評価。</p></div>
-        <div class="card mid"><h3>② 効率化の積み重ね</h3><p>開発の多くが自動化されるが、研究の方向と評価は人間が担う。原典は、こちらに向かっている可能性が高いとした。</p></div>
-        <div class="card hot"><h3>③ 再帰的自己改善</h3><p>AIが後継を設計・改良する。速さは主に計算資源で決まり、人間の役割は監督と検証が中心に。</p></div>
+        <div class="card"><h3>① 伸びが止まる</h3><p><strong>何が起きる：</strong>能力の伸びが頭打ちになる。原因の候補は、今の技術の限界、半導体や電力の不足など。</p><p><strong>社会への影響：</strong>それでも今のAIが広まるだけで大きく変わる。100人の会社が1,000人分の仕事をするなど。</p><p><strong>原典の見方：</strong>可能性は低い。</p></div>
+        <div class="card mid"><h3>② AIで開発がどんどん効率化</h3><p><strong>何が起きる：</strong>開発の多くをAIが担うが、<strong>何を研究するか、結果を信じるかは人間が決める</strong>。</p><p><strong>社会への影響：</strong>100人の組織が1万～10万人分の仕事をする。監視や世論操作に悪用されるおそれも。</p><p><strong>原典の見方：</strong>こちらに向かっている可能性が高い。</p></div>
+        <div class="card hot"><h3>③ AIが自分で後継を作る</h3><p><strong>何が起きる：</strong>AIが後継の設計と改良まで行う（再帰的自己改善）。速さは主に計算資源で決まる。</p><p><strong>社会への影響：</strong>科学や医療が大きく進む可能性がある一方、不整合が世代ごとに積み重なれば、人間が制御を失うおそれも。</p><p><strong>人間の役割：</strong>監督と検証が中心になる。</p></div>
     </div>
 
     <h2 class="sec"><span>7</span>慎重な見方と批判</h2>
