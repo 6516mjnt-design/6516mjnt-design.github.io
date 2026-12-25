@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【時系列ファクト整理】NVIDIA・メガスピード・アリス氏・セキュリティクリアランス問題の経緯（2019年〜2026年12月）</title>
+    <style>
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            font-size: 1.95rem;
+            color: #1a365d;
+            border-bottom: 3px solid #1a365d;
+            padding-bottom: 10px;
+            margin-top: 25px;
+        }
+        h2 {
+            font-size: 1.45rem;
+            color: #2c3e50;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-top: 35px;
+        }
+        h3 {
+            font-size: 1.18rem;
+            color: #34495e;
+            margin-top: 25px;
+        }
+        p {
+            margin-bottom: 1.2rem;
+        }
+        ul, ol {
+            margin-bottom: 1.2rem;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+        blockquote {
+            background: #f0f4f8;
+            border-left: 5px solid #3182ce;
+            margin: 1.5rem 0;
+            padding: 15px 20px;
+            font-style: normal;
+        }
+        .series-banner {
+            background-color: #ebf8ff;
+            border: 1px solid #90cdf4;
+            border-left: 5px solid #2b6cb0;
+            border-radius: 6px;
+            padding: 12px 16px;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+        .series-banner a {
+            color: #2b6cb0;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+        .series-banner a:hover {
+            color: #1a365d;
+        }
+        .meta {
+            text-align: right;
+            color: #777;
+            font-size: 0.9rem;
+        }
+        hr {
+            border: 0;
+            height: 1px;
+            background: #ddd;
+            margin: 40px 0;
+        }
+        .note {
+            background-color: #fffaf0;
+            border-left: 4px solid #dd8a1e;
+            padding: 10px 14px;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+        .update {
+            background-color: #f0fff4;
+            border-left: 4px solid #38a169;
+            padding: 10px 14px;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+        .caution {
+            background-color: #fff5f5;
+            border-left: 4px solid #e53e3e;
+            padding: 10px 14px;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background-color: #fff;
+            font-size: 0.92rem;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #edf2f7;
+            color: #2d3748;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        .badge {
+            display: inline-block;
+            padding: 2px 7px;
+            font-size: 0.78rem;
+            font-weight: bold;
+            border-radius: 4px;
+            margin-bottom: 4px;
+        }
+        .badge-clearance {
+            background-color: #fed7d7;
+            color: #9b2c2c;
+        }
+        .badge-alice {
+            background-color: #feebc8;
+            color: #9c4221;
+        }
+        .badge-export {
+            background-color: #bee3f8;
+            color: #2c5282;
+        }
+        .badge-gov {
+            background-color: #e9d8fd;
+            color: #553c9a;
+        }
+        @media (max-width: 600px) {
+            body { padding: 14px; }
+            h1 { font-size: 1.45rem; }
+            h2 { font-size: 1.22rem; }
+            table { font-size: 0.85rem; }
+            th, td { padding: 8px; }
+        }
+        @media print {
+            .no-print { display: none; }
+            body { background-color: #fff; max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="no-print" style="text-align: right; padding: 10px;">
+        <button onclick="window.print()" style="
+            padding: 8px 20px;
+            background-color: #0057b8;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+        ">🖨️ 印刷</button>
+    </div>
+
+    <div class="series-banner">
+        <strong>【関連レポート・タイムライン資料】</strong><br>
+        『<a href="NVIDIA_illegal_export.html">NVIDIA製AI半導体の不正輸出疑惑・密輸事件</a>』（前編）および『<a href="NVIDIA_illegal_export_part2.html">【続編】2026年12月議会公聴会・証言の詳報</a>』と連動する<strong>時系列ファクト整理表（マスター・タイムライン）</strong>です。<br>
+        2019年のQクリアランス取得から、メガスピード（Megaspeed）社の設立・アリス・フアン氏の動向、輸出管理の審査不全、2026年12月の連邦議会聴取・公聴会およびSEC四半期報告書（Form 10-Q）遅延までの確定事実を時系列で網羅しています。
+    </div>
+
+    <header>
+        <h1>【続編２】NVIDIA製AI半導体の不正輸出疑惑・密輸事件<br><span style="font-size: 1.2rem; color: #2b6cb0;">NVIDIA・メガスピード・クリアランス問題の事実関係タイムライン</span></h1>
+        <p class="meta">― 輸出管理・企業ガバナンス・セキュリティクリアランス・アリス氏動向の統合年表 ―　作成日：2026年12月5日 ／ 随時追記・更新用マスター版</p>
+    </header>
+
+    <main>
+        <blockquote>
+            <p style="margin-bottom: 0;">本タイムラインは、米商務省・司法省の共同声明、米エネルギー省（DOE）長官の発言、シンガポール内務省の公式発表、連邦議会（上院銀行委員会・下院外交委員会・中国特別委員会）の聴取・公聴会記録、NVIDIAの公式発表および主要報道で確認されたファクト（事実関係）を時系列に整理したものである。今後の議会聴取（12月9日下院情報委員会、12月17日ラトニック商務長官公聴会等）や当局捜査の進展に合わせて随時追記・更新する。</p>
+        </blockquote>
+
+        <div class="update">
+            <strong>時系列から浮かび上がる4つの構造的ポイント（2026年12月5日時点）：</strong><br>
+            ① <strong>Qクリアランスの取得・再評価通過と剥奪の経緯：</strong>フアンCEOは2019年に核関連最高機密を含む「Qクリアランス」を取得し、2026年3月のPCAST委員任命時の再評価も未申告のまま通過。違反による懲罰的剥奪ではなく、2026年11月12日のCEO辞任（離職）に伴い自動剥奪された。<br>
+            ② <strong>アリス・フアン氏の経営掌握と2026年2月出国・消息不明：</strong>2023年3月にメガスピードのCEO兼会長・支配株主に就任。2025年6月にシンガポール当局にパスポートを押収されたが、2026年2月26日に厳重警告処分とともにパスポートを返還され同日出国・再入国禁止となり、以降公式な消息は不明。<br>
+            ③ <strong>社内取引停止後の間接流入（約8億ドル規模）：</strong>2025年6月にテター法務総括がメガスピードを社内禁止リストに掲載した後も、OEMパートナー経由でBlackwellチップ等が流入し続けた。<br>
+            ④ <strong>ガバナンス崩壊の連鎖（証言矛盾・10-Q提出遅延）：</strong>12月1日のCEO聴取と12月2日のテター法務総括聴取で責任所在をめぐる証言が真っ向から対立。さらに12月4日には「内部統制の重大な欠陥」調査を理由にForm 10-Qの提出遅延が発表された。
+        </div>
+
+        <h2>1. 統合ファクト・タイムライン（2019年〜2026年12月5日時点）</h2>
+        <p>各行の「時期」「主体」「確認されたファクト（事実関係）」「論点・出典背景」は、新たな公的記録や報道が確認され次第、順次追記・修正を行う。</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 15%;">時期</th>
+                    <th style="width: 17%;">主体</th>
+                    <th style="width: 44%;">確認されたファクト（事実関係）</th>
+                    <th style="width: 24%;">論点・出典背景</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>2019年</strong></td>
+                    <td>米エネルギー省（DOE）<br>フアンCEO</td>
+                    <td>
+                        <span class="badge badge-clearance">クリアランス</span><br>
+                        ・米エネルギー省（DOE）が、ロスアラモス国立研究所でのスーパーコンピュータ開発協力に関連し、フアンCEOに<strong>「Qクリアランス（Qアクセス認可：核兵器・核関連の最高機密にアクセス可能な資格）」</strong>を付与。
+                    </td>
+                    <td>資格取得の起点。この時点から外国籍接触の継続的報告義務（SF-86 / SEAD 3）が課される。</td>
+                </tr>
+                <tr>
+                    <td><strong>2023年3月</strong></td>
+                    <td>アリス・フアン氏<br>メガスピード</td>
+                    <td>
+                        <span class="badge badge-alice">アリス氏動向</span><br>
+                        ・中国ゲーム会社「セブンロード（Seventh Road）」のシンガポール法人が「メガスピード（Megaspeed）」へ社名変更・分社化される過程で、<strong>アリス・フアン（黄楽 / Huang Le）氏がメガスピードのCEO兼会長および支配株主に就任</strong>（登記上は同年11月に一度取締役を退任したが、その後も経営トップ・支配株主として実質的に関与）。
+                    </td>
+                    <td>アリス氏のメガスピード経営掌握の起点（C4ADS調査・ロイター・メガスピード発表）。</td>
+                </tr>
+                <tr>
+                    <td><strong>2023年後半〜2024年</strong></td>
+                    <td>フアンCEO<br>アリス・フアン氏</td>
+                    <td>
+                        <span class="badge badge-clearance">クリアランス</span> <span class="badge badge-alice">アリス氏動向</span><br>
+                        ・フアンCEOがアリス氏と2023年後半から断続的に連絡を取り始め、<strong>2024年から2026年初頭まで不倫関係（親密な関係）を継続</strong>。<br>
+                        ・米政府への外国籍接触・親密な関係の<strong>申告義務（SF-86等）を履行せず</strong>（2019年取得のQクリアランスの5年ごとの再審査期とも重なるが未申告）。
+                    </td>
+                    <td>クリアランス保持期間中の外国籍人物との親密な関係の未申告（虚偽・不実記載の疑い）。</td>
+                </tr>
+                <tr>
+                    <td><strong>2024年（年間）</strong></td>
+                    <td>米商務省（BIS）<br>フアンCEO</td>
+                    <td>
+                        <span class="badge badge-export">輸出管理・調査</span><br>
+                        ・米商務省（BIS）が不審な先端半導体移転の監視を通じてメガスピード社への調査を開始（9月頃に本格化）。<br>
+                        ・フアンCEOも2024年の早い段階から、米政府がメガスピードを調査している事実を認識。
+                    </td>
+                    <td>当局の調査対象であることを知りながら、同社トップと親密な関係と取引を継続した点。</td>
+                </tr>
+                <tr>
+                    <td><strong>2025年2月</strong></td>
+                    <td>シンガポール当局<br>アリス・フアン氏</td>
+                    <td>
+                        <span class="badge badge-alice">アリス氏動向</span> <span class="badge badge-export">輸出管理・調査</span><br>
+                        ・シンガポール当局が、サーバー調達時の虚偽申告容疑などを含め、メガスピード社および幹部への独自捜査を開始（この時点までに約20億ドル相当のNVIDIA製品を東南アジアへ輸入）。<br>
+                        ・現地当局に聴取されたアリス氏がフアンCEOに助けを求めて連絡。
+                    </td>
+                    <td>第三国拠点を通じた大量調達と、現地当局の捜査に対するフアンCEOの関与。</td>
+                </tr>
+                <tr>
+                    <td><strong>2025年5月</strong></td>
+                    <td>米商務省（BIS）<br>フアンCEO・アリス氏</td>
+                    <td>
+                        <span class="badge badge-export">輸出管理・調査</span> <span class="badge badge-alice">アリス氏動向</span><br>
+                        ・米商務省の調査官がNVIDIAに対し、メガスピード社への直接・間接販売に関する取引記録の提出を正式要求。<br>
+                        ・5月22日：台湾・台北の飲食店でフアンCEOとアリス氏が同席（後に写真・記録で指摘）。
+                    </td>
+                    <td>当局の資料提出要求と、その最中での両者の接触継続。</td>
+                </tr>
+                <tr>
+                    <td><strong>2025年6月</strong></td>
+                    <td>NVIDIA（テター法務顧問）<br>BIS・シンガポール当局<br>アリス・フアン氏</td>
+                    <td>
+                        <span class="badge badge-export">輸出管理・調査</span> <span class="badge badge-alice">アリス氏動向</span><br>
+                        ・NVIDIAのティム・テター法務顧問の判断で、メガスピード社を社内の販売・出荷停止リスト（no-sellリスト）に掲載（現地点検時にメガスピード側が梱包箱の検査を渋ったことが引き金）。<br>
+                        ・同月、米商務省（BIS）とシンガポール当局がメガスピード社で合同の現地最終用途検査を実施。<br>
+                        ・<strong>シンガポール当局が捜査協力のためアリス・フアン氏のパスポートを押収</strong>。
+                    </td>
+                    <td>現場の点検拒否・社内リスト掲載、およびアリス氏のシンガポール出国制限開始。</td>
+                </tr>
+                <tr>
+                    <td><strong>2025年7月〜8月30日</strong></td>
+                    <td>シンガポール当局<br>マレーシア政府<br>アリス・フアン氏</td>
+                    <td>
+                        <span class="badge badge-export">輸出管理・調査</span> <span class="badge badge-alice">アリス氏動向</span><br>
+                        ・7月7日：シンガポール当局がSuper Micro社からの情報確保について米国に協力要請。また7月上旬にマレーシア政府が米国へ働きかけ、マレーシア・タイ向けAIチップ輸出規制案が棚上げに。<br>
+                        ・8月30日：メガスピード社の公式発表によると、<strong>アリス・フアン氏が2025年8月30日付で同社を正式退社</strong>（退社後も実質的な支配関係や関連会社を通じた関与が続いた疑いが指摘される）。
+                    </td>
+                    <td>周辺OEMへの捜査拡大、規制の政治的停滞、およびアリス氏の表面上の退社時期。</td>
+                </tr>
+                <tr>
+                    <td><strong>2025年10月</strong></td>
+                    <td>NVIDIA<br>米議会・司法省</td>
+                    <td>
+                        <span class="badge badge-export">輸出管理・調査</span> <span class="badge badge-gov">政治・司法</span><br>
+                        ・NVIDIAは対外的に「違法な迂回転用の証拠はない」と説明（6月の社内禁止リスト掲載には言及せず）。<br>
+                        ・10月12日頃：トム・コットン上院情報委員長がラトニック商務長官にメガスピード規制を要求。この頃、<strong>米司法省（DOJ）主導の刑事捜査</strong>へ移行（商務省の行政調査は一時停止）。
+                    </td>
+                    <td>対外説明と社内実態の乖離、および刑事捜査への移行。</td>
+                </tr>
+                <tr>
+                    <td><strong>2025年11月〜12月</strong></td>
+                    <td>メガスピード子会社<br>アリス氏関連法人</td>
+                    <td>
+                        <span class="badge badge-export">輸出管理・調査</span> <span class="badge badge-alice">アリス氏動向</span><br>
+                        ・社内販売禁止措置後も、メガスピードのマレーシア子会社がOEMパートナー経由でBlackwellチップ17,544個を輸入（テター法務顧問は後に「パートナー企業に禁止措置を伝達していなかった可能性がある」と証言）。<br>
+                        ・12月：データセンター事業者2社が、チップ保管場所に関するNVIDIAの米政府向け報告の一部を否定。<br>
+                        ・同時期、アリス氏が関与する中国法人「上海コジャン」がBlackwell搭載GB200サーバーを担保に金融リース枠を取得していたことが後に判明。
+                    </td>
+                    <td>間接ルート（OEM経由）の遮断不全（約8か月間で8億ドル規模流入との指摘）と、中国側でのサーバー保有状況。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年2月26日</strong></td>
+                    <td>シンガポール内務省<br>アリス・フアン氏</td>
+                    <td>
+                        <span class="badge badge-alice">アリス氏動向</span><br>
+                        ・シンガポール内務省が「社内での役割を小さく見せようと不正確な情報を警察に伝えた」としてアリス氏に厳重警告（Stern Warning）を下し、<strong>2026年2月26日にパスポートを返還</strong>。<br>
+                        ・<strong>アリス氏は同日（2月26日）中にシンガポールを出国し、再入国禁止措置</strong>を受ける。<strong>以降、公式な所在地や消息は不明に</strong>。
+                    </td>
+                    <td>アリス氏の出国・消息不明の確定日（シンガポール内務省の2026年11月12日公式発表で確認）。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年初頭〜5月</strong></td>
+                    <td>フアンCEO・アリス氏<br>トランプ政権・DOE<br>ルビオ国務長官</td>
+                    <td>
+                        <span class="badge badge-clearance">クリアランス</span> <span class="badge badge-gov">政治・司法</span><br>
+                        ・2026年初頭：フアンCEOとアリス氏の不倫関係が終了（テター法務顧問による中国企業へのH200規制案共有も同時期）。<br>
+                        ・3月：トランプ大統領がフアンCEOを大統領科学技術諮問委員会（PCAST）委員に任命。<strong>DOEがQクリアランスを再評価したが未申告のまま有効と確認</strong>。<br>
+                        ・5月：ルビオ国務長官が「中国スパイ容疑者（アリス氏）との親密関係」を警告するメモを作成。同月、北京滞在中のNVIDIA社員にアリス氏が中国政府渉外職への採用を直接打診（中国国内での活動痕跡）。
+                    </td>
+                    <td>2月出国後のアリス氏の中国国内での活動痕跡と、3月再評価時の重大な審査漏れ。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年10月29日</strong></td>
+                    <td>New York Times<br>フアンCEO</td>
+                    <td>
+                        <span class="badge badge-gov">政治・司法</span><br>
+                        ・NYTが「フアンCEOが中国スパイの標的にされた疑い」とアリス氏との関係を初めて報道。<br>
+                        ・同日、フアンCEOは「メガスピードが配備したすべてのNVIDIAチップを把握している」と強気の主張を維持。
+                    </td>
+                    <td>スキャンダル表面化と、従来の強気な対外説明。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年11月8日〜15日</strong></td>
+                    <td>フアンCEO・取締役会<br>米エネルギー省（DOE）<br>シンガポール・メガスピード</td>
+                    <td>
+                        <span class="badge badge-clearance">クリアランス</span> <span class="badge badge-alice">アリス氏動向</span><br>
+                        ・11月8日：フアンCEOが社員向け書簡で不倫関係を認め謝罪（10日に株主集団訴訟提起、11日にNYTが社内幹部との別不倫も報道）。<br>
+                        ・11月12日：<strong>フアン氏がCEOを辞任（事実上の解任圧力）。これに伴い米エネルギー省（DOE）がQクリアランスを正式剥奪</strong>。<br>
+                        ・11月12日：シンガポール内務省がアリス氏の2月26日出国と再入国禁止を公表。15日にメガスピードがアリス氏の2025年8月30日退社を発表。
+                    </td>
+                    <td>クリアランス剥奪（11月12日）と、シンガポール政府・メガスピードによるアリス氏の経緯公表。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年11月16日〜25日</strong></td>
+                    <td>トランプ大統領<br>NVIDIA取締役会<br>米商務省（BIS）</td>
+                    <td>
+                        <span class="badge badge-gov">政治・司法</span> <span class="badge badge-export">輸出管理・調査</span><br>
+                        ・11月16日：トランプ大統領がフアン氏のCEO復帰を公然と後押し。同日、商務省・司法省が共同声明で刑事捜査を公表。<br>
+                        ・11月17日：NVIDIA取締役会に「国家安全保障・輸出管理監督委員会」を新設。<br>
+                        ・11月23日：<strong>取締役会がフアン氏をCEOに復帰させる（Qクリアランスは再付与されず）</strong>。同日（25日官報掲載）、BISがメガスピード関連7社をエンティティ・リストに追加。
+                    </td>
+                    <td>11日ぶりの電撃復帰と、約1年半越しのエンティティ・リスト指定。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年11月29日〜30日</strong></td>
+                    <td>トランプ大統領<br>NVIDIA</td>
+                    <td>
+                        <span class="badge badge-gov">政治・司法</span> <span class="badge badge-export">輸出管理・調査</span><br>
+                        ・11月29日：トランプ大統領がフアン氏について「全面的な保証（total assurances）は持っていない」と発言し予防線を張る。<br>
+                        ・11月30日：NVIDIAが最高コンプライアンス責任者（CCO）新設、所在検証ツール「Fleet Intelligence」義務化、リモートクラウドアクセス規則の世界適用、NDAA規制条項へのロビー停止を発表。
+                    </td>
+                    <td>政権側の距離置きと、議会公聴会直前の防衛線後退。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年12月1日</strong></td>
+                    <td>米下院（外交委・中国特別委）<br>フアンCEO</td>
+                    <td>
+                        <span class="badge badge-clearance">クリアランス</span> <span class="badge badge-gov">政治・司法</span><br>
+                        ・下院で約11〜12時間の非公開速記付き聴取を実施。<br>
+                        ・フアンCEOは①<strong>中国国内でアリス氏が監視なしで自身のスマホ・PCにアクセスできる状態が少なくとも1回あった</strong>と認める、②現在クリアランスがあるか・研修を受けたか・未申告だったか、メガスピード取引詳細等を「覚えていない」と連発、③密輸否定の従来主張をトーンダウン。<br>
+                        ・マスト下院外交委員長は「意図的な盲目（willful blindness）」と批判。
+                    </td>
+                    <td>クリアランス保持中の重大な情報保全違反（無監視アクセス）と記憶喪失答弁の露呈。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年12月2日</strong></td>
+                    <td>米下院（外交委・中国特別委）<br>テター法務顧問<br>米司法省（DOJ）</td>
+                    <td>
+                        <span class="badge badge-gov">政治・司法</span> <span class="badge badge-export">輸出管理・調査</span><br>
+                        ・テター法務顧問への非公開聴取を実施。テター氏は①「自分は輸出管理の責任者ではない」と<strong>フアンCEOの前日証言と真っ向から矛盾する証言</strong>、②CEOに重要な事実を隠されていたと言及、③中国企業にH200規制案の編集をさせていた事実を認める。<br>
+                        ・同日、司法省高官が「NVIDIA自体は捜査対象ではないが、証人として召喚状（サピーナ）を発付した」と公表。
+                    </td>
+                    <td>CEOと法務顧問の証言の決定的な食い違い（責任の押し付け合い）が表面化。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年12月3日〜4日</strong></td>
+                    <td>米上院銀行委員会<br>米エネルギー省<br>NVIDIA</td>
+                    <td>
+                        <span class="badge badge-clearance">クリアランス</span> <span class="badge badge-gov">政治・司法</span><br>
+                        ・12月3日：上院公開公聴会でフアンCEOがクリアランス書類（SF-86）未申告を認めつつ「他人が書類を書いた」「弁護士に不要と言われた」「愛し合っていたわけではない」と弁明。問題端末のフォレンジック提出も保留。上院銀行委がNDAA規制3法案添付（AI OVERWATCH Act、Chip Security Act、MATCH Act）とラトニック商務長官召喚状（17日公聴会）を承認。<br>
+                        ・12月4日：ライトエネルギー長官が<strong>Qクリアランス剥奪済み・再付与の可能性は極めて低い</strong>と明言。NVIDIAは「内部統制の重大な欠陥」の精査を理由に<strong>SEC四半期報告書（Form 10-Q）の提出遅延</strong>を発表（SEC会計調査報道も浮上）。
+                    </td>
+                    <td>クリアランス剥奪の公式確認、問題端末の提出保留、および財務統制欠陥（10-Q遅延）への波及。</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr>
+
+        <h2>2. 今後の注目日程・追跡予定項目（追記用トラッカー）</h2>
+        <p>以下の日程・調査項目について、確定事実が判明次第、上記タイムラインへ組み込む予定である。</p>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 22%;">予定時期</th>
+                    <th style="width: 26%;">対象機関・人物</th>
+                    <th style="width: 52%;">注目される調査・立法・開示の焦点</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>2026年12月9日（予定）</strong></td>
+                    <td>米下院情報特別委員会<br>ジェンスン・フアンCEO</td>
+                    <td>機密扱い（classified）での非公開聴取。アリス・フアン氏の中国情報機関との接点、中国国内での無監視端末アクセスによる機密流出の有無、および2026年2月出国後のアリス氏の足取りが最大の焦点。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年12月17日（予定）</strong></td>
+                    <td>米上院銀行委員会<br>ハワード・ラトニック商務長官</td>
+                    <td>公開公聴会での宣誓証言（召喚状発付権限を承認済み）。2024年からのBIS調査にもかかわらずメガスピードのエンティティ・リスト指定が2026年11月まで遅れた経緯、および商務省の規制執行凍結の理由を追及。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年12月中</strong></td>
+                    <td>米上下両院協議会<br>（FY27 NDAA）</td>
+                    <td>2027会計年度国防権限法（NDAA）における半導体規制3法案（AI OVERWATCH Act、Chip Security Act、MATCH Act）の最終条文確定と成立の行方。</td>
+                </tr>
+                <tr>
+                    <td><strong>2026年12月中〜未定</strong></td>
+                    <td>NVIDIA<br>米証券取引委員会（SEC）</td>
+                    <td>提出遅延となった四半期報告書（Form 10-Q）の正式提出時期と、アジア地域別売上・Megaspeed関連取引をめぐる「内部統制の重大な欠陥」およびSEC会計慣行調査の詳細開示。</td>
+                </tr>
+                <tr>
+                    <td><strong>2027年1月〜</strong></td>
+                    <td>米新議会（第120議会）<br>NVIDIA取締役会</td>
+                    <td>新議会発足後の上院・下院委員会によるNVIDIA取締役会メンバーへの召喚状（サピーナ）発付の行方、およびフアンCEO復帰の意思決定プロセスの解明。</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="caution">
+            <strong>更新履歴メモ：</strong><br>
+            ・2026年12月5日：初版作成（2019年Qクリアランス取得〜2026年12月4日Form 10-Q遅延・クリアランス剥奪確認までの全ファクトを収録）。
+        </div>
+    </main>
+</body>
+</html>
