@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIの再帰的自己改善(RSI)</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <style>
+        /* このページ専用スタイル（背景色は控えめ、紺 #1a2340 と青 #2b6cb0 が基調） */
+        .source-info { font-size: .85rem; color: #4a5568; text-align: center; margin: 8px 0 24px; }
+        .page h2.sec { font-size: 1.2rem; color: #1a2340; border-bottom: 2px solid #1a2340; padding-bottom: 6px; margin: 40px 0 16px; }
+        .page h2.sec span { display: inline-block; background: #1a2340; color: #fff; border-radius: 4px; font-size: .85rem; padding: 1px 8px; margin-right: 8px; }
+        .page h3 { font-size: 1.05rem; color: #1a2340; margin: 0 0 6px; }
+        .page p, .page li { color: #2d3748; line-height: 1.75; }
+        .page p { margin: 0 0 10px; }
+        .page a { color: #2b6cb0; overflow-wrap: anywhere; }
+
+        .summary { border: 1px solid #cbd5e1; border-left: 5px solid #1a2340; border-radius: 6px; padding: 14px 16px; }
+        .summary ul { margin: 0; padding-left: 1.2em; list-style: disc; }
+
+        .timeline { border-left: 2px solid #94a3b8; padding-left: 20px; margin-left: 8px; }
+        .item { position: relative; margin-bottom: 24px; }
+        .item::before { content: ''; position: absolute; left: -28px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: #94a3b8; border: 2px solid #fff; }
+        .item.new::before { background: #2b6cb0; }
+        .meta { font-size: .85rem; color: #4a5568; font-weight: 600; }
+        .new-tag { font-size: .72rem; border: 1px solid #2b6cb0; color: #2b6cb0; border-radius: 4px; padding: 0 6px; margin-left: 6px; }
+
+        figure { margin: 0 0 24px; border: 1px solid #e2e8f0; border-radius: 6px; padding: 16px; break-inside: avoid; }
+        figcaption { font-weight: 700; color: #1a2340; margin-bottom: 12px; }
+        .note { font-size: .8rem; color: #4a5568; margin: 10px 0 0; line-height: 1.6; }
+
+        .row { display: grid; grid-template-columns: 9.5em 1fr 5.5em; gap: 8px; align-items: center; margin: 7px 0; font-size: .85rem; }
+        .track { background: #edf2f7; border-radius: 3px; height: 16px; }
+        .bar { display: block; height: 16px; border-radius: 3px; background: #2b6cb0; min-width: 2px; }
+        .bar.gray { background: #94a3b8; }
+        .val { text-align: right; font-weight: 700; color: #1a2340; }
+
+        .stack { display: flex; height: 34px; border-radius: 4px; overflow: hidden; font-size: .8rem; font-weight: 700; }
+        .stack div { display: flex; align-items: center; justify-content: center; white-space: nowrap; }
+
+        .loops { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .loop { border: 2px solid #94a3b8; border-radius: 8px; padding: 12px; text-align: center; }
+        .loop.ai { border-color: #b7791f; border-style: dashed; }
+        .step { border: 1px solid #cbd5e1; border-radius: 5px; padding: 6px; font-size: .85rem; }
+        .step.human { border: 2px solid #1a2340; font-weight: 700; }
+        .arrow { color: #64748b; line-height: 1.4; }
+
+        .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+        .card { border: 1px solid #cbd5e1; border-top: 4px solid #94a3b8; border-radius: 6px; padding: 12px; font-size: .9rem; }
+        .card.mid { border-top-color: #2b6cb0; }
+        .card.hot { border-top-color: #b91c1c; }
+
+        .table-wrap { overflow-x: auto; }
+        table.data { width: 100%; border-collapse: collapse; font-size: .85rem; }
+        table.data th, table.data td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: right; }
+        table.data th:first-child, table.data td:first-child { text-align: left; }
+        table.data th { color: #1a2340; }
+
+        @media (max-width: 600px) {
+            .loops, .cards { grid-template-columns: 1fr; }
+            .row { grid-template-columns: 1fr 5em; }
+            .row .label { grid-column: 1 / -1; }
+        }
+        @media print { .bar, .stack div, .track, .page h2.sec span { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+        /* 共通CSSがなくても崩れないための基本レイアウト */
+        *, *::before, *::after { box-sizing: border-box; }
+        body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif; line-height: 1.7; color: #2d3748; -webkit-text-size-adjust: 100%; }
+        .container.page { width: 100%; max-width: 860px; margin: 0 auto; padding: 24px 24px 48px; }
+        .page h1 { font-size: 1.6rem; line-height: 1.4; color: #1a2340; text-align: center; margin: 12px 0; text-wrap: balance; }
+        .page ul { padding-left: 1.4em; margin: 0 0 12px; list-style: disc; }
+        .page .btn-print { display: block; margin-left: auto; cursor: pointer; }
+        @media (max-width: 600px) {
+            .container.page { padding: 12px 16px 32px; }
+            .page h1 { font-size: 1.3rem; }
+            table.data { font-size: .75rem; }
+            table.data th, table.data td { padding: 5px 4px; }
+        }
+        @media print { .container.page { max-width: none; padding: 0; } .no-print { display: none !important; } }
+        /* フォント：Meiryo UI（共通CSSより優先） */
+        body, .page, .page * { font-family: "Meiryo UI", Meiryo, "Hiragino Kaku Gothic ProN", sans-serif; }
+    </style>
+</head>
+<body>
+<div class="container page">
+    <button class="btn-print no-print" onclick="window.print()">印刷 / PDF保存</button>
+
+    <header>
+        <h1><span style="display:inline-block">AIの</span><span style="display:inline-block">再帰的自己改善(RSI)</span></h1>
+    </header>
+    <div class="source-info">
+        原典：アンソロピック「When AI builds itself」（2026年6月4日公開、9月18日追記）をもとに、その後の動きを追加<br>
+        最終更新：2026年12月25日
+    </div>
+
+    <div class="summary">
+        <h3>この半年の要点</h3>
+        <ul>
+            <li>AIがAI開発を<strong>加速</strong>している兆候は強まった。ただし<strong>完全な再帰的自己改善には至っていない</strong>。</li>
+            <li>論点は「起きるか」から「<strong>どの速さに抑えるか</strong>」へ広がった。</li>
+            <li>アンソロピックは14日間の待機期間などの自主規制を始めた。実効性には批判もある。</li>
+        </ul>
+    </div>
+
+    <h2 class="sec"><span>1</span>これまでの流れ</h2>
+    <div class="timeline">
+        <div class="item"><div class="meta">2021～2023年</div><h3>最初のクロードを建造する</h3><p>社員がノートパソコンでコードや文書を書く、一般的なテクノロジー企業と同じ働き方。</p></div>
+        <div class="item"><div class="meta">2023～2025年</div><h3>チャットボット</h3><p>短いコードを生成させ、人がエディタにコピーするなど、作業の一部を補助。</p></div>
+        <div class="item"><div class="meta">2025～2026年</div><h3>コーディングエージェント</h3><p>AIが自らコードを記述・編集し、ファイル全体を書き換えることも。</p></div>
+        <div class="item"><div class="meta">2026年6月</div><h3>自律エージェント（アンソロピック「When AI builds itself」）</h3><p>コードを実行し、他のエージェントに何時間もの作業を任せる。2026年5月時点で、本番コードベースに取り込むコードの80%超をClaudeが作成。</p></div>
+        <div class="item new"><div class="meta">2026年9月<span class="new-tag">追加</span></div><h3>測定と「ペース調整」の提唱(アンソロピック「We Must Pace the Frontier」)</h3><p>ダリオ・アモデイCEOがエッセイ「We Must Pace the Frontier」で能力向上を遅らせるべきだと主張（12日）。アンソロピックはAI開発の自動化度などの指標を公表（17日）し、原典にも成功率の新データを追記（18日）。</p></div>
+        <div class="item new"><div class="meta">2026年11月<span class="new-tag">追加</span></div><h3>第三者評価と自主規制の表明</h3><p>評価機関METRが、同社の能力向上は以前の約2倍の速さになった可能性が高いと報告（5日）。アモデイ氏は第2弾エッセイで、次期モデルの事前学習を6週間以上延期し、新モデルを能力研究に使うまで14日間待つ方針を表明（30日）。</p></div>
+        <div class="item new"><div class="meta">2026年12月<span class="new-tag">追加</span></div><h3>経済モデル・安全措置・試験結果</h3><p>経済学者らが将来予測の論文を公表（10日）。次のOpusモデルではLLMの事前学習研究を拒否させる方針を発表（18日）。14日間待機の初回結果を公表（21日）。</p></div>
+        <div class="item"><div class="meta">20XX年？</div><h3>ループを閉じる（再帰的自己改善）</h3><p>AIが自らモデルを構築・訓練し、後継を作り続ける段階。開発の主導権がどこにあるかという点で、従来とは決定的に異なる。</p></div>
+    </div>
+
+    <h2 class="sec"><span>2</span>「ループ開発」と「再帰的自己改善」</h2>
+    <figure>
+        <figcaption>図1：主導権の違い</figcaption>
+        <div class="loops">
+            <div class="loop">
+                <h3>ループ開発<br><small>主導権：人間（現在）</small></h3>
+                <div class="step human">人間：目標を決める</div><div class="arrow">↓</div>
+                <div class="step">AI：実装・実験・テスト</div><div class="arrow">↓</div>
+                <div class="step human">人間：評価して採否を決める</div><div class="arrow">↺ 繰り返し</div>
+            </div>
+            <div class="loop ai">
+                <h3>再帰的自己改善<br><small>主導権：AI（未実現）</small></h3>
+                <div class="step">AI：研究アイデアを出す</div><div class="arrow">↓</div>
+                <div class="step">AI：後継モデルを設計・訓練・評価</div><div class="arrow">↓</div>
+                <div class="step">より賢い後継AI</div><div class="arrow">↺ 後継がさらに次を作る</div>
+            </div>
+        </div>
+        <p class="note">⚠️ 懸念：能力向上が人間の理解と監督を追い越すこと。小さな不整合（ミスアライメント）が世代を重ねて蓄積し、制御を失うおそれがある。</p>
+    </figure>
+
+    <h2 class="sec"><span>3</span>数字で見る現在地</h2>
+    <figure>
+        <figcaption>図2：AIが単独でこなせる作業の長さ（人間の所要時間、対数目盛）</figcaption>
+        <div class="row"><span class="label">2024年3月 Opus 3</span><div class="track"><span class="bar gray" style="width:21%"></span></div><span class="val">約4分</span></div>
+        <div class="row"><span class="label">2025年3月 Sonnet 3.7</span><div class="track"><span class="bar gray" style="width:68%"></span></div><span class="val">約1.5時間</span></div>
+        <div class="row"><span class="label">2026年3月 Opus 4.6</span><div class="track"><span class="bar" style="width:100%"></span></div><span class="val">12時間</span></div>
+        <p class="note">出所：原典（METRの50%成功時間）。棒は1分を起点とした対数目盛。伸びは約4か月で2倍と説明されている。</p>
+    </figure>
+
+    <figure>
+        <figcaption>図3：自由度の高い課題でのClaude Code成功率</figcaption>
+        <div class="row"><span class="label">2025年後半</span><div class="track"><span class="bar gray" style="width:26%"></span></div><span class="val">約26%</span></div>
+        <div class="row"><span class="label">2026年5月</span><div class="track"><span class="bar gray" style="width:76%"></span></div><span class="val">76%</span></div>
+        <div class="row"><span class="label">2026年9月</span><div class="track"><span class="bar" style="width:91%"></span></div><span class="val">約91%</span></div>
+        <p class="note">出所：原典と9月18日追記。判定者もClaudeである社内指標で、扱う仕事の変化にも影響される。</p>
+    </figure>
+
+    <figure>
+        <figcaption>図4：社内のAI研究開発はどこまで自動化されたか（2026年8月時点）</figcaption>
+        <div class="stack">
+            <div style="width:26%;background:#1a2340;color:#fff">主導 26%</div>
+            <div style="width:65%;background:#bee3f8;color:#1a2340">協働（合わせて90%超）</div>
+            <div style="width:9%;background:#e2e8f0;color:#1a2340">他</div>
+        </div>
+        <p class="note">「主導」＝高レベルの指示から大半を完遂し、人間は監督。「協働」＝人間の細かい指揮の下で大きな部分を担当。測定対象のどの領域も「完全自律」ではない。帯の区切りは概略。出所：アンソロピックの試作指標（9月17日公表）。2月時点の「主導」は1%未満。</p>
+    </figure>
+
+    <h2 class="sec"><span>4</span>これからの速さ（12月10日の論文）</h2>
+    <p>同社の総合能力指数（AECI）の伸びは、2025年10月を境に<strong>年約15点から約32点へ</strong>加速し、現在は約186。論文は、ペース調整をしなければ、検討したケースの<strong>69%で2028年末までに300を超える</strong>としています。</p>
+    <figure>
+        <figcaption>図5：対策別「2028年末までにAECIが300に達するケース」の割合</figcaption>
+        <div class="row"><span class="label">対策なし</span><div class="track"><span class="bar gray" style="width:69%"></span></div><span class="val">69%</span></div>
+        <div class="row"><span class="label">1か月待機</span><div class="track"><span class="bar" style="width:57%"></span></div><span class="val">57%</span></div>
+        <div class="row"><span class="label">2か月待機</span><div class="track"><span class="bar" style="width:47%"></span></div><span class="val">47%</span></div>
+        <div class="row"><span class="label">投入資源を凍結</span><div class="track"><span class="bar" style="width:42%"></span></div><span class="val">42%</span></div>
+        <div class="row"><span class="label">3か月待機</span><div class="track"><span class="bar" style="width:39%"></span></div><span class="val">39%</span></div>
+        <div class="row"><span class="label">凍結＋3か月待機</span><div class="track"><span class="bar" style="width:20%"></span></div><span class="val">20%</span></div>
+        <p class="note">割合はモデルの設定値の組み合わせに占める比率で、<strong>実現確率ではありません</strong>。「資源」は研究用の計算資源と研究者数、「待機」は新モデルをAI研究に使うまでの期間。対策は2027年1月開始の想定。論文は査読前で、見解は著者個人のものです。</p>
+    </figure>
+    <div class="table-wrap">
+        <table class="data">
+            <tr><th>300到達の遅れ（中央値）</th><th>全体</th><th>爆発的な場合</th><th>定常化する場合</th></tr>
+            <tr><td>3か月待機</td><td>9.0か月</td><td>7.9か月</td><td>9.1か月</td></tr>
+            <tr><td>投入資源を凍結</td><td>12.6か月</td><td>3.4か月</td><td>67.4か月</td></tr>
+        </table>
+    </div>
+    <p class="note">AIの改良がAI研究をさらに速める力が強い（爆発的な）場合、資源の凍結だけでは効きにくいという結果です。</p>
+
+    <p class="note">なお、Financial Timesは関係者の話として、同社が早ければ2027年半ばにも再帰的自己改善を見込んでいると報じました（報道ベースで、論文の予測とは別）。</p>
+
+    <h2 class="sec"><span>5</span>自主規制「14日間の待機」</h2>
+    <figure>
+        <figcaption>図6：完成後14日間の利用のうち、停止対象の能力研究が占めた割合（計算量ベース）</figcaption>
+        <div class="row"><span class="label">Model 7（制限なし）</span><div class="track"><span class="bar gray" style="width:12%"></span></div><span class="val">約12%</span></div>
+        <div class="row"><span class="label">Model 8（待機あり）</span><div class="track"><span class="bar" style="width:0.3%"></span></div><span class="val">約0.3%</span></div>
+        <p class="note">目盛は0～100%。アンソロピック自身の暫定推計で、外部検証は受けていません（12月21日公表、報道を通じて確認）。Model 7・8は社内の呼び名です。</p>
+    </figure>
+
+    <h2 class="sec"><span>6</span>原典が示した3つの未来</h2>
+    <div class="cards">
+        <div class="card"><h3>① 停滞</h3><p>能力の伸びがS字で頭打ちになる。それでも現行AIの普及だけで社会は大きく変わる。原典は可能性が低いと評価。</p></div>
+        <div class="card mid"><h3>② 効率化の積み重ね</h3><p>開発の多くが自動化されるが、研究の方向と評価は人間が担う。原典は、こちらに向かっている可能性が高いとした。</p></div>
+        <div class="card hot"><h3>③ 再帰的自己改善</h3><p>AIが後継を設計・改良する。速さは主に計算資源で決まり、人間の役割は監督と検証が中心に。</p></div>
+    </div>
+
+    <h2 class="sec"><span>7</span>慎重な見方と批判</h2>
+    <ul>
+        <li><strong>指標の限界：</strong>コード行数は量であって質ではない。原典自身も生産性の伸びを過大評価している可能性を認めている。</li>
+        <li><strong>「加速」と「自己改善」は別：</strong>認知科学者ゲイリー・マーカス氏は、示されたのは人間の指揮下でコーディングが速くなったことだと批判した。</li>
+        <li><strong>自主規制の実効性：</strong>Axios（12月22日）は関係者の話として、事前学習を延期してもAI研究は続いており、実質的な減速になっていないと報じた。</li>
+        <li><strong>予測の不確実性：</strong>論文も、AECIが実態を正しく測れていない可能性や、過去の傾向が続かない可能性を挙げている。</li>
+    </ul>
+
+    <h2 class="sec">出典</h2>
+    <ul>
+        <li><a href="https://www.anthropic.com/institute/recursive-self-improvement" target="_blank" rel="noopener noreferrer">Anthropic「When AI builds itself」</a></li>
+        <li><a href="https://www.anthropic.com/institute/measuring-pace-of-ai-development" target="_blank" rel="noopener noreferrer">Anthropic「Measurements for understanding the pace of AI development」</a></li>
+        <li><a href="https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf" target="_blank" rel="noopener noreferrer">Jones et al.「Recursive Self-Improvement and the Pace of AI Progress」</a></li>
+        <li><a href="https://darioamodei.com/post/we-must-pace-the-frontier" target="_blank" rel="noopener noreferrer">Dario Amodei「We Must Pace the Frontier」</a></li>
+        <li><a href="https://fourweekmba.com/ai-we-must-pace-the-frontier-part-2-10-key-lines-explained/" target="_blank" rel="noopener noreferrer">FourWeekMBA：第2弾エッセイの解説</a></li>
+        <li><a href="https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment" target="_blank" rel="noopener noreferrer">METRの独立評価（2026年11月5日）</a></li>
+        <li><a href="https://money.usnews.com/investing/news/articles/2026-12-18/anthropic-expands-claude-safeguards-to-block-pretraining-research" target="_blank" rel="noopener noreferrer">Reuters（US News掲載）：事前学習研究の制限</a></li>
+        <li><a href="https://casrai.org/news/anthropic-14-day-speed-limit-pilot-results-model-8-2026" target="_blank" rel="noopener noreferrer">CASRAI：14日間待機の結果</a></li>
+        <li><a href="https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research" target="_blank" rel="noopener noreferrer">Axios：一時停止の実効性への指摘</a></li>
+        <li><a href="https://tomshardware.com/tech-industry/artificial-intelligence/anthropic-warns-ai-self-improvement-could-end-in-lost-human-control" target="_blank" rel="noopener noreferrer">Tom's Hardware：原典への反応</a></li>
+        <li><a href="https://americanbazaaronline.com/2026/12/24/anthropic-self-improving-ai-systems-2027-495357/" target="_blank" rel="noopener noreferrer">American Bazaar：FT報道の紹介</a></li>
+    </ul>
+</div>
+</body>
+</html>
