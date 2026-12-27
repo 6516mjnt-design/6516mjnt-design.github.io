@@ -1,310 +1,299 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>バイオセキュリティニュース　週刊レポート</title>
+<title>バイオセキュリティニュース 週刊レポート</title>
 <script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  body { font-family: "Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif; }
+  body { font-family: "Noto Sans JP", system-ui, sans-serif; }
   html { scroll-behavior: smooth; }
 </style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
-<div class="bg-gradient-to-br from-slate-900 via-indigo-900 to-slate-800 text-white">
-  <div class="max-w-5xl mx-auto px-5 py-12">
-    <p class="text-xs tracking-[0.3em] text-indigo-300 mb-3">WEEKLY BIOSECURITY BRIEF</p>
-    <h1 class="text-3xl sm:text-4xl font-extrabold leading-tight">バイオセキュリティニュース　週刊レポート</h1>
-    <div class="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm sm:text-base text-indigo-100">
-      <span>対象期間：2026年12月14日 〜 2026年12月20日</span>
-      <span>情報件数：79件</span>
+
+<div class="max-w-4xl mx-auto px-5 py-10">
+
+  <!-- Header -->
+  <header class="rounded-2xl bg-gradient-to-br from-indigo-700 via-indigo-600 to-sky-600 text-white p-8 shadow-lg">
+    <p class="text-xs tracking-widest uppercase opacity-80">Weekly Report</p>
+    <h1 class="text-3xl font-bold mt-2">バイオセキュリティニュース　週刊レポート</h1>
+    <div class="mt-5 flex flex-wrap gap-3 text-sm">
+      <span class="bg-white/15 rounded-full px-4 py-1.5">対象期間：2026年12月21日 〜 2026年12月27日</span>
+      <span class="bg-white/15 rounded-full px-4 py-1.5">情報件数：33件（掲載32件）</span>
     </div>
-  </div>
-</div>
+  </header>
 
-<main class="max-w-5xl mx-auto px-5 py-8 space-y-8">
-
-  <section class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200 border-l-4 border-indigo-500">
-    <h2 class="text-lg font-bold text-slate-900 mb-3">エグゼクティブサマリー</h2>
-    <ul class="space-y-3 text-sm sm:text-base leading-relaxed text-slate-700 list-disc pl-5">
-      <li>BWC締約国会合で作業部会の最終報告が約4年ぶりにコンセンサス採択され、検証・科学技術レビュー・国際協力の各メカニズム整備に道が開かれた。国連軍縮部は発効後約50年で最大の強化になり得ると評価している（クラスタ01）。</li><li>米国はさらなる管理強化を、イランは法的拘束力のある検証とイスラエルのBWC加入を、パキスタンは自国提案の貢献を、ベトナムは条約履行と開発協力の連動をそれぞれ主張しており、検証と第10条（国際協力）をめぐる南北間の論点が浮かぶ（クラスタ02）。</li><li>AIが生物兵器開発の障壁を下げるとの警告が政府高官・AI企業幹部から相次ぎ、AIバイオリスクの国際観測機関の発足など対応も進んだ。BWC強化論議の背景としてAIリスクが明確に位置づけられた（クラスタ03）。</li><li>件数が最も多いのは家畜疫病・検疫のバイオセキュリティ（H5N1警戒など）で、生物兵器管理とは別系統の「防疫」文脈である。CBRN防護・対処能力の調達・訓練・国際支援も各国で活発だった（クラスタ04・05）。</li><li>輸出管理の観点では、ペプチド合成関連の市場・技術動向とデュアルユース技術白書2027の発刊が確認できた。米国バイオセキュリティ法による製薬サプライチェーンへの影響も注視に値する（クラスタ06・07）。</li>
+  <!-- Executive Summary -->
+  <section class="mt-8 bg-white rounded-2xl p-7 shadow-sm border border-slate-200">
+    <h2 class="text-xl font-bold text-indigo-700 mb-4">エグゼクティブサマリー</h2>
+    <ul class="space-y-3 leading-relaxed text-slate-700 list-disc pl-5">
+      <li>今週は、フロンティアAIモデルが生物・化学兵器の開発を支援しうるかという懸念が中心的な話題となりました。Anthropicの「Claude Opus 5.6」に関する生物リスクの警告や、安全策の不足への指摘、学習データの扱いをめぐる批判が報じられています。</li>
+      <li>国際政策では、米英の防衛・生物安保での協力強化、中国の生物安全法の成立、WHOによるデュアルユース研究の報告、生物兵器禁止条約（BWC）と新興技術の関係を論じる分析などが相次ぎました。</li>
+      <li>生物兵器の脅威については、ロシアや北朝鮮の計画をめぐる分析と、軍によるCBRN対応の演習が報じられています。</li>
+      <li>研究インフラでは、イタリア初の最高レベル生物安全性研究施設の計画や、合成核酸技術の安全性をめぐる論説が注目されました。合成生物学の先駆者であるJohn Glass氏の訃報も伝えられています。</li>
+      <li>農業・水産分野では、豪州、ニュージーランド、太平洋地域、インド、ベトナムなどで、病害侵入防止のための生物安全対策が強化されています。</li>
     </ul>
   </section>
 
-  <nav class="rounded-2xl bg-slate-100/70 p-4 ring-1 ring-slate-200" aria-label="CONTENTS">
-    <h2 class="text-xs font-bold tracking-[0.25em] text-slate-500 mb-3">CONTENTS</h2>
-    <div class="grid gap-2 sm:grid-cols-2">
-      <a href="#c1" class="group flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm hover:border-indigo-400 hover:bg-indigo-50 transition"><span class="font-mono text-xs text-indigo-600">01</span><span class="truncate text-slate-700">BWC作業部会の最終報告コンセンサスと検証メカニズム議論</span><span class="ml-auto shrink-0 rounded-full bg-slate-100 px-2 text-xs text-slate-600">7</span></a><a href="#c2" class="group flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm hover:border-rose-400 hover:bg-rose-50 transition"><span class="font-mono text-xs text-rose-600">02</span><span class="truncate text-slate-700">BWCをめぐる各国の立場・声明（米国・イラン・パキスタン・ベトナム）</span><span class="ml-auto shrink-0 rounded-full bg-slate-100 px-2 text-xs text-slate-600">9</span></a><a href="#c3" class="group flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm hover:border-violet-400 hover:bg-violet-50 transition"><span class="font-mono text-xs text-violet-600">03</span><span class="truncate text-slate-700">AI × 生物リスク（AI生物兵器リスクと安全対策）</span><span class="ml-auto shrink-0 rounded-full bg-slate-100 px-2 text-xs text-slate-600">8</span></a><a href="#c4" class="group flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm hover:border-amber-400 hover:bg-amber-50 transition"><span class="font-mono text-xs text-amber-600">04</span><span class="truncate text-slate-700">CBRN防護・対処能力（訓練・装備・調達・国際支援）</span><span class="ml-auto shrink-0 rounded-full bg-slate-100 px-2 text-xs text-slate-600">9</span></a><a href="#c5" class="group flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm hover:border-emerald-400 hover:bg-emerald-50 transition"><span class="font-mono text-xs text-emerald-600">05</span><span class="truncate text-slate-700">農畜産・水産・国境検疫のバイオセキュリティ（家畜疫病・侵入生物）</span><span class="ml-auto shrink-0 rounded-full bg-slate-100 px-2 text-xs text-slate-600">10</span></a><a href="#c6" class="group flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm hover:border-sky-400 hover:bg-sky-50 transition"><span class="font-mono text-xs text-sky-600">06</span><span class="truncate text-slate-700">ペプチド合成・デュアルユース技術（輸出管理関連）</span><span class="ml-auto shrink-0 rounded-full bg-slate-100 px-2 text-xs text-slate-600">4</span></a><a href="#c7" class="group flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm hover:border-slate-400 hover:bg-slate-50 transition"><span class="font-mono text-xs text-slate-600">07</span><span class="truncate text-slate-700">政策・産業・研究施設ガバナンス（法規制、産業影響、バイオセーフティ）</span><span class="ml-auto shrink-0 rounded-full bg-slate-100 px-2 text-xs text-slate-600">6</span></a>
-    </div>
+  <!-- Contents (compact) -->
+  <nav class="mt-6 bg-white rounded-2xl px-6 py-4 shadow-sm border border-slate-200">
+    <h2 class="text-sm font-bold text-slate-500 tracking-wider mb-2">CONTENTS</h2>
+    <ol class="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm">
+      <li><a href="#c1" class="text-indigo-700 hover:underline">1. AIモデルと生物リスク <span class="text-slate-400">(3件)</span></a></li>
+      <li><a href="#c2" class="text-indigo-700 hover:underline">2. 国際政策・条約・外交 <span class="text-slate-400">(10件)</span></a></li>
+      <li><a href="#c3" class="text-indigo-700 hover:underline">3. 生物兵器・CBRN脅威と軍事 <span class="text-slate-400">(3件)</span></a></li>
+      <li><a href="#c4" class="text-indigo-700 hover:underline">4. 合成生物学・研究施設・バイオ企業 <span class="text-slate-400">(5件)</span></a></li>
+      <li><a href="#c5" class="text-indigo-700 hover:underline">5. 農業・動植物・水産の生物安全 <span class="text-slate-400">(10件)</span></a></li>
+      <li><a href="#c6" class="text-indigo-700 hover:underline">6. 教育・市民啓発 <span class="text-slate-400">(1件)</span></a></li>
+    </ol>
   </nav>
 
-  <section id="c1" class="scroll-mt-6 rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 overflow-hidden">
-  <header class="bg-gradient-to-r from-indigo-600 to-indigo-500 px-6 py-4 flex items-start gap-3">
-    <span class="font-mono text-sm text-white/70 pt-1">01</span>
-    <h2 class="text-lg sm:text-xl font-bold text-white leading-snug flex-1">BWC作業部会の最終報告コンセンサスと検証メカニズム議論</h2>
-    <span class="shrink-0 rounded-full bg-white/20 px-3 py-1 text-sm font-semibold text-white">7件</span>
-  </header>
-  <div class="px-6 py-5">
-    <h3 class="text-xs font-bold tracking-widest text-indigo-600 mb-1">概要</h3>
-    <p class="text-slate-700 leading-relaxed">2026年12月、BWC締約国会合でBWC作業部会の最終報告が約4年の停滞を経てコンセンサス採択された。生物兵器禁止条約の履行検証・科学技術レビュー・国際協力の各メカニズム整備に道を開くものとして、報道量が最も多いテーマである。国連軍縮部は条約発効後約50年で最大の強化になり得ると評価している。AIやバイオ技術の急速な進展が、強化を求める背景として繰り返し言及されている。</p>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-indigo-600 mb-1">主要な動向・ハイライト</h3>
-    <ul class="list-disc pl-5 space-y-1 text-sm text-slate-700"><li>189か国が生物兵器管理メカニズム構築への道を開いたと報じられた（12/16）。</li><li>検証交渉の前進と会合の閉幕が報じられた（12/14〜12/19）。</li><li>論調は「歴史的ブレークスルー」から「慎重な一歩」まで幅がある。</li></ul>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-indigo-600 mb-1">個別ニュース一覧（7件）</h3>
-    <ul class="divide-y divide-slate-100"><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-19">2026-12-19</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU19pcVR3dHR2MFpRZ2UxTmRONkw3cEZHem1VYUlwSHNoNkFaZlktcGkyT2dNclVpQjFCVEJyT2g5RkRLMDB1XzJUWkxUWk5ZXzZTaFlkeWE5Sm5oakZJV3JLckZ1R0hDWXNlNVJHM0k4d2cwdWluMTdIaHE0emZWOXhleW5TQjZ4U0RYVGI5Z2JuVVg2NFI4OFIwekJocUhzMlFLNXBUNmdNbXFBdkV1SXlQVlZPb2g2bjZWSUZCUTZoT0ViV2JabGtoVm9PVGgxc2lR?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-indigo-600 hover:underline underline-offset-2">生物兵器禁止条約（BWC）が議事を終了</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">The Biological Weapons Convention (BWC) concluded its proceedings</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-18">2026-12-18</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE91SUpPZXNPUzJqMVVYZlVlc3pMdnRmbDI3Vld4YW9XaEZxSnNxWW5HRlRLMkNRTldzTTY1amhPTDFQZVh0azNNYWE4dk5YS1o1SnpnYWFNcFpsVENQX3ZhZUVocjZUMTZFVUpuUnpiWGZGR1hp?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-indigo-600 hover:underline underline-offset-2">生物兵器禁止条約：長年の行き詰まりを経た突破口</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Biological Weapons Convention: A Breakthrough After Years of Deadlock</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-18">2026-12-18</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0V3RGMybzBvWXNSNG9WaFZRdFNHMzNySkdMUnlmX1U1RTB6XzV3ZndBTV9RNHhydVAwU2JaOHp3ZjhvMUlkd0pqNkpfWjdwdmloZ0l3ZEh1Uzl6Z2l3OEg3MlNvNHJGY0tBZ2pLd0dnOWJMMEo1ZmxxWUt3LUx5cXgtaUdKQWI1dTBna2lfdzl3a0JkX2dkS2J3aHRQZFgxYUVrRFFsMVhzNkhiaVotNGdkZWdWRVRvRG1fbnN6TGhrVW1zT0xSUlRibGdmeDN2ekNkR09meEpmZw?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-indigo-600 hover:underline underline-offset-2">生物兵器禁止条約、50年の歴史で最大の強化となる可能性：国連軍縮部</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Biological Weapons Convention could see biggest strengthening in 50-year history: UN disarmament office</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNUExCd21hdWJFd2tJQjNSMVg0RXJTZnFVX3c3UThFU1ZXdzNRQUNxTWptaU9fd0J3anRQRmNqU1l2cXZYeFM1V3lLdUFlSENJM3Z6d2pGVzFkaXhacVc3UEc0V0JnZFg1NzllQUlPR0UxNzdlam1Fb3BLMTJ6bkhNZmlB?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-indigo-600 hover:underline underline-offset-2">国連の歴史的転換：189か国が生物兵器管理メカニズムへの道を開く</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Historic UN shift: 189 nations pave the way for biological weapons control mechanisms</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPRTFpZ19qVFZIVHhWWUlxaW5GVEc1VXVnXy04QkZFTzNGZ3dVUVZmQ0ZrLVdqaWo0X3BoS0Z2bU5na3pHb25MbTZieENfdXhObThmSk4xdkk3Vm4zV2Y3Z0dtOGVIMXpkUUdqXzZ4VVNvcmVNVVNYM01SVmtZOTVwUDFJNnhsTGZQRVMta2FuaUM3Z3FzbTJ2Um5YOGJJSkNW?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-indigo-600 hover:underline underline-offset-2">4年越しのコンセンサス：BWCにとって苦労して得た前進</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Four Years, One Consensus: A Hard-Fought Step Forward for the BWC</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-14">2026-12-14</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQZldfNk9LWXNUS1hTekIzUmM2bU1LeDc5encxc3pLUEVpc2NGUGJJajl4MHlPdG4yTmg0ZS1aWXp0a2drQXB2NUdPYmw3YWlvdVVBUUZQLXhPU1BEd2JBOXdXRmZMT1l0QkkxY2FyQXVPMm1RVk1ENlB0elMteDF4Tkl1dDE4RWNmaTFfYnpQeFl0UjZZSDdVTDJB?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-indigo-600 hover:underline underline-offset-2">各国、生物兵器の検証交渉で前進</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Nations Progress in Negotiations on Biological Weapons Verification</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-14">2026-12-14</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXFYNHNjTGM0Q21HVkxBeU1DX0pZODlXSWRPamtJaG9lV2ZNb2J2THUtd1V3NnRnLXYxSHc2eVZ5TXVIOEhORldybUNHalhSTkpfWnN3b2tQOFVzd0JuaWFWT00yVjZ1bFpoZmpQUzljZEUzVzFWeW4tZ0NVWHAxRGdBMEo5ZnFiRndsc3F5N2t0YllUY2hEZDM0U0pYTnFlVzZ5VnJlYmN4ZVlqTC13a2s3RFQ4MUNPTTZwY1pR?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-indigo-600 hover:underline underline-offset-2">急速なAI・バイオ技術の進展を受け、生物兵器条約の強化を求める声が拡大</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Calls grow to strengthen biological weapons treaty amid rapid AI, biotech advances</p></div>
-</li></ul>
-  </div>
-</section><section id="c2" class="scroll-mt-6 rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 overflow-hidden">
-  <header class="bg-gradient-to-r from-rose-600 to-rose-500 px-6 py-4 flex items-start gap-3">
-    <span class="font-mono text-sm text-white/70 pt-1">02</span>
-    <h2 class="text-lg sm:text-xl font-bold text-white leading-snug flex-1">BWCをめぐる各国の立場・声明（米国・イラン・パキスタン・ベトナム）</h2>
-    <span class="shrink-0 rounded-full bg-white/20 px-3 py-1 text-sm font-semibold text-white">9件</span>
-  </header>
-  <div class="px-6 py-5">
-    <h3 class="text-xs font-bold tracking-widest text-rose-600 mb-1">概要</h3>
-    <p class="text-slate-700 leading-relaxed">最終報告のコンセンサスを受け、各国が自国の立場を表明した。米国はさらなる管理強化を求め、イランは法的拘束力のある検証とイスラエルのBWC加入を主張している。パキスタンは自国提案が合意の鍵になったとアピールし、ベトナムは条約履行と開発協力の連動を訴えた。検証と開発協力（第10条関連）をめぐる南北間の論点がうかがえる。</p>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-rose-600 mb-1">主要な動向・ハイライト</h3>
-    <ul class="list-disc pl-5 space-y-1 text-sm text-slate-700"><li>米国は国連での進展を歓迎しつつ、追加措置を要求している。</li><li>イランは検証メカニズムとイスラエル問題を連日取り上げ、報道が最も集中した。</li><li>検証と開発協力をめぐる南北間の論点が見える。</li></ul>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-rose-600 mb-1">個別ニュース一覧（9件）</h3>
-    <ul class="divide-y divide-slate-100"><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-20">2026-12-20</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdDJTRGZEem14dTQ0NnMwT0hFNzZFb2ZjY0J3QmY3dUVjbXdSVkllNXY5bHdmVjNnRW84VTFKZEVPN0c4anA1R2Q4dUtGYTltdS05UEFadHplc3JiYUV6eXVyRGI2NlZLVWhIUEFjNWpNZG9BdjVfQnVxX3FCdVpXa1RubzBGUExC?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-rose-600 hover:underline underline-offset-2">米国、世界的な生物兵器規制の強化を求める</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">US Seeks Tougher Global Rules on Biological Weapons</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPeUxlYm1qNFc5andpaGNlME9Wdld1OC1TQm90ZTBMOUloaEttXzFUemh0U0M0YTBqY0ZmcTBJNzNodlhZamtQMmgyMUoxS0hiYlo3N0R0M1B6ZkpfTl9pOVVJYjl4WFBzU1Ftd3BzQjMzSGhvamdseC1HekhYMi1TODVfdWVuSTk2aXBPa0JVMzM5aWpHNklWLXZmcE5Fb1NzSWZYc096R2JQb1J0TGkyMVFNSGhlT3JNLVU4Yw?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-rose-600 hover:underline underline-offset-2">米国、国連での進展を受けさらなる生物兵器管理措置を要請</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">US urges further steps to control biological weapons after UN progress</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-14">2026-12-14</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNZExnVURFTlhWRm9xTjVZNnlDRW5qaXl5Rm13THN4akhrdHpzRXg4eEktanNpWnNKdFpsSWcyblZ2eW5pYWcxV05hcnhfTUpEUnZfa2F5a25USUV5TWZDZGRZNkRfUU1FOWl3dldZeDJ6akFtQXRZZ3NMeXo4eGpNOV81SmV5MThOM2I4WmdYcS1FV0NtaHk3TW5fSmMzdFhjU1drUTVYMG81NDJGclRnN05Ua0dPSzNhTjdDU2ZmbnRVTnBpdlh6RmNCZw?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-rose-600 hover:underline underline-offset-2">米国、2026年BWC締約国会合での国家声明</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">U.S. National Statement to the 2026 Biological Weapons Convention Meeting of States Parties</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxOVUZhLUZhNGVvUm1lZ0lHWTg0NmpCTmtsUUlLenZkTFJsZkNTenA0TW16LWxYcXJlTTJsZy1xR3IxLVp2dGZyV0sxdWxVRWZuckZyUVc0dm94c2J4ckhkcmNVcGNQQnY4djhnLVhkdHhjUi1neW1DX3BrWUkxWThMYnVTWFNiR0dVWjAwVGw3aDVNNHF5cVJhajlwN0lMQQ?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-rose-600 hover:underline underline-offset-2">イラン、BWCの法的拘束力ある検証を要求</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Iran called for legally binding verification of the Biological Weapons Convention</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ2t2X0NKVVNsRVBDQk1KWXlnRkhPQnB6LU5zVzl2Q1BJNG45VHlGUVAyaURybER1a2taYVBIVXNMYmpzVzFzdkhvd1NKZjV4WWJBT18yd3ZtNE5PV2ZqNzZJWXRJTzNkOWI4VnVudG9PMnVtOFg1U0FZZXhyRm54ZV83dDNsVTg5c085MjNQY2x5U0VPZEo0RmkzcnBLSGVoT2tNc0Q0VQ?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-rose-600 hover:underline underline-offset-2">イラン、国際社会にイスラエルのBWC加入への圧力を要請</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Iran urges international community to press Israel to join Biological Weapons Convention</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mRVJsNlRiS3RhSXdzc25iVWVMTDdfc2VDb1JreFcybnJ4M0tjMTZpc0FueHB5endUektJUFk3UkZtSDlrM3VqRG1EdkFvSXV4RklZ?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-rose-600 hover:underline underline-offset-2">イラン、イスラエルの生物兵器廃絶を強調/グテーレス国連事務総長が米国の攻撃を批判</a></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiO0FVX3lxTE9velhnMjFZWXEtM1FQWUZRWUlnMC1UOFJLa3NYbTdmMzRfVDZCUkJpd0FrYzRKVElHOXBn?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-rose-600 hover:underline underline-offset-2">パキスタン、BWC作業部会最終報告のコンセンサスを歓迎</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Pakistan hails consensus on BWC Working Group’s final report</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-17">2026-12-17</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPOEw4bDdrQ2hsSE9ISFd2dVhkVHBxR1RJVWtqSWpxMFlkWF9TZjB2NEFsVFNYYjVBWU45SDVpV293bmxaSnlMMHM0dDA5cllxQ0JwSFB0SnNRanFZQzV4RGJSTTNmVE5TQzk5RWVsMUlvRFBYS3FJS3hNTTIzR2kwaFBlZU9LNDFCWkh3SUZkcGhjZUNpcWxSWkRXSjdrQkhq?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-rose-600 hover:underline underline-offset-2">ベトナムは、生物兵器禁止条約の履行と開発協力を結びつけている。</a></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxQdXFxNzgtcU1lbllLR3pwZDhLVTl2MXNpbjhPX2ZUR3VwX3dtZHNaS1pyT080c1o2QUpSMzA1akNvcmY3MnZmZUF2OHNNWWwzN0VkMXNjLXFnTVlLMlV0R0MyY2NqbTF1eXdweXc1MnY3bTZXalkxT3lIWDA2TXRFbkI5YVVsd19TLVJfcGVuRV83UV91NDhhbFZSSU1qdURMdkR4UFg1dkdyYzFtWnhqWGVmRFo5MmZFSmxqUFdyUVYwcUJOUXgtUHhJTQ?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-rose-600 hover:underline underline-offset-2">分析｜イスラエルの生物兵器：構造的な免責と戦略的投影</a><span class="ml-2 inline-block rounded bg-amber-50 px-2 py-0.5 text-xs text-amber-700 ring-1 ring-amber-200">論評色が強いため参考扱い</span><p class="mt-1 text-xs italic text-slate-400 leading-snug">Analysis | Israel’s biological weapons: Structural impunity and strategic projection</p></div>
-</li></ul>
-  </div>
-</section><section id="c3" class="scroll-mt-6 rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 overflow-hidden">
-  <header class="bg-gradient-to-r from-violet-600 to-violet-500 px-6 py-4 flex items-start gap-3">
-    <span class="font-mono text-sm text-white/70 pt-1">03</span>
-    <h2 class="text-lg sm:text-xl font-bold text-white leading-snug flex-1">AI × 生物リスク（AI生物兵器リスクと安全対策）</h2>
-    <span class="shrink-0 rounded-full bg-white/20 px-3 py-1 text-sm font-semibold text-white">8件</span>
-  </header>
-  <div class="px-6 py-5">
-    <h3 class="text-xs font-bold tracking-widest text-violet-600 mb-1">概要</h3>
-    <p class="text-slate-700 leading-relaxed">AIが生物兵器開発の障壁を下げるとの懸念が、米政府高官やAI企業幹部の発言として相次いだ。一方で、リスクを監視する国際的な観測機関の設立、AI企業による安全対策の拡充、BWC外交へのAI活用といった対応も報じられた。BWCの強化論議（クラスタ1）とAIリスクの議論が結びついている点が特徴である。</p>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-violet-600 mb-1">主要な動向・ハイライト</h3>
-    <ul class="list-disc pl-5 space-y-1 text-sm text-slate-700"><li>米国務次官が「もはや生物学のPhDは不要」と発言した（12/15）。</li><li>AIバイオリスクを追跡する国際的な観測機関が発足した（12/15）。</li><li>法的ガードレールの不備を指摘する論考が出た（12/18）。</li></ul>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-violet-600 mb-1">個別ニュース一覧（8件）</h3>
-    <ul class="divide-y divide-slate-100"><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNTnNqNDNZYW10MzZEd3FFUnYzMDUwWHA2VmNlWXRmaHU5QnY4b1dYUFVSQU85SHRpbzlYckhzM0dIOWlCdmJXbWJxMkNtMnpDbV9pRndXYWMyX1VRY1psYXVHeFlRZjJkaGs5c2tmMzNFWkluczJuM3djSmFrbkRnYzg1RG1YTjNta1BoTFUtblMwR2wtRndyeUxSWW9CZzJwOV9ETGJKN2V6SndLUDBZYXdiUlpSbmNSZUhpMtIBwgFBVV95cUxOUVc5blcwVUh6YU9CLVpOcVJFdy1MQVVRdGpQa055ZDMwSTBZcXJKSDRtYVhlVktSV2xYUTNuRlRKUHV2bmNEemxySnVZR2RJZHJsZUg2VGJBSXU2ZWlCdmJER2QwS1ZHeEpmVV9HNnN4NVdTYWMwQVMxMEN6VFpuUjAxZXFPbnRkbGdXbW9YNXNJalN4N2hIUHI5b0FUdjBmNTNIYXRvd2tDVHJkeExYMy0tWTJJem4xWGpZZThFeDFxdw?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-violet-600 hover:underline underline-offset-2">AIが数週間以内に生物兵器を解き放つ可能性：Anthropic共同創業者</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">AI could unleash biological weapon in next few weeks, Anthropic co-founder says</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaTlRODRPdl8wUjBWRTdxU3F4WDNqUTVtU05vbXZUbldTeDk1T0Q2bzl6aFBUY2t1Y3ZnM0dEN3JjSk55Y2tvX1Y4X09SLXdmbWRFUzlUbVcyelRuQTh4cnlhNXdXZG5WNXQtbGhObDRIZzJHOWNmSVNnNzlxbTNiUDJKR3FXRlplaGdaZFU2MmRwWlJTeS1pVWdhdC1UODZyZ1diZUVORkpKdEJWT3ByUm9hNXpYSGxTdF91eFhGSHFiNFExMnRsanY5ZkxhWTJjV1YyRjJpYnV1WFJzOVkwSVZrNA?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-violet-600 hover:underline underline-offset-2">トーマス・ディナノ米国務次官：危険な生物兵器の製造に「もはや生物学のPhDは不要」</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Thomas DiNanno, US Under Secretary of State: &quot;You no longer need a PhD in biology&quot; to create dangerous biological weapons</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TOHVScjBDTWF2YWdzbXRzeERaN3U0RDhmTFN4UERLSHVZVWNqR0hwaG9zLVcxd3VZU1NReHFFcmM4eW9ERmdpNWM3NjZRTWRua3BqX2oyNTA5c0R6Z2I1SzZkVW8tV1XSAVxBVV95cUxPYTF1Y0ZCYlRvaW12OFZXR3p2bWt4NUN4eXE1OVVQbElmWTBWdmdBWHpLOHRKMEctZUI0NVVZTFNQMUVSOEMyLUNrZ0s3TU8xa1IyekV0emE5SmI5Xw?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-violet-600 hover:underline underline-offset-2">AIは生物兵器の製造を容易にするのか？</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Can AI make biological weapons easier to create?</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpc2tkcnkzV3hwdElrVlhVZmFKZ0tHSHkxSk9CMkYtZzJHYUZJeUNrSGFoa1FSUkdKMVA0ZGRpTEhoRFduUGxqZTJUT0ZlQVlKV2drX0EwOThvVU0xek9jb2E0c1BBRkE?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-violet-600 hover:underline underline-offset-2">人類はAI生物兵器を防げるか 米識者「AIワクチンへの信頼カギ」</a></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNMTN0c1JNQS1lN3BFNEhLVGFtTHBIN0ZfUmVnX01jQk9nWm9PVUJyeDZpM2Zsd3pVTU9nUE1BdEZXanBlajFvWWE5N002Z0JQLUs3MW9wR21GNk14d3VCOGhBdXZHcF82c3pVOHFCSklGYUp4a3Y3ZXhkdzlLOThETUlPR09DUWdTR2lqWVo3VUhycWUyZmdqcWN2TVhId2hJU01nTzg5Yw?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-violet-600 hover:underline underline-offset-2">AIバイオセキュリティのリスクを追跡する国際観測機関が発足</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">New global observatory launched to track AI biosecurity risks</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-18">2026-12-18</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE5JZWFWTlZ4WmJ6UXdHRUI5MjEzZC1fUU82S2hCMGxlZjF2NTcyMFoyWXR5bkNBTkEtNUp3Z2pHS0dlWnM0T3hKOXRvZzdlNlNCYTl0X2dXWEo3ZE5GNGxEcnFFckg1eVpXSklEZ1hJR0hKc1NkSGtRRE93NVM?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-violet-600 hover:underline underline-offset-2">AI、バイオセキュリティと法的ガードレールのギャップ</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">AI, biosecurity, and the legal guardrails gap</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-14">2026-12-14</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNeUdkLUE2amJJNWZsVmRRSUh0RGN2TG5BWXFYZGROZi13S3Jsc28wZTlxVnhfenREZGlVY3VUMElLeVI0TmpDcDBWdDNnTkNmWnVtTG1LbnZnVU0wVnFtaGVPbktBeVVPelJlcGlwLXE3US1nYVJQWnEzcnNEWUtxT19KT1NCSFBnc3JVRUdJRmJKUzlrRUkydmRDaDBlckN6bmZRUnp2ZWFWLUZxamVhVg?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-violet-600 hover:underline underline-offset-2">AIセーフティチーム、高・重大能力リスクに向けたバイオセキュリティ対策を拡充</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">AI Safety Team Expands Biosecurity Safeguards for High- and Critical-Capability Risks</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE5UY2Z0VHRqOEwxYUg2VmZxbkZBX3B4SU1sU1RzeXFXS3lzRlBWbDNrVGNGeXhSZThWVWZ3aC1nWklfMUhuQkU0MEFTam14S0xSVmVrNU14R241TWROYjh2ODBYcjh4WW9MVTRvSVl0YV95c1ExOTRzemw4cWg?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-violet-600 hover:underline underline-offset-2">AIツールはBWC外交の負担を軽減できる</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">AI Tools Can Lighten the Load of BWC Diplomacy</p></div>
-</li></ul>
-  </div>
-</section><section id="c4" class="scroll-mt-6 rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 overflow-hidden">
-  <header class="bg-gradient-to-r from-amber-600 to-amber-500 px-6 py-4 flex items-start gap-3">
-    <span class="font-mono text-sm text-white/70 pt-1">04</span>
-    <h2 class="text-lg sm:text-xl font-bold text-white leading-snug flex-1">CBRN防護・対処能力（訓練・装備・調達・国際支援）</h2>
-    <span class="shrink-0 rounded-full bg-white/20 px-3 py-1 text-sm font-semibold text-white">9件</span>
-  </header>
-  <div class="px-6 py-5">
-    <h3 class="text-xs font-bold tracking-widest text-amber-600 mb-1">概要</h3>
-    <p class="text-slate-700 leading-relaxed">各国でCBRN（化学・生物・放射性物質・核）の防護装備の調達、偵察車両の配備、訓練演習が活発に報じられた。国際協力ではルーマニアのセルビア派遣や、国連テロ対策室（UNOCT）によるヨルダン支援が目立つ。港湾でのCBRN対処訓練も複数国で実施された。</p>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-amber-600 mb-1">主要な動向・ハイライト</h3>
-    <ul class="list-disc pl-5 space-y-1 text-sm text-slate-700"><li>多国間CBRN監視調達でCAMCOPTER S-100が選定された（12/16）。</li><li>兵器工場の爆発を受け、ルーマニアがCBRN専門家をセルビアに派遣し汚染リスクを評価している。</li><li>韓国の新型CBRN偵察車の配備完了と、カナダ軍向け防護服契約が報じられた。</li></ul>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-amber-600 mb-1">個別ニュース一覧（9件）</h3>
-    <ul class="divide-y divide-slate-100"><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY1REUWNyZU9zUkotMlRWZ0NkZlUtbmhselR4V3U3ZnZVUFZIelVzaGg0SzVEc2lWMGJtY1Jqc01QU0R2VC1UUlVGSlpLVE1FMGpIUlpJcG5FU2U4LVRIQVBaUlNmSmR6cmVERFVLR2hiSWI4SS1IVmZrZHZ6bndTQ1Fzb0w5QnhrSFlKSk5KaXBITnJ5a2R6eW0yTHhQelMtQ0ZZMElsYkVVNXVtUE15N2drMGZSQlNYdGJZdHkyLWdhQWM?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-amber-600 hover:underline underline-offset-2">CAMCOPTER S-100、多国間CBRN監視調達に選定</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">CAMCOPTER S-100 selected for multinational CBRN surveillance procurement effort</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-18">2026-12-18</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kOXJxTjZUU3A0XzNjTWJtZDUzWnd4ZHQ1ZEhOY3FlaVJPNjFQbjZTYk9rS01nejNzRTZDZWlpOUlXT0FTZUJYM2lsS2t3b2NIc1VhdVIybw?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-amber-600 hover:underline underline-offset-2">韓国、新型の装輪式CBRN偵察車両の配備を完了</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">S. Korea completes deployment of new wheeled CBRN reconnaissance vehicle</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZnJlRXUxM1RiS0M5cmZRR3h5NTV6LXBWLVdDRGxfcjJwTVIzY3BLSGNsTUtERFZJQ0otTFYwb3pYcjFNV29XN29hNzh6TnNmNEVVTV94WGFsOHI2X2xwaHQ0bVBJVWFYemFMeHBCc1RNMUJyU0VoRTBJXzZtTFM3WllQbWVDa0ZZd0tMUEdIOUpGZ2kwT1ZNXzdvNXRJQVJmaGY3UmJ3cVJhRW5sekRGMzZMNGM4Tm4zS1Vj?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-amber-600 hover:underline underline-offset-2">ルーマニアは、兵器工場の爆発を受けた汚染リスクの評価のため、CBRN専門家42人をセルビアに派遣する。</a><span class="ml-2 inline-block rounded bg-amber-50 px-2 py-0.5 text-xs text-amber-700 ring-1 ring-amber-200">12/18にルーマニア消防隊員26人がミッション継続との続報あり</span></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmxjWjhzRTNjMktHa080amZZZmFMQ0VnMWhVRkVKZ3loemp6bU50TmVDdnkzUnVoWGlwdGkyelBwMDhkSHFvRjlsdnRrRV9WMUcyMEtBZkNnS0ZURGVPLU5qdlpDRVk2MHZldkRISUNZcDBNRDZQRnFjbVJseVBWN1hNZ3JhVmQtUEU4Q25BNkc?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-amber-600 hover:underline underline-offset-2">ガーナ・テマ港、CBRN緊急事態への国家的備えを検証</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Tema Port tests national preparedness for CBRN emergencies</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNSU1wMkRfWUY3bklxN2plV2xsTzBfVFduemVXRFljQVJSZUowSUlOVEFkOEwtSWJNTTlLQTRzRnVSVEhPR2d2RXZDdE8xTVQ1Z0JqeTlBTXNtNy10eXlWZ1hoSUVmQnEzVkhtbm9OeFprSFpqNlc4WXVrU2dQMDNKczFlYmFrSFoyQXU0alhYWUc4bVR4MVNlbElkamhyNWVDb0JsemJOVkttaUhlVnFmVmR0V3c0djRtNXhLaDFkYw?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-amber-600 hover:underline underline-offset-2">Wuxly、カナダ軍向けCBRN防護服で400万ドルの契約を獲得</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Wuxly wins $4-million contract to make CBRN protective suits for the Canadian Armed Forces</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHJLZ09HVFljTjJ1bjhwRE42blBuZkwwVWRObEtzenY4clNpaEttdTZ4LWs0am9mWXpZY1lsaEEwcFd0dGpIS1NfQlY3WWM5UG1tSkgtUk8ta01DNUI4TnZtc1VWbE00clBCYkFMX2F4NEtKZEY2c0R0aFhTVFQ5Z05YN3RmbU9SaHRtMFpKbHJkYUZ0aFI4bFlUb3kxaDhpWXMyTS1nVDJ5TU9NeWQyMG4xemd6bUFpbzN3OThwZzdvLWthSG9ZY1FUMlB6REJ0d3Q0?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-amber-600 hover:underline underline-offset-2">UNOCT、ヨルダンのCBRNテロ・新興技術脅威への対処能力を強化</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">UNOCT Strengthens Jordan’s Capacities to Counter CBRN Terrorism and Emerging Technology Threats</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-18">2026-12-18</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQWtvTXBVSEVaUUdhcFJDMElhaGF3Z0tVSFFSNnFkSkE1SkRlN1BlYl9EcGkxNkxfTnM3YWwxa2pYRXM3bXZYWkZhbzBhcDE1TzlqWGRNWXNlWHpxQkc5WExQOEhGTmZSN0ZjT3F5TFpGQ0JZbTlpaElsdjJyVDRhRm5KaGtTTGw4dFppemdEVVRSSmdtTUR6VTRYdDZQcE1pNUV5TXd4d3hPY1JoaVV1NUh2ZWJ3cXZVaHNrcjl3eDBLVGRxY0pmUDJrZU9ibHZfa0FGbjZpQ2JUU1dhY0E?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-amber-600 hover:underline underline-offset-2">インド全国CBRN競技会の写真特集：SDRFチームが災害対応課題に挑む</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">IN PHOTOS: Inside India&#x27;s national CBRN competition as SDRF teams tackle disaster challenges - Mid-Day</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-19">2026-12-19</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1BckMxbEFYWHFoSnFna0ZwVHRWeVdCalk0X3pBZVNvUmlfZS1sRzdVT3BpZjVZOHdQaFc2akViaVZiMFVxMnZLX3hQN3gzUTc2U2NSZ0pQOXZXLUxfSURoZDcyRW1DUll4WDZCOVRQUQ?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-amber-600 hover:underline underline-offset-2">合同CBRNシンポジウム2027</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Joint CBRN Symposium 2027</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE53U1RTOWNRby1mUXVVT0Y1RFJfU0V4OHZFVjFPc0oyQVpyeUIwem1uWE50djQxQ0FRY0JiMVVydEdhbHJ3VGM0U1RUMVhna3MxTnFHb0E3NGFyTXJpM0NNUzdrVmc4NlRhU2N5Qk9ZM2VZdnVoVEc3TC0tcw?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-amber-600 hover:underline underline-offset-2">第31海兵遠征隊 CBRN訓練演習</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">31st MEU | CBRN training exercise [Image 9 of 9]</p></div>
-</li></ul>
-  </div>
-</section><section id="c5" class="scroll-mt-6 rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 overflow-hidden">
-  <header class="bg-gradient-to-r from-emerald-600 to-emerald-500 px-6 py-4 flex items-start gap-3">
-    <span class="font-mono text-sm text-white/70 pt-1">05</span>
-    <h2 class="text-lg sm:text-xl font-bold text-white leading-snug flex-1">農畜産・水産・国境検疫のバイオセキュリティ（家畜疫病・侵入生物）</h2>
-    <span class="shrink-0 rounded-full bg-white/20 px-3 py-1 text-sm font-semibold text-white">10件</span>
-  </header>
-  <div class="px-6 py-5">
-    <h3 class="text-xs font-bold tracking-widest text-emerald-600 mb-1">概要</h3>
-    <p class="text-slate-700 leading-relaxed">件数が最も多い領域で、豚・家禽の疫病対策、H5N1（高病原性鳥インフルエンザ）への警戒、輸入畜産物の検疫強化が中心である。養豚・養鶏の現場対策、政府による予算措置、国境・港湾での取り締まりに大別できる。生物兵器管理とは別系統の「防疫」の文脈である。</p>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-emerald-600 mb-1">主要な動向・ハイライト</h3>
-    <ul class="list-disc pl-5 space-y-1 text-sm text-slate-700"><li>NSW州が養鶏農家向けに275万豪ドルを投じる（12/16）。</li><li>H5N1への警戒が欧州・NZで強まっている。</li><li>フィリピン・イロイロ港で無書類の豚肉製品を押収対象にした（12/16）。</li><li>英国・EUのSPS協定をめぐる議論が出ている（12/16）。</li></ul>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-emerald-600 mb-1">個別ニュース一覧（10件）</h3>
-    <ul class="divide-y divide-slate-100"><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-18">2026-12-18</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWN3cTc2VExScmplTE1YX3B0a0pEQ3ZpZGEyc2NIS2s0azk0bDZFbDd0eGd5bFg5clY3dUl0YTgyMW9DMkRDaG9PSmtLakdzeUg1bG5nQlg0NXFDb2hLUGt5TWthQkNGV1FLQ0YzLXJ6eU1NQzRhOHhKbnREQUdjeHlkTHdCNURqZzNwMDJPaDVqczJCQkZLNkdjUzJQaTlmLS1vaHBfYw?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-emerald-600 hover:underline underline-offset-2">アイルランドの養豚場のバイオセキュリティ向上：基本の徹底（Teagasc）</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Improving biosecurity on Irish pig farms: Getting the basics right - Teagasc</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-17">2026-12-17</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQi1naEtocVR1N0gyc3l0LU5wUzU2N0Y4OEZMM05MQUFfZlJMNlV1LVU0TzJOWHdoQ2VRRHp4T2lCUk5wejhIbEVsNGtsckdMX1pPYnYtMjVsdzFQWno2TWRYbTkxcTlxbmQwUlNwRkRoMld5SFJoYWlKUlJyVmJRU1V4X3UydERVWnhNUHJESEJENi1tdVVSQzVHNWpkU3VaX2RrNC1WZklUTDg?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-emerald-600 hover:underline underline-offset-2">冬季の疾病動向が示す養豚バイオセキュリティの脆弱性</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Winter Disease Trends Highlight Ongoing Vulnerabilities in Swine Biosecurity</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcmZxTHBrREQ2QjFncml5VG15NzYyOEVWdTRNN0o1NGE1MGxXbTRTZGhJT2Y3dk01NkJuazBCbkx6b2FQY2lHWk1DUTdRZDlsdFY3cDBzNkpCYmFLM251NnhZYXpwc0dFR0ZEZmUxQnZIeHhKeEQ0YXlJVWFFN0ZJTXVLaVllTTlrMEF5eWVfcG9TSE54cjlGYnN6T1kyRjFCYnpRWWlRU3NmUUQ2ZkRlSm53S0Y0dEtNbmpsMXpFcXMtb19wYVdMN0s0enlieUNrLVRocVdsN2pwcHZPVVRpeA?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-emerald-600 hover:underline underline-offset-2">NSW州政府、養鶏業者を守るバイオセキュリティ強化に275万豪ドル</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">State Government of New South Wales - $2.75 Million Biosecurity Boost Protects NSW Poultry Producers</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOM09wUDFNM0RMSnR6ZjFxNmdHX25tZ1Q3VERxeTNxRTNWU05FMFBLeGNnNmQ2b25iWVFPQ1k3WjgtRGx2TTZTZnBSakJjZUVVY21xNkM3ZlBhcjdFdU9xZ2FVZmVjYTdKck9oNWNQR2wzVXZ2dWRfVk1nNkFLcThVeHlQUThFZlBwR285a2ln?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-emerald-600 hover:underline underline-offset-2">Mainland Poultry、H5N1の脅威を前にバイオセキュリティ支出を拡大</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Mainland Poultry ramps up biosecurity spend as H5N1 looms</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdDZ2RWlhcmZ3VE1Ub1BpdGdUc21hUlIzcTVQV3lFbER5emdod2NEQkRnaWFSNWxMZUMwMUpybEFISjhtYlNTaV9DMmRHYVhFRFFjMGJ1ZGpYVHlCRVlGYXV6anRRTnoyQ1hncWUwVlQ3b2ItQU5hUm91Z0p3Z3c2TFlnT2d3TTBTS05CZnVEV3ZTQWJiYld2X2xHN0x3UVhzaUxEaXN5VDhzYVBMWTlzaTlBV0t6d08yMFBzRUlPdzB6SEJqSzVrOHdwUEFxME1GeVhN?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-emerald-600 hover:underline underline-offset-2">鳥インフルエンザ発生を受け、バイオセキュリティの必要性を強調（キルケニー）</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Need for biosecurity stressed in wake of Avian flu outbreak - Kilkenny farming</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNS0xoNnVKYU9ZUEY3SE94R0hENVB4S2pLaW82d1lCOXN2cHRFTHhfWDdqMU5TTzE4ZGV1YnM5eXV0MjNiNkIyRVUtNDFmMDdEOTlQMmFZVEV5VG96V0cteDJ5N1I1Rm9NTFRTWFlmWkZES0FMeGU1c0xHYVZyVWx3UGNPUktCbVZzSEtYdkhsWTdZMkY2R1ZFUjNGZzZMNTVxd1NIeEJqV0ViYXhG?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-emerald-600 hover:underline underline-offset-2">厳格なバイオセキュリティ検査：無書類の豚肉製品はイロイロ港で押収対象に</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">STRICT BIOSECURITY CHECKS: Undocumented pork products face seizure at Iloilo ports</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-17">2026-12-17</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVFRMERmQThRWUg2eUJsaWFPOVdUdVFWSU1HbE9LSVdkSmg5SkJSTUdXSzdFeUwtWjYxallTc00wZ2NKenVpZ3AyVlhvQ3ZjbGt0TUZYdm16Y3RwOTVJN0RBUGp6dlhXUEFMZVMyN1FYcEJXUG40czloa0V4RWhfbzQ1SlJrc2h1QjhOZlJuNElRUzFH?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-emerald-600 hover:underline underline-offset-2">キイロクラムの脅威を受け、ロトルア湖沼群がバイオセキュリティ予算を増額</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Gold Clam Threat Prompts Rotorua Lakes Biosecurity Spending Boost</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlR3LVJocmg3ZEpnTkJ2U2h2eWJsN1hrc3pUVU1meFpSLVJ2Vm1IeFVVUkRoNGtCa3Jmc2hnRmU0UEw5SU1wdnN5NnlFLW11UzVpZFZTbWdnVlF2TXZWOV9GZ21CTkxxRTZNM2FiSlFyMjZWQkFreDhzZjh5bV84ZjRUY3F5ejY4N0p1MlZmamZkRVhXcEQ4SUR4eWFaRlpKVmZBdzJCVXNjTzdBRS0w?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-emerald-600 hover:underline underline-offset-2">南アフリカの牛肉輸出拡大はバイオセキュリティ格差の解消次第</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">SA’s beef export ambitions hinge on closing biosecurity gap</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQU0NwWGFLRXZkeG52LVF3XzhXR182SEtxSjBsTEVYSGVQY2FmcDR3b1l4cEZsU3REX0Vmc2VHOXhiMDA5dEwycHZFd1MzZng2TlpPdVliRDNsc0dJZW10TFpxc0RfakluendyZ1V6YjVoT1J4OW1sYU5BWU42SmRsVXpQVk55UUUwLTQ1MXRzVW5YMlU?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-emerald-600 hover:underline underline-offset-2">エルニーニョ下でもバイオセキュリティを疎かにしないよう農家に呼びかけ</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Farmers urged not to compromise biosecurity amid El Niño</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxQeU00cW5nNHM1R29wTG1kYXhtUWs4NVpSbzYxMEs0dkZCcGFXT1ZsbENWeUVJYmM0S0ljcTNMa0NkT3p0MkRzeGhMUnpfTUxhQmRMY0FoeVlETmRVUlhLcnYyZUNmMV9aQk5TV2pGaDF0WGMyRlhxSUdGY3Q4bFJfV0trT2ZZcGJuMGtVNTZ1RnZjNERtaGtjR2Fkajg4Q0pfY3JubXYybFBOeHprdHZJcW5OSHdwSTROTVpFaGxYSWpSbVRfbEtaSkJBNXZkdnh3c3RseDVtd2pJOC01Sm15YjFZeGt0YjN3MXdXclNwT0xBbGxU?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-emerald-600 hover:underline underline-offset-2">今日の貿易：バーナム氏、変化する欧州に「現実的」／バイオセキュリティ担当相がSPS協定の疑問に回答</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">The Day in Trade: Burnham ‘pragmatic’ about ‘changing’ Europe as biosecurity minister addresses questions about SPS deal</p></div>
-</li></ul>
-  </div>
-</section><section id="c6" class="scroll-mt-6 rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 overflow-hidden">
-  <header class="bg-gradient-to-r from-sky-600 to-sky-500 px-6 py-4 flex items-start gap-3">
-    <span class="font-mono text-sm text-white/70 pt-1">06</span>
-    <h2 class="text-lg sm:text-xl font-bold text-white leading-snug flex-1">ペプチド合成・デュアルユース技術（輸出管理関連）</h2>
-    <span class="shrink-0 rounded-full bg-white/20 px-3 py-1 text-sm font-semibold text-white">4件</span>
-  </header>
-  <div class="px-6 py-5">
-    <h3 class="text-xs font-bold tracking-widest text-sky-600 mb-1">概要</h3>
-    <p class="text-slate-700 leading-relaxed">ペプチド合成関連の市場・技術動向と、デュアルユース技術の白書発刊が報じられた。件数は少ないが、輸出管理（該非判定）やオーストラリア・グループ規制の観点で追跡価値が高い領域である。合成生物学の研究成果の顕彰も同系統として含めた。</p>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-sky-600 mb-1">主要な動向・ハイライト</h3>
-    <ul class="list-disc pl-5 space-y-1 text-sm text-slate-700"><li>ペプチド合成用樹脂の世界市場レポートが発表された（12/17）。</li><li>ペプチド合成の効率化に関する研究が報じられた（12/15）。</li><li>『デュアルユース技術の現状・今後の展開シナリオ白書2027』が発刊された（12/14）。</li></ul>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-sky-600 mb-1">個別ニュース一覧（4件）</h3>
-    <ul class="divide-y divide-slate-100"><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-17">2026-12-17</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6YXNOTGhaNDZ4QTdPV2xrWDBndXAwdXlLSFlXaWF6VmtvZ0pkeXp1SjVKa0t5RXNpMFo4NEwtaWFSVjdvY1hN?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-sky-600 hover:underline underline-offset-2">ペプチド合成用樹脂の世界市場(2026年~2032年)、市場規模(100-200メッシュ、200-400メッシュ)・分析レポートを発表</a></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxPbnpxSVdaM3hYUTVqQjh0RE02Q015SzY2eFdMekM0ZGhuSURqVEVVczVXUUNvbi13SWRQOGdIMzRUQ0pRemYwem1tVWVMTVQwRUhOVF9oRV95TE8zNVV6VnRldDVHYkYxQkJwNEtPbjhMeUxpVHZFNTRCajVUWWdibFJ4aWRrTW54X2Nmd2Q4NmJCVmI4am9tYWZicVNYSXNkQkl6aE1VNllXU3had3huUGljaS1PYmVUY04zcTFDMURGdDdlVlI2VTdQTQ?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-sky-600 hover:underline underline-offset-2">自然界の戦略に立ち返るペプチド合成、生産を効率化</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Switching back to nature’s strategy for peptide synthesis streamlines production</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-14">2026-12-14</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5BZzBIU0pLMXczMDVBdEgtNXNpbENkbktWUUptRWcyMGFKZW5XaUVydm44eWtaOUFVUnNYNEtkNmxHYjhKdlhJOWRYWTRuVlNQZmFKX1o1LV9nb1BFQmNQZ2h3dTdObDZ6cXRZ?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-sky-600 hover:underline underline-offset-2">『デュアルユース技術の現状・今後の展開シナリオ白書2027』 発刊のお知らせ</a></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-18">2026-12-18</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPZzJKaTBWZzQteGhZT2pxMzNraWpmcEFoZjg2a2VUWldWT1RVR3dkWVV1bzhJVjFpTkpQS1R1aFNWTjVmT2JaRW1id2JfQzNjMGJEYnBRTlplVzVyX3plMVBqSWwyTDFneUFoOWJuc1ZjNjFDYVlKZGZQSTJ0dC10WkFsbkdGYUkwTVJWMURWS25yWGw5Y3c?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-sky-600 hover:underline underline-offset-2">KAIST教授、第1回アジア合成生物学功労賞を受賞</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">KAIST Professor Wins First Asia Synthetic Biology Achievement Award</p></div>
-</li></ul>
-  </div>
-</section><section id="c7" class="scroll-mt-6 rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 overflow-hidden">
-  <header class="bg-gradient-to-r from-slate-600 to-slate-500 px-6 py-4 flex items-start gap-3">
-    <span class="font-mono text-sm text-white/70 pt-1">07</span>
-    <h2 class="text-lg sm:text-xl font-bold text-white leading-snug flex-1">政策・産業・研究施設ガバナンス（法規制、産業影響、バイオセーフティ）</h2>
-    <span class="shrink-0 rounded-full bg-white/20 px-3 py-1 text-sm font-semibold text-white">6件</span>
-  </header>
-  <div class="px-6 py-5">
-    <h3 class="text-xs font-bold tracking-widest text-slate-600 mb-1">概要</h3>
-    <p class="text-slate-700 leading-relaxed">各国の国家レベルのバイオセキュリティ施策、産業界への波及、研究施設の規制やリスク研究が含まれる。米国のバイオセキュリティ法が製薬のサプライチェーンに影響を与えている点、英国の検知技術の契約、都市レベルの研究施設規制案などが挙がった。ミラーバクテリアなど新興リスクへの警鐘も含む。</p>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-slate-600 mb-1">主要な動向・ハイライト</h3>
-    <ul class="list-disc pl-5 space-y-1 text-sm text-slate-700"><li>米国のバイオセキュリティ法が大手製薬のサプライチェーン変更を促している（12/14）。</li><li>Kromekが英国バイオセキュリティ契約300万ポンドを受注した（12/16）。</li><li>ミラーバクテリアが前例のない脅威になり得るとの科学者の警告が出た（12/15）。</li></ul>
-    <h3 class="mt-5 text-xs font-bold tracking-widest text-slate-600 mb-1">個別ニュース一覧（6件）</h3>
-    <ul class="divide-y divide-slate-100"><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-14">2026-12-14</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPRm9TT3lEdE5fVEZJZENnOXJTOVdHekxTMUlXbkg2NHUxN2dJNm5fTjNrUjU3RjBjTEdKSUFBMmlrODlITTVrRDRQWERjNW1Ua1p2WkVaVUZHUG9lbUtraUt5OHU3R0MtQkZxMjJXRjl2Q2pYQ2xEX0lsaVlvekV1blE1dDZWelFueHc?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-slate-600 hover:underline underline-offset-2">米国のバイオセキュリティ法が大手製薬のサプライチェーン変更を促進、アストラゼネカの求人は中国調達リスク管理の追加を示唆</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">U.S. Biosecurity Act Drives Big Pharma Supply-Chain Changes, AstraZeneca Hiring Post Adds China Sourcing Risk Management</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-16">2026-12-16</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9vcEdFTDl1YS0xdklLMzk1WFl0SXBIY1lzX0NTZEo1VnhZbU1FaEFOdWlKX1pJendUTkdsR0swZ0J6X1J2UkxDMENXRE1EVHgwVFZKejE0Vl9YcEFlOTBKYnQtNF9hRXl6Zzd5Qg?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-slate-600 hover:underline underline-offset-2">Kromek、英国バイオセキュリティ契約300万ポンドを受注</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Kromek receives £3m UK biosecurity contract</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-18">2026-12-18</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUlpKbDhKcUJOUk5QUnFwRGFOZ2JZeVFZTDk1NElyN3NXeEt5TjFlc3k0MG5rSkJrWmtlUmJBYTlzNDdyMzZncm00Y082REJ0bThFVkpibGd6Y1NqUXEwaHhEekZBaEc4dWZGNUdoWTk1NzFUN2FVT2xlVVg4ZzBlX3JlTVg3TWdYN3VvWjRsMk1kU2tZenp2WGMtalQxRndXVEpVSl9oUE52YjdnWVlfRG1reUZpQWZWdzNKeFNDVHc0S3NKYy1aOTVWYWhodTc2RWpyY09hMVcwVlJMaUI0aVFJQ2VMUUY1aUVNZ2pPcjBUOVB0MUE?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-slate-600 hover:underline underline-offset-2">パサデナ市計画委員会、大規模R&amp;D施設の新許可ステップ、バイオセーフティ上限、5エーカー規則を提案</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Pasadena Planners Propose New Permit Step for Large Research and Development Buildings, a Biosafety Limit and a Five-Acre Rule</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-18">2026-12-18</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNNk9xR3I2MUNfQThtUWtxeXZpdHFZT1ZtSVJDMWdBUWtSbWxIOU9NVFk3UjVYZDBMaWpfZUFIN2lySVB2VEliMW9qLS1lelZ3c2RPUk1SRlRXNWJoYWNkc1d0QWhOQ0pKejVEUHBPT0pTNG13UXVickM5em4zSXZWNFAxc2N2WTZNb2Zwdm5DcTZYdWhSa2NEUm00TlpBRG5fbFljVQ?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-slate-600 hover:underline underline-offset-2">英国港湾衛生当局、英国のバイオセキュリティへの脅威を警告</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Port Health Authority warns of threats to UK biosecurity</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2lWemJuTkpMRXNhcVc5RHpaZHFuSGFXM1ZmN2F0cmR5YUpSLU9aYTdnOVluMEdEQ0J6Zzl2b0QyZWxlcjZ4aGw4dlVCSXJoTUMycGJnN0tBMkk4SUxYUzZEeHR1ZVEwaFNMZG1wNXNPVGFYZXpHRzRndkJyX3dCQ1pFVEU0ZkM1cFhz?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-slate-600 hover:underline underline-offset-2">研究チーム、法医学・バイオセキュリティ研究で188万ドルの助成を獲得</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Researchers Win $1.88M for Forensics, Biosecurity Research</p></div>
-</li><li class="py-3 flex gap-3">
-  <time class="shrink-0 w-24 pt-0.5 text-xs font-mono text-slate-500" datetime="2026-12-15">2026-12-15</time>
-  <div class="min-w-0"><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUjdiNF92czlHMVFRMmlRUnlYVUlQeDFLWnJSa0pnb0ZBcUhFb1NSNFFQUmlxcWxLcWtGZWs3TnpsS19OMWhhakpMMGNjT3BJdlIyWVZIOHd6bE9LRkVtVl9Eay1nbEluT0J3cENXYzdYaWNxMmY2VkoyVzVVSDZWbUVaZ29ScTFVdF83SWFrc01sYm9ycmgxMVpTWE1YeW5vUHBySk5MLThuWDVZTnZHNmdlT25Bb25udmdmUXBYTnBURDN1amJSQ2xyUl9CM0NXbjMxcA?oc=5" target="_blank" rel="noopener noreferrer" class="font-medium text-slate-800 hover:text-slate-600 hover:underline underline-offset-2">科学者ら、「異星的」なミラーバクテリアが地球上の生命に前例のない脅威をもたらし得ると警告</a><p class="mt-1 text-xs italic text-slate-400 leading-snug">Scientists warn that ‘alien-like’ mirror bacteria could pose an unprecedented threat to life on Earth</p></div>
-</li></ul>
-  </div>
-</section>
-
-  <section class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
-    <h2 class="text-base font-bold text-slate-900 mb-3">注意事項（注記）</h2>
-    <ol class="list-decimal pl-5 space-y-2 text-xs sm:text-sm leading-relaxed text-slate-600">
-      <li>本レポートは Google News RSS から自動収集した見出し情報（対象期間 2026-12-14〜2026-12-20、全79件）をもとに、AIがテーマ別に分類・要約したものです。</li><li>各クラスタは内容の異なるニュースを最大10件に絞って掲載しており、掲載は計53件です。同趣旨の記事、組織紹介記事、主題外の記事（TDP-43研究、インド・米国貿易協定とGM作物など）は統合または除外しています。</li><li>概要・ハイライトは見出しとクラスタ全体の傾向に基づく要約であり、記事本文の内容を個別に検証したものではありません。重要な判断の前には必ず原典をご確認ください。</li><li>英語見出しは機械的に日本語訳しており、原文を併記しています。訳語・ニュアンスは原文を優先してください。</li><li>リンクはGoogle Newsの中継URLです。リンク切れや、配信元で有料・会員限定となる場合があります。</li><li>各国声明・論評記事（特にイスラエル関連の分析記事など）は発信者の立場を反映したものであり、本レポートがその主張を支持・確認するものではありません。</li><li>輸出管理（該非判定）・法令解釈に関する事項は、METI、CISTEC、各条約・法令の一次情報で確認してください。本レポートは法的助言ではありません。</li>
-    </ol>
+  <!-- Cluster 1 -->
+  <section id="c1" class="mt-8">
+    <div class="flex items-baseline justify-between border-b-2 border-indigo-600 pb-2">
+      <h2 class="text-2xl font-bold text-slate-900">1. AIモデルと生物リスク</h2>
+      <span class="text-sm font-semibold text-indigo-700">3件</span>
+    </div>
+    <div class="mt-4 bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
+      <p class="leading-relaxed text-slate-700">期間中は、フロンティアAIモデルが生物・化学兵器の開発を支援しうるかという懸念が報じられました。Anthropicの「Claude Opus 5.6」に関する報道が中心で、生物兵器リスクの警告を伴う公開、安全策がない場合のリスクへの言及、学習データの扱いをめぐる批判が挙がっています。AIと生物安保の関係が政策議論の対象として広がりつつあることがうかがえます。</p>
+      <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">主要な動向：</span>生物リスクの評価を伴うモデル公開が注目を集めました。一方で、研究者による学習データ削除の主張など、評価の妥当性をめぐる議論も生じています。</p>
+      <h4 class="font-semibold text-slate-900 mt-5 mb-2">個別ニュース（3件）</h4>
+      <ul class="space-y-3 text-sm">
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-26</span><br>
+          <a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSDI3aF95WkFRUUs3TTVITHh2QjFSOUdURFQtVU40TEhBS0JTcVRicTJoZWFSSXNzd3RseVVVV3AtMWRCZllkOFVVNjZOWWk1NU1MZTNzc2JweWhCakc3TEdPNnlWZHNZMFBPdDZMT1V1VThkcV94YnlEMWNoXzF4NVdxT3ZYOGY0WDRCaFNMTW5JclYtMFgzNGcydktOd0ZmZ0RrSjFoTW9SRTRjNXpPWkw2clhQWFlxX0NfU2NTS1ppMWc3bTB5akNJWjBPZWFfT1JybXNXTXVPZXpoMmkzSjBucFEzRWFLMkVrbtIB8gFBVV95cUxPbzJXOGx6QXhVOVJCalQyX0w5QTJGb0J2OUladFJOZFl4WlZUc3U1dU4ydU14WUZ2eU14bnlOQXk3X3Rlblo5ckVLNUt6TkE5dFlxWkRMemxkWW01Tko0QWREbGMxX1doTVVFUHNOS05TOXpSUTN2N2dKb1l4WVR1T2FsLU1qVFBaU0czVm5URTNZVEZUWl9Ga3B5ZWF5NklhNV82eWNJbENRWm5XTUt3aFhUVERwUHV0THdvb3RCRmV3T211Tkc2alp1blJJMDE1Ym0yd2JCOUlYLUxfTFRiV1lEbmJYZUJTQjBlZmpsdEFTdw?oc=5" target="_blank" class="text-indigo-700 hover:underline">Anthropicの Claude Opus が、生物安全性の懸念を理由に科学的学習データを黙って削除したとの疑い（スタンフォード大学の研究者が警告）</a>
+          <p class="text-xs text-slate-500 mt-1">研究者による主張であり、事実関係は未確認です。</p>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-23</span><br>
+          <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjF4bGdGX2toeWpWRzRVVENhLVYxTVlTRjl2S2Y0dTZJZlpGSFNOV2NEWmFENUIyT2czaGpqSU9WNWhMUXprTUFBNUczZ1ZsaHphcVVwd2hIeFE0TXpYelJKclRPQmpFRWlyd1M1aXBQQmNPVHhkQ1ZKNlZxNUt4SWNmY1FMSE9PN0g4SjNDWEc?oc=5" target="_blank" class="text-indigo-700 hover:underline">Anthropic、生物兵器リスクの警告がある中で Claude Opus 5.6 を公開（Protos）</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE4xLVNMbHVWVUFZZFRXZ1ZpTU1iNl9aOTdRaHMwN25kblRkZEZRWkJDMWNnTS1YcXc4ODZPTGF1SmZWWFB0S2JmWHcxSDA3bzNMbUJ2UnhsdU9XSGlNVk9aTDhCRk9BRU9hSUtJYTFMUTM2c0J0Tl8ya1lR?oc=5" target="_blank" class="text-indigo-700 hover:underline">Anthropicは、安全策がなければ Claude Opus 5.6 が新たな化学・生物兵器の開発を支援しうると述べている</a>
+        </li>
+      </ul>
+    </div>
   </section>
-</main>
 
-<footer class="max-w-5xl mx-auto px-5 pb-10 text-center text-xs text-slate-400">バイオセキュリティニュース　週刊レポート ／ 2026年12月14日〜12月20日</footer>
+  <!-- Cluster 2 -->
+  <section id="c2" class="mt-10">
+    <div class="flex items-baseline justify-between border-b-2 border-indigo-600 pb-2">
+      <h2 class="text-2xl font-bold text-slate-900">2. 国際政策・条約・外交</h2>
+      <span class="text-sm font-semibold text-indigo-700">10件</span>
+    </div>
+    <div class="mt-4 bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
+      <p class="leading-relaxed text-slate-700">生物安保をめぐる政府間の協力と制度整備が進んだ週でした。米英の防衛・生物安保での協力強化、中国の感染症予防に関する生物安全法の成立、WHOによるデュアルユース研究の将来像に関する報告などが挙がっています。生物兵器禁止条約（BWC）と新興技術の関係を論じる分析も出ています。</p>
+      <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">主要な動向：</span>米英協力と中国の国内法整備が並行して報じられ、国際的な枠組みの議論が活発化しています。ロビー活動の拡大や新たな研究プログラムの立ち上げなど、政策形成の主体も増えつつあります。</p>
+      <h4 class="font-semibold text-slate-900 mt-5 mb-2">個別ニュース（10件）</h4>
+      <ul class="space-y-3 text-sm">
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-27</span><br>
+          <a href="https://news.google.com/rss/articles/CBMiR0FVX3lxTE52VDltc0VBaDZWNjUyUlYxQWJkamRCSWFmYU9GZGtNazY1MjloS1VNQjJrOXVzaEc0NnZYUXBRSUJMUkNIaTlJ?oc=5" target="_blank" class="text-indigo-700 hover:underline">デュアルユース技術の白書2027を発刊</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-24</span><br>
+          <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0o1R1RVYU9qQ1J6cjdBUGEtS1VRQUFYMjJtYjI0bVgzMkQ2ZEFLLW9XTDYya0ZqTzRWNVVFQ19HS1Mxc0h1c18ybjZzMGM3bmpsX2FwbWNJUUgzWlU2dGZETEUxbDhncjJESG5pa183SU9RakRnV0dkTXZOVHQtaGpXT3JuT1U1UURvQWM0bGg2bDVuNXNkYldBYTdDdzVKdFU4MktB?oc=5" target="_blank" class="text-indigo-700 hover:underline">米国と英国が防衛および生物安保での協力強化を目指す</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-24</span><br>
+          <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPTEdmc1I0NWxGeWNSZkdtbmhYUmFuX1poODZWNnFrYV9TLUstLUQ3QWN2bUhrX0xlSjFnbHJNeWtKRUlzRFRmU2FWZmtOckVPdXdrZDdvR3ZLTEkzT3dJT0ZHV3FacmtkUjU1X2NodVpFa0hwS2k4X2RvUlFMYm12dkRTRjRnZw?oc=5" target="_blank" class="text-indigo-700 hover:underline">国務省が生物安保と米英防衛関係を前進させる</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-24</span><br>
+          <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQOG5lZ2N5Mk50RnA3bXc3OEY3czh6QlhhSGpLVkRGUFZQX1dMZTVQbFRVWWkyMWhLMDkzYzJMbHRTQmRtRzIzUUZyUzUzR3FhY0psY3ZFZHlBQnlkY2dadGpSMC03WEhMVWU2NWxQc19KNkNJcXBzRDdmU3RLTkRKUjRRT1Y5MXFoREppcDZ5M3Jsd2xhTTdMZF9MX1ZMdFk?oc=5" target="_blank" class="text-indigo-700 hover:underline">中国が感染症予防のための生物安全法を可決</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-24</span><br>
+          <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOQllLZzVFR1dMQk9tVWNoaU8wb3dGN05QdGJJT2NFLVFJd0pwSmtoNzV1ZXNUU19DM1ZrR0NyU0hObGJPLVIxV25NU0ZuVlpVdW9ZOThEbFdIalU5MVFEcFVfYURPNWZGWE96bkI5RzB3SXpUcENtczNUZ2xCWGpJTEpfYVR1Ymd6Q0Nja051MExNVDFYVW9uRnNvNXdDSHBPLWJyVktMalF6c3h6a1E?oc=5" target="_blank" class="text-indigo-700 hover:underline">生物兵器禁止条約と新興技術の課題（MP-IDSA）</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjZid3NUa3dfckM2anVpZHRpdjZ2bWRNck5jUDhOVFVMekNNdFJnNmhxRng5b3NLQW83TU14aHJYZ0Yxd0xKdV9oN3NjRVhoZHdyYUd4Z2ZrX2RZeV9lRGp5N0oyaXBmYjFiTmFHZThzNkJ0NGdvV04zUmgxaEUzZ05iaTk5Rm9ySWU3UlpReUx0Y3lYMTUzTU1YeXMtbi1JemhtWFQ1RFdWRXFsaEJodnhR?oc=5" target="_blank" class="text-indigo-700 hover:underline">WHOの報告書がデュアルユース研究と生物安保の将来像を検討</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBJNnVHYjhNZ2w4UkwtaTE2Z29oM08xOUJ1alZRa0w1N2J2VWl6ejdERDBXenE4WVRNemRKLTRQanBLcWs0U3cyR3dxZ2pRWlEwY2lPdnExeWlpWGFURFFrTV9uM0lEbnlkbjRSaXo0NVJtSDM1VXhHenlKQzVxUQ?oc=5" target="_blank" class="text-indigo-700 hover:underline">米国の生物安保イニシアチブがバイオ政策でロビイストを起用</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPNlVzZXlzX1VDVlJ6NlozVWdiR3hPMlV2RjNZQ2p0SHVWVGRmSTdvc2hOVlRDZFRwdUdPNHEwX25OSUlMNTlkNzRtUGlUbEhrcGJhVDF4RHZpTVRFWFVLYWtMNUQ1MVpqRzBDa1dXTDZiUFlMZHpXQS1Ebk00YjhiaC12VmxzUQ?oc=5" target="_blank" class="text-indigo-700 hover:underline">FAIが生物工学・生物安保プログラムを開始</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3RHczQwRW9QLWZoMDlzWi1iVFpTWjJZRnFHZFo0ZFRsVVlFVV85NGtRak5xa1Voa3dLWGxoV2Z2UWE3enNmRHRDVm14R2NQUVBOLUx1R0s0T2swaWdEeEpyd3E1bmJScXZYVHRVbzVhLWVFY0NwM256dVdsUUszUU5YMFdNU21GcGZfN2prOThtUFRkV01BZDVNSHFSLWsxMUtPQTV1S0o3dw?oc=5" target="_blank" class="text-indigo-700 hover:underline">生物安保の脅威には的を絞った解決策が必要（意見記事）</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-21</span><br>
+          <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQdkZUT09MdnZfeU5nOHJvV0pOZ3N5WjRrTnlsb3RkWXFqM1gtS1l6dHhEdEdqeXN3TFlEeFFxVHlHYnl0c1ZSS0ZDbHNBMzlPUnZabEF0QjRJN1JXMEpPWW55RmFrTVVTczBEQU9DZXZtcW81bk43UDZKSXkyRWh2UXhSdjh2R3RSWklldWVWeEFwTWhWS2t2WnZFZw?oc=5" target="_blank" class="text-indigo-700 hover:underline">生物安保とイノベーションの両立（Balancing Biosecurity and Innovation）</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Cluster 3 -->
+  <section id="c3" class="mt-10">
+    <div class="flex items-baseline justify-between border-b-2 border-indigo-600 pb-2">
+      <h2 class="text-2xl font-bold text-slate-900">3. 生物兵器・CBRN脅威と軍事</h2>
+      <span class="text-sm font-semibold text-indigo-700">3件</span>
+    </div>
+    <div class="mt-4 bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
+      <p class="leading-relaxed text-slate-700">生物兵器の脅威を国家レベルで扱う報道が目立ちました。ロシアや北朝鮮の生物兵器計画をめぐる分析、軍によるCBRN（化学・生物・放射線・核）対応の演習、CBRN脅威を一般向けに解説する特集などがあります。新たな軍拡競争への懸念も含まれています。</p>
+      <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">主要な動向：</span>軍事・国家レベルの脅威認識と、市民の身近にある危険を扱う解説の両方が出ています。</p>
+      <h4 class="font-semibold text-slate-900 mt-5 mb-2">個別ニュース（3件）</h4>
+      <ul class="space-y-3 text-sm">
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-24</span><br>
+          <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5vM3lnSWNRYklBY1JpcUpvMkk0c2NVSnZUMm5NNGNDZU1SZUVVWVZvbVhZMHV5N0tkbEZHNVNHbEdJVEI3SmZVcXZOOGtfMWpfU3BJWUozTUZheC1lRURaU2R6QU9sQjVMZ1FpVkpYQQ?oc=5" target="_blank" class="text-indigo-700 hover:underline">イタリア軍（I MIG）がCBRN 2026を実施</a>
+          <p class="text-xs text-slate-500 mt-1">演習の画像シリーズ（4枚中の一つ）。</p>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-23</span><br>
+          <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSWxfdlc3NDFjc3BNWU1xUGZSNGNocGh6OFhHNmFmdHVPVmFUazdKWHJ4RWNuMDVrTHAwaFJXN183Ung0WVR0N0JIN05iT01JclpkOThLT21lczJxWEExY2p2YlJnSU1mU0JoYk5iNUJRc1o3dWhiNHZjcnlPTGxnSkdvaTJpSlJ1b3dnN2g2dmlvbHRaT0tCc3FDUnI1QnlEN0tOY3FINWlodmZBcngyallTX3h6X1JkQTdOb0VLQ2FmYWpTVWlyazhxaHdsdjVfNWNfOEhKTQ?oc=5" target="_blank" class="text-indigo-700 hover:underline">生物兵器の秘密の世界：ロシア、北朝鮮、新たな軍拡競争の脅威</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zcXhhb1dHRHZZRTZFWlNxVGQxX2QtSEU5Ym1xSEp3cmhqYVBxMVlaMnJNaTF2YWxPMDdpNXBpMlZIUktsM1ptOHk4M29SLTdHc29UX1dlNVUyTFVKV2c?oc=5" target="_blank" class="text-indigo-700 hover:underline">特集3 徹底解説 CBRN 身近にある危険</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Cluster 4 -->
+  <section id="c4" class="mt-10">
+    <div class="flex items-baseline justify-between border-b-2 border-indigo-600 pb-2">
+      <h2 class="text-2xl font-bold text-slate-900">4. 合成生物学・研究施設・バイオ企業</h2>
+      <span class="text-sm font-semibold text-indigo-700">5件</span>
+    </div>
+    <div class="mt-4 bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
+      <p class="leading-relaxed text-slate-700">合成生物学と高度な研究施設に関する動きがありました。合成核酸技術の安全性をめぐる論説、イタリア初の最高レベル（BSL-4相当）の研究施設の計画、合成生物学の先駆者の訃報などが含まれます。診断分野での規制当局の認可といった産業面のニュースも見られました。</p>
+      <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">主要な動向：</span>合成核酸（DNA合成）のスクリーニングや規制をめぐる議論が、研究インフラの拡大と並行して進んでいます。</p>
+      <h4 class="font-semibold text-slate-900 mt-5 mb-2">個別ニュース（5件）</h4>
+      <ul class="space-y-3 text-sm">
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-24</span><br>
+          <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPS005aXlMRjJpLWlfbWFqbEM0bUZWVlZGdU9HVmw0X0hQQTBKQmNBdE1mek1IbkV5M3ZZT3VOTFB5THgxZWRHTkdiRU1NczJSVVZWZkViRHV2RFVpVTlFYnk2WWhZeThEa1FHOWxRY1NWVHVOZEtnS2FOaFEtS05hZVBhblRNR0hmeVFiRXZ0OVh2azdfeHVXSmxvV0twUEZGRFR4cndMckJ6aEV5MngtYWJtTXc?oc=5" target="_blank" class="text-indigo-700 hover:underline">合成生物学の先駆者でJCVIサンディエゴ校長のJohn Glass氏が71歳で死去</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-23</span><br>
+          <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPWGQyaWd4NkMwVGdCODFKSlVmSzlLTHN6bko1eTVGM0ZSYm5nc3VPZkNocnMwMExHM3RFVXBfQ0Y5X2J2eklyWlo0X2lEQTZYUk84UXc3Ujh1Sk01Rng4WTB6RndLNmVvakctc19vazJOZlhpU2pRRUdOSlYtc09WQS1SeU1sNGxuci0zZDJwQ2VOUEZpYURhYkw0UElDd1p2TjlzdjY2WlVjZHE4X2N3?oc=5" target="_blank" class="text-indigo-700 hover:underline">イタリア初の最高レベル生物安全性研究施設（BSL-4相当）、何を研究するか</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWW5GR180WUkyY3pHWU4tZHo2NlRUYzRRRGI0X25pLUxhTkVubk93T0t3WXZfWHEyREF6Y3JCQzBLX09Fb0FFNzN6T2VTc1I0NmxTbk1lSWFHT2paTDI2eWJFX3g2OTVfRjFRU2s0WVZXdmJBN1ZKSmZoZ2tYeDN2VGsxcU1SSmFnYlg5c0c1SUZlTHhWd29aSmRNSGVVbnZnT2l5WHdnVlhLcmlkc1BiUU1uUjQ3alZJOHd1eTdlXzEyMVJMcXBWUWdsaTJ2eHdyYVpVWHZGOXJlX3BjamU3UnRYSUh0dkZs?oc=5" target="_blank" class="text-indigo-700 hover:underline">ABL Texcell DiagnosticsがANSMの認可を取得し、国際的な生物安全戦略を推進</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-21</span><br>
+          <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOSzhrcFNCaGd5TTlTdklnM0tfczRUU2t5ZjF0YU1Gay1scWZzcHBQWndDWkxpREdwUmJkNk9WUG41UHVLRl9SczNjOUtPdmwxQnJCeGVZQXJVZlFuYkh0RHFrSEZYZEFSTFdyY0haXzBCSHlyOEUxUE5vM3Bmdm11Qkl2ZWJaYXNEOUlPNE80dUpfTVJ3bVRVdGg4YkI0RV9UdW5FenB6ZHg0VHMtQU5j?oc=5" target="_blank" class="text-indigo-700 hover:underline">合成核酸技術：生物安保の展望（編集者論説）</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-21</span><br>
+          <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBDNjVnekpWV2FRYjQ1N2h5bmdwdzdYSDJpaGZDMVlVVTVPUkwxZHhzeFY2M2ctZFN3d21xVmx2SEcwMmU2QVdzV0RPUmgwUVNkY05yZWZFZUc5THVVUk5BTEtJanlsZmptZEsyaktLWWFKRU1wYmg4U0tVYw?oc=5" target="_blank" class="text-indigo-700 hover:underline">生物安全性と農薬搭載能力に基づくシリカ担体の評価（学術論文）</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Cluster 5 -->
+  <section id="c5" class="mt-10">
+    <div class="flex items-baseline justify-between border-b-2 border-indigo-600 pb-2">
+      <h2 class="text-2xl font-bold text-slate-900">5. 農業・動植物・水産の生物安全</h2>
+      <span class="text-sm font-semibold text-indigo-700">10件</span>
+    </div>
+    <div class="mt-4 bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
+      <p class="leading-relaxed text-slate-700">家畜・作物・水産養殖・検疫の分野で、生物安全（バイオセキュリティ）対策の強化が各地で報じられました。豪州の検疫強化や探知犬の導入、ニュージーランドの新ルール、太平洋地域の養殖安全に関する協定などが含まれます。インドの水産分野の枠組みや、ベトナムの農家による実践も取り上げられています。</p>
+      <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">主要な動向：</span>病害の侵入防止を目的とした現場レベルの対策が多く、国・地域をまたいだ取り組みも見られました。</p>
+      <h4 class="font-semibold text-slate-900 mt-5 mb-2">個別ニュース（10件）</h4>
+      <ul class="space-y-3 text-sm">
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-23</span><br>
+          <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNVU1ib1B0czBERWx2NjBpZmNRSUZsWm9uLWpGbFY3S1FsQzQ3VDhJOUQwalFGNFRrNnJNelpiN3hJQWRWWmVjZnFFOWxDWnpWUG4yS3c4dXdsWjI0ekNCQ2gwX2VvU2ZrRHQzMjhubW1CZVRGX0NUS19EN3o2N1g1Rlc4NEJZd3JBeE1zSmprMGluS1dYNTJSMGYwM1dTb21WMWNhb3VZdTh2WUNXSmN3Y2NwdnhMSUE?oc=5" target="_blank" class="text-indigo-700 hover:underline">西オーストラリア州、世界初のシャットホールボーラー（害虫）探知犬を配備</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPVHpaa3htSlJrSno0S2xuV2Q4V1E2MEY2Z1g2NWRrbkt5a2pzbDltRklvWU5CbUJUa1gxdzg5RUdNa2E4Z2hrQjBZRV9HQllDRWpHTEwtS2xnV0oxMm13YnhmTG9lN0prY09TM1RpS0R6QmZHMThTTDB2NFBxWnR4V0REQ2xMSWdxVExka0prck1TY2JtU2dvd1FtajAwbUJPb1B4WnE2RQ?oc=5" target="_blank" class="text-indigo-700 hover:underline">メルボルン・インターモーダル・ターミナルが生物安全の能力を拡充（Logistics Magazine）</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPYWwzNXI3ZlBseXcxanlzYlZDVUd0QTVaU2hIcmRsb0ItcDU1bDh2XzhEaWFZbFBrdVctOThqOUZBRHQ1S2hYVWVGN016NFUtUnR1RzNOTVlzQVY0MEVWelNvM0h5LW5aOGlwRnByeFc0U3NlR1l0SkdCNUVkSGtzRmx6Zml3amt6V1M3amNyYjdwY21wOUxEdi1ISHJLd0tXVVNnYUluem9SLWxp?oc=5" target="_blank" class="text-indigo-700 hover:underline">SPCとCawthronが太平洋地域の水産養殖の生物安全強化で協定を締結</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQajZYYTg0UGxnb0VqTkVtLUVNeDh5V1pUckFfaHlVTWctOHdRXzdPOEl6Z0pqdjcxMlgwX2VwZjJTV3hNem1Cd2lod0FRYTVDNEU1QWN6MVdrajJGLThsLWxwa3FiclpBa0p2WEZENzhJc1Z1cXNKck9rOV9oRE8xa3lDUmQ3Zw?oc=5" target="_blank" class="text-indigo-700 hover:underline">ベイ・オブ・プレンティにおける新たな生物安全ルールの浸透（ニュージーランド）</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDBUSjlFOWtqdEFfYnVvanJUeWFSZ0V5Z1dGMGlQLS0zaDkyZzF1M0I3TllTbDVTaEZKbjFpNzhCN2tVM3FKcWt1Zll2RG1QSUEtaWxNbzd5bG5KVGFmWGc3SWpEbVpTcFpPUlpUU1AxUk5XNGE1eWFGMTVqb1U1dkNVWDY5OHhqZFc4NmFXclNEOEoxcjU4RlF6UFRIOVdDTllCTk9wNzNLRWtZQ3c?oc=5" target="_blank" class="text-indigo-700 hover:underline">GM作物：農業イノベーションと生物安全</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-22</span><br>
+          <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPUl9zT1hsaDQzUjdXNnJXMnFPN0JtUWdvVUtrSUhlNDRoRWJHaVpoOTdfc1B2eUNQemFzaUs2RUhNR2JhbTMwLXVMak5EclRsM1g2QUZNaWRoUUtCTkpBeENnc1JEYnhuanZEbEpjUWF1bUxRZm9hOXIxVG1Kc1BvanFqVk5tRG9CcmRVNFFrTkx1TC12WWtrcTlYRU1QREE?oc=5" target="_blank" class="text-indigo-700 hover:underline">カナダの酪農データベースが生物安全と疾病記録を統合</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-24</span><br>
+          <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ3FyNXd2NEFWelJfNVA5cDZuaEJ3VWlhUFNHX0NXT1NtbEVFSU53NFpMeXNEUThieTVqeXBVRk9JWEY5bzkwa3Yyc2NzNkJoY0xEcmVpN2JNSkJqYnpFWDFpeDVjZ01BQ2ZEalRyODk1NW9SWXNqeWd2Znkta21nb1k3ekVGWl8wQXJTYUpFYWJFUW10T0JzMDF3cVVSc1ZnWkpnUXo0QnlFNEpkRG5aXw?oc=5" target="_blank" class="text-indigo-700 hover:underline">ラオカイ省の農家が生産方法を変え、生物安全を生産に取り入れる（ベトナム）</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-21</span><br>
+          <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE5MYlFLY19UTlZCLVlGS21iMTZqYzBlMUIwVTlLQ3FDYldaU1N4U2UxVDhhdXFmOWQwYUszbHNESkRkZDQ5bEppTlFxeThYbk9fRTdSS2VWUm9jMFZhTnI4Y1o4NTkzZGVxVkpkRUlQUGtZMUg4MGRNbENBQQ?oc=5" target="_blank" class="text-indigo-700 hover:underline">Leman：PRRS L1C.5.35 の生物安全対策</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-21</span><br>
+          <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQb21MMk1uVHNzUWFVZ1RNSjVBeUFGZWFpd291X25WQWRfUVdLREN0LVJWVmZYbE13Q0FGbW9uU0swVnI1MUV3OHRnZHA0Mld4WjFrUVVOVFVHWWwwSzFzYm5ZWWpoZUZIZWpXSTR5dVVQNmtrV2JLRktWbWJZOVpyYUN4V2VBcHliYzBOb18xS2Uyel9UUGxjdURWRDBvcmtzT253?oc=5" target="_blank" class="text-indigo-700 hover:underline">インドにおける水産の生物安全：一貫した枠組みの優先化</a>
+        </li>
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-21</span><br>
+          <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSEgxSlFvZWlydDNvUUxWS1BSRzktT3F3c0MzRkZhSW9nXzVuMTc2X1NRUzBTaVotWEhfMHYzWElzem0zRVBQcmp1VG9UR29VSEV6VnI2WHhZa3ZJM3lYS0tGa3Mtd2ZNS0hEQUZ4dVFBenZfLTdHaFpERmkwbHVtNGx5TjBNQVNZV2RuZFJjMVJBeWxQRUViVGNIVnNWOWtMVEdIVW1Na2lHXzjSAbABQVVfeXFMUGNOdWZCNnNKbTlPZ3FtYTJmbEprNGpZblEzaFNiRTkzVFRhUFVXMkxTVERXMEtfeTNTeGo1MHRDUG9IVml3X0IyY21qVnA1UFNfQm9oWHFKbGdpeDNDN2V3NVNQekZLbW52cWZLS080UkFmZHRPbk5yRmsxVVBPYXUtTlB0c0pOZC1QNm1vQUJOSGdDUVZFaWhBVXY1NHRIVUdxaTJBVXJ6WXE2dERoSF8?oc=5" target="_blank" class="text-indigo-700 hover:underline">獣医サービスが農家に生物安全対策の導入を呼びかけ</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Cluster 6 -->
+  <section id="c6" class="mt-10">
+    <div class="flex items-baseline justify-between border-b-2 border-indigo-600 pb-2">
+      <h2 class="text-2xl font-bold text-slate-900">6. 教育・市民啓発</h2>
+      <span class="text-sm font-semibold text-indigo-700">1件</span>
+    </div>
+    <div class="mt-4 bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+      <h3 class="font-bold text-slate-900 mb-2">概要</h3>
+      <p class="leading-relaxed text-slate-700">一般市民や次世代への生物安保教育の動きも見られました。米オレゴン州で開発された教育用カードゲームが、全国での利用を目指して紹介されています。専門家向けの政策議論とは別に、啓発の裾野を広げる取り組みとして位置づけられます。</p>
+      <p class="mt-3 text-sm text-slate-600"><span class="font-semibold">主要な動向：</span>教育ツールの開発は、生物安保への理解を社会全体に広げる施策として注目されます。</p>
+      <h4 class="font-semibold text-slate-900 mt-5 mb-2">個別ニュース（1件）</h4>
+      <ul class="space-y-3 text-sm">
+        <li class="border-l-4 border-indigo-300 pl-3">
+          <span class="text-xs text-slate-500">2026-12-23</span><br>
+          <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPRUtQNHVqb1ZvT1hZZC1BMHFOWGZ0X21aQUdNUk9YaExQMmFERG9VbC1RU0d5dndrV3JpLVNQSE9jd1A1Y1p3ZTUxTDFsX1VPaHU2WW9reWtVUnBmQldoZVp5VXp3SzVvS21HY1ZUSjF5MW04QWNtZE54dWQ3ZFF4M1BRYmZhNUtXUFEzY0Y3RGx4bEhCUTAxQmxJODFrYVNJTVVGRw?oc=5" target="_blank" class="text-indigo-700 hover:underline">オレゴン州で開発された4-Hのカードゲームが、生物安保を全国に伝える</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section class="mt-12 bg-amber-50 border border-amber-200 rounded-2xl p-7">
+    <h2 class="text-lg font-bold text-amber-800 mb-3">全体の注意事項（注記）</h2>
+    <ul class="space-y-2 text-sm leading-relaxed text-amber-900 list-disc pl-5">
+      <li>本レポートは対象期間（2026年12月21日〜27日）に収集されたニュース見出し・リンクを基に作成した要約です。記事本文は確認していません。</li>
+      <li>情報件数33件のうち、生物安保の動向に該当しない株価情報1件（Octopus Biosafety）は除外し、掲載は32件としています。</li>
+      <li>12月26日の「学習データの無断削除」に関する報道は研究者による主張であり、事実関係は確認できていません。</li>
+      <li>Anthropicおよび各組織に関する記述は報道の内容を伝えるものであり、特定の評価・見解を示すものではありません。</li>
+      <li>リンクはニュース収集元のリダイレクト形式のURLです。アクセスできない場合は、記事タイトルで検索してください。</li>
+      <li>各クラスタの件数上限は1クラスタあたり10件です。</li>
+    </ul>
+  </section>
+
+  <footer class="mt-10 text-center text-xs text-slate-400">
+    バイオセキュリティニュース 週刊レポート｜2026年12月21日 〜 2026年12月27日
+  </footer>
+
+</div>
 </body>
 </html>
