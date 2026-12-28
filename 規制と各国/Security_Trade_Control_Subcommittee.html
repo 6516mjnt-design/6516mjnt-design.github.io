@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>中間報告（2026年12月22日）レポート｜安全保障貿易管理小委員会</title>
+  <style>
+    :root {
+      --primary: #0f3d68;
+      --primary-mid: #1d5d96;
+      --primary-light: #eaf2f9;
+      --accent: #a64b12;
+      --accent-light: #fdf3eb;
+      --alert: #8c1d18;
+      --alert-light: #fdf0f0;
+      --text: #1b2430;
+      --muted: #566375;
+      --border: #d5dfe9;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.78;
+      font-size: 15px;
+    }
+
+    .layout {
+      max-width: 1180px;
+      margin: 28px auto;
+      padding: 0 20px 64px;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    nav.toc {
+      position: sticky;
+      top: 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 16px;
+      font-size: 0.86rem;
+    }
+
+    nav.toc .toc-title {
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav.toc ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav.toc li {
+      margin: 4px 0;
+    }
+
+    nav.toc a {
+      color: var(--text);
+      text-decoration: none;
+      display: block;
+      padding: 3px 6px;
+      border-radius: 5px;
+    }
+
+    nav.toc a:hover {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    nav.toc .toc-sub {
+      padding-left: 14px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    main {
+      min-width: 0;
+    }
+
+    header.report-header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-mid) 100%);
+      color: #fff;
+      padding: 34px 38px;
+      border-radius: 12px;
+      box-shadow: 0 10px 26px rgba(15, 61, 104, 0.16);
+      margin-bottom: 22px;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      opacity: 0.92;
+      margin-bottom: 8px;
+    }
+
+    header.report-header h1 {
+      margin: 0 0 10px;
+      font-size: 1.9rem;
+      line-height: 1.32;
+    }
+
+    header.report-header p {
+      margin: 0;
+      opacity: 0.95;
+      font-size: 0.98rem;
+    }
+
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 32px;
+      margin-bottom: 22px;
+    }
+
+    section.card.spotlight {
+      border: 2px solid var(--primary-mid);
+      box-shadow: 0 6px 20px rgba(15, 61, 104, 0.08);
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: 1.38rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      margin: 22px 0 10px;
+      font-size: 1.1rem;
+      color: #102a43;
+      padding-left: 10px;
+      border-left: 4px solid var(--primary-mid);
+    }
+
+    h4 {
+      margin: 14px 0 6px;
+      font-size: 0.98rem;
+      color: var(--primary);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul, ol {
+      margin: 6px 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .callout {
+      background: var(--primary-light);
+      border-left: 4px solid var(--primary);
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin: 14px 0;
+    }
+
+    .callout.warn {
+      background: var(--accent-light);
+      border-left-color: var(--accent);
+    }
+
+    .callout.alert {
+      background: var(--alert-light);
+      border-left-color: var(--alert);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin: 12px 0 16px;
+    }
+
+    .mini-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      background: #fafbfd;
+    }
+
+    .mini-box .label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--primary-light);
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .pill.warn {
+      background: var(--accent-light);
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-top: 24px;
+    }
+
+    @media (max-width: 920px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+      nav.toc {
+        position: static;
+      }
+    }
+
+    @media print {
+      nav.toc { display: none; }
+      .layout { display: block; max-width: 100%; margin: 0; }
+      body { background: #fff; font-size: 12pt; }
+      section.card, header.report-header { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <nav class="toc" aria-label="目次">
+      <div class="toc-title">報告書目次</div>
+      <ul>
+        <li><a href="#intro">はじめに・経緯</a></li>
+        <li><a href="#sec1">I. 現状認識</a></li>
+        <li><a href="#sec2-1">II-1. 技術管理対話スキーム</a></li>
+        <li><a href="#sec2-2">II-2. 新たな技術管理</a></li>
+        <li><a href="#sec2-3">II-3. みなし輸出管理の見直し</a></li>
+        <li><a href="#sec2-4">II-4. 高性能半導体等への対応</a></li>
+        <li><a href="#sec2-5">II-5. 罰則の見直し</a></li>
+        <li><a href="#sec2-6"><strong>II-6. 大川原化工機訴訟</strong></a></li>
+        <li class="toc-sub"><a href="#okawara-概要">事件の概要・高裁判決</a></li>
+        <li class="toc-sub"><a href="#okawara-法理">判示された法理・解釈</a></li>
+        <li class="toc-sub"><a href="#okawara-改正">2025年11月改正の詳細</a></li>
+        <li class="toc-sub"><a href="#okawara-今後">今後の検討事項（①〜③）</a></li>
+        <li><a href="#sec2-7">II-7. 制度・運用の合理化等</a></li>
+        <li><a href="#sec2-8">II-8. 防衛装備移転の適正化</a></li>
+        <li><a href="#sec2-9">II-9. 迂回輸出防止</a></li>
+        <li><a href="#sec2-10">II-10. 理解向上・国際連携</a></li>
+        <li><a href="#sec3">III. 中長期的な検討課題等</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <header class="report-header">
+        <div class="meta">2026年12月22日 ｜ 産業構造審議会 通商・貿易分科会 安全保障貿易管理小委員会</div>
+        <h1>中間報告 レポート</h1>
+        <p>2024年中間報告以降の制度措置、10項目の見直し、および大川原化工機訴訟による制度改正</p>
+      </header>
+
+      <section class="card" id="intro">
+        <h2>これまでの主な措置（2024年〜2026年）</h2>
+        <p>
+          2024年4月の「2024年安保小委中間報告」を受け、2026年4月〜12月に第19回〜第22回小委員会が開催された。直近2年間の主な措置。
+        </p>
+        <ul>
+          <li><strong>2024年12月：</strong> 「技術管理強化のための官民対話スキーム（技術管理対話スキーム）」を創設し、重要技術移転時の事前報告と官民対話を制度化。</li>
+          <li><strong>2025年5月：</strong> 重要・新興技術に関する先端品目等<strong>21品目</strong>を輸出管理対象に追加。</li>
+          <li><strong>2025年10月：</strong> キャッチオール規制を改正。一般国向け懸念品目の管理適正化に加え、グループA向けでも迂回輸出のおそれがある場合にインフォームで許可申請を義務付け。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="sec1">
+        <h2>I. 現状認識</h2>
+        <h3>1. 安全保障貿易管理を巡る国内外の動向</h3>
+        <p>
+          2026年12月閣議決定の国家安全保障戦略でも言及される通り、ロシアによるウクライナ侵略の長期化や中東情勢（イスラエル・ガザ紛争等）に加え、米中間では先端技術・重要鉱物に係る輸出管理と関税・投資管理・市場アクセスが組み合わさっている。管理対象は国境を越えた軍事転用防止にとどまらず、産業・技術基盤の維持へと拡大している。
+        </p>
+        <h3>2. 国内における技術提供を巡る課題</h3>
+        <p>
+          外国企業による人材・技術獲得や誘因・圧力を通じた国外移転、外国が実質的に支配・影響を与える国内法人・研究者を通じた取得など、「居住性」基準のみでは捉えきれない事案が発生している。2026年にはロシア政府関係者が工作機械メーカーの元従業員に接触し、営業秘密の技術情報を得たとされる事案も表面化した。
+        </p>
+        <h3>3. 高性能半導体等を巡る動き</h3>
+        <p>
+          高性能半導体を組み込んだ計算機や量子計算機の高度な情報処理能力は、AIモデル・基盤全体と結びつき軍事活動にも組み込まれている。第三国経由の潜脱やクラウド化による遠隔利用（物理的輸出を伴わない能力提供）が新たな課題となっている。
+        </p>
+        <h3>4. 安全保障貿易管理制度を巡る課題</h3>
+        <p>
+          重要技術流出懸念、国内技術獲得、高度情報処理能力の提供に対応する一方、制度内容・解釈の明確化、予見可能性向上、限られた審査資源の高リスク案件への重点配分が求められている。
+        </p>
+        <div class="callout">
+          <strong>対応の5つの観点：</strong> ①重要技術流出防止・管理実効性向上、②国内技術提供・高性能半導体等の規制実効性確保、③安全保障環境変化を踏まえた現行制度の見直し・整理、④懸念度等に応じた制度・運用の合理化、⑤制度への一層の理解向上。
+        </div>
+      </section>
+
+      <section class="card" id="sec2-1">
+        <h2>II-1. （技術管理対話スキーム）の見直し</h2>
+        <p>
+          技術は貨物と異なり移転後の管理が難しく、時間経過で主体・用途が変化する。原則は引き続き<strong>告示による技術指定</strong>（透明性・予見可能性）とする一方、告示公表自体が流出リスクを高めたり安保上の問題を生じたりする場合は、例外的に経産大臣が個別通知で事前報告を課す<strong>「技術管理対話スキーム」</strong>を検討する。
+        </p>
+        <ul>
+          <li><strong>公平性担保の4条件：</strong> ①保有企業との丁寧な対話後に把握全社へ同一内容通知、②新規把握企業への同一通知、③公表リスクの定期評価と告示移行・削除の検討、④十分な準備期間の設定。</li>
+          <li><strong>留意点：</strong> 行政・産業界未把握の保有企業が対象から漏れるリスクに留意が必要。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="sec2-2">
+        <h2>II-2. 現下の課題を踏まえた（新たな技術管理）</h2>
+        <p>
+          在日外国子会社による技術者引き抜き・設計開発提供や、誘因・圧力による国外移転が続いており、個別企業の努力のみでは限界がある。経産省の「技術管理に関するアンケート調査」（2026年7〜9月実施、875社回答）では、重要度評価で「外国の技術獲得関心」を挙げた企業は<strong>24.3%</strong>（大企業63.7%、中小16.8%）、「サプライチェーンにおける重要性」は<strong>31.6%</strong>（大企業47.8%、中小28.5%）にとどまった。
+        </p>
+        <ul>
+          <li><strong>国際比較：</strong> 米国ECRA（2018年）、韓国の産業技術保護法（国家核心技術）・国家先端戦略産業法（2022年、国家先端戦略技術）など、産業・技術基盤保護の枠組みが強化されている。</li>
+          <li><strong>検討内容：</strong> 重要技術の国外提供に対する<strong>事前届出・審査制度</strong>の創設（懸念払拭不可時は変更・中止要請）。対象は技術流出のおそれ、国際的技術優位性、供給途絶時の国民生活・経済活動への影響を総合考慮し、社内統括責任者や従事者教育等の遵守基準も検討。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="sec2-3">
+        <h2>II-3. 国内での技術提供に係る（みなし輸出管理の見直し）</h2>
+        <p>
+          2022年の「特定類型」明確化後も、資金難の日本企業への日本子会社経由の資金提供と引換えの技術提供や、来日6か月超の居住者外国人研究者による軍事転用可能技術の研究など、現行制度で捕捉しきれない事案がある（米国は国籍基準、ドイツは在留5年以内追加等、各国で基準が異なる）。
+        </p>
+        <ul>
+          <li><strong>見直し方向：</strong> 国内で外国が支配・重要な影響を与える居住者（<strong>自然人・法人を問わず</strong>）への技術提供も規制対象化を検討。</li>
+          <li><strong>要件・配慮：</strong> 法人は持分・株式による意思決定掌握、自然人は契約上の指揮命令・金銭・法律関係で具体化。国内法人を初対象とする点に鑑み、手続き明確化、範囲の合理化、過度の負担回避、政府インテリジェンスの活用・提供を検討。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="sec2-4">
+        <h2>II-4. 安全保障貿易管理に係る（高性能半導体等の対応）</h2>
+        <div class="grid-2">
+          <div class="mini-box">
+            <div class="pill">4-1. 積替規制・仲介貿易規制</div>
+            <p>現行は武器以外の積替・仲介規制がWMD開発等に限定され、日本経由・拠点の潜脱が課題。<strong>高性能半導体等</strong>を許可対象に追加することや、インフォーム要件に<strong>通常兵器開発等</strong>を追加することを検討。</p>
+          </div>
+          <div class="mini-box">
+            <div class="pill">4-2. 高度な情報処理能力の役務</div>
+            <p>遠隔・クラウド利用で計算機自体は輸出されずに情報処理能力が提供される場合、現行外為法では対象外。非居住者等への<strong>高度情報処理能力提供役務</strong>の新規規制対象化を、過度に広範にならない範囲・強度で検討。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="sec2-5">
+        <h2>II-5. （罰則の見直し）</h2>
+        <p>
+          現行の無許可輸出罰則は、軍事専用品・WMD関連汎用品が個人10年以下の拘禁刑／3,000万円以下の罰金等（併科あり）・法人10億円以下であるのに対し、通常兵器関連汎用品は個人7年以下／2,000万円以下・法人7億円以下と差がある。
+        </p>
+        <p>
+          ウクライナ侵略での無人アセット・AI・複合攻撃の比重増大や、<strong>2024年度違反事案の約4割を通常兵器関連が占める</strong>実態を踏まえ、通常兵器関連汎用品の罰則水準を軍事専用品・WMD関連と同程度へ引き上げることを検討する。
+        </p>
+      </section>
+
+      <section class="card spotlight" id="sec2-6">
+        <h2>II-6. （大川原化工機訴訟）を受けた対応</h2>
+        <div class="callout alert">
+          <strong>本報告における位置付け：</strong> 捜査・起訴の違法性と規制解釈の合理性欠如が確定判決で断じられた重篤事例。今後の制度設計では「国際レジームとの整合」「法令・解釈の明確化」「縮小解釈の要請」「該非判定支援」が中核的制約条件となる。
+        </div>
+
+        <h3 id="okawara-概要">（1）事件の概要と東京高裁判決の結論</h3>
+        <ul>
+          <li><strong>刑事事件の経緯：</strong> 2020年、大川原化工機株式会社の社長ら3名が軍事転用可能な噴霧乾燥器の無許可輸出容疑で逮捕・起訴されたが、東京地検は2021年の初公判直前に起訴を取り消した。</li>
+          <li><strong>国賠訴訟と確定判決：</strong> 同社が提起した国家賠償請求訴訟で、2025年5月、東京高裁（第2審）は第1審に続いて警視庁公安部・東京地検の捜査の違法性を認定。<strong>約1億6,600万円の賠償</strong>を東京都および国に命じる判決を言い渡し、確定した。</li>
+        </ul>
+
+        <h3 id="okawara-法理">（2）高裁判決で判示された主な法理・解釈</h3>
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 26%;">論点</th>
+              <th>東京高裁判決の判示・指摘内容</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>AG合意の法的性格と規制範囲</strong></td>
+              <td>オーストラリア・グループ（AG）合意自体に法的拘束力はないが、AG合意より厳格な規制を定めたと解する法的根拠は見いだし難く、広範な対象を規制する改正と解することは国民の予測可能性を害し、罪刑法定主義との関係で疑義がある。</td>
+            </tr>
+            <tr>
+              <td><strong>「殺菌」の定義</strong></td>
+              <td>AG合意の <em>disinfected</em> の訳語である「殺菌」は、殺菌効果のある化学物質の使用による微生物感染能力の破壊を意味し、空焚き等の物理的方法は含まないとするのが相当。経産省通達（本件通達）がAG合意と異なる新解釈を示したと解するのは相当でない。</td>
+            </tr>
+            <tr>
+              <td><strong>行政解釈・通達の限界</strong></td>
+              <td>経産省の行政解釈は十分参考とすべきだが最終的解釈権限はなく、通達は内部規範であり国民の権利義務を直接規律しない。</td>
+            </tr>
+            <tr>
+              <td><strong>罪刑法定主義と縮小解釈</strong></td>
+              <td>刑事事件として扱うには法令の規定が明確である必要があり、不明確な場合は合理的に縮小解釈するのが相当。</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3 id="okawara-改正">（3）高裁判決を踏まえた2025年11月の制度改正</h3>
+        <ol>
+          <li><strong>省令・通達改正：</strong> 蒸気等の物理的手法も含んでいた「殺菌」を、化学物質使用に限定した<strong>「消毒」</strong>へ改める省令改正（2025年11月）および通達改正を実施。</li>
+          <li><strong>適用対象の限定：</strong> 通達上のクロスフローろ過装置に関する「滅菌又は殺菌をすることができるもの」の定義を、従来の噴霧乾燥器との共通適用から<strong>クロスフローろ過装置のみ</strong>に限定。</li>
+          <li><strong>Q&amp;Aの修正・準用明記：</strong> 「外為法安全保障貿易管理に係るQ&amp;A」を修正し、「消毒」の手法を明確化。AG合意に噴霧乾燥器の解釈がない点については、クロスフローろ過装置の解釈を<strong>準用</strong>する旨を記載。</li>
+        </ol>
+
+        <h3 id="okawara-今後">（4）今後の更なる検討事項（①〜③）</h3>
+        <ul>
+          <li><strong>① 規制内容の明確化：</strong> 国際レジームの趣旨に沿った制度設計・運用とし、リスト文言に曖昧さがあれば各国認識確認やレジームでの修正提案を行う。有識者・産業界との対話による通達・Q&amp;Aの明確化を継続。</li>
+          <li><strong>② 法令違反時の対応の在り方：</strong> 解釈が分かれる事案は明確化を図りつつ事案・影響に応じた行政指導等を検討。対応事例や判断の考え方を情報発信して予見可能性を高め、違反重大性は該非判定の適切性に加え最終需要者・用途・安保影響で総合判断し、警察等と調整する。</li>
+          <li><strong>③ 該非判定における支援の充実：</strong> ドローン等の新興分野拡大で判定に迷う事例が増加しているため、AIによる該非判定サービスの活用等も踏まえ、経産省の情報提供充実とコスト負担配慮を両立させた支援を検討。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="sec2-7">
+        <h2>II-7. 安全保障上の懸念度等に応じた（制度及び運用の合理化等）</h2>
+        <ul>
+          <li><strong>（ア）新たな個別許可類型の創設：</strong> 包括許可のハードルが高い中小企業等向けに、枠組み契約等に基づき有効期間・金額・数量上限を事前審査し、同一品目・同一仕向地・同一需要者への反復輸出を可能とする類型を検討（懸念案件は除外）。</li>
+          <li><strong>（イ）低リスク案件の特例拡大等：</strong> 汎用品の再輸出特例に今年度改正で<strong>検査・校正</strong>を追加。海洋調査船による公海上調査等の<strong>一時持ち出し</strong>についても許可不要特例を検討。</li>
+          <li><strong>（ウ）ソフトウェア規制体系の整理：</strong> WAの貨物・技術・ソフトウェア区分に対し、外為法は「技術」の一部として省令以下で整理してきた経緯を踏まえ、米英等の例も参考に解釈の明確化を図る。</li>
+          <li><strong>（エ）AI活用・申請書類簡素化：</strong> 形式審査・整合性確認へのAI活用、Chatbotによる問合せ効率化を検討。防衛装備部分品の修理目的輸出に限定されている書類簡素化の対象拡大も検討。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="sec2-8">
+        <h2>II-8. （防衛装備移転の適正化）</h2>
+        <p>
+          防衛装備移転三原則・運用指針は2023年12月、2024年3月、2026年4月（5類型見直しと自衛隊法上の武器完成品の厳格審査・モニタリング強化）と改正されてきた。
+        </p>
+        <ul>
+          <li><strong>「1項武器」の規定ぶり見直し：</strong> 広範・抽象的で該非判断負担が大きい「1項武器」について、WAのML等を参考に政省令以下の規定を明確化。</li>
+          <li><strong>包括許可制度の創設等：</strong> 国家安全保障会議等で審査済みの案件の複数回輸出への包括許可を検討（ただし<strong>自衛隊法上の武器完成品は個別許可を前提維持</strong>）。防衛装備品・技術移転協定締結国向け防衛省役務特例（現行グループA中心）の拡大を検討。</li>
+          <li><strong>低リスク案件の包括許可拡大等：</strong> 輸出令別表1の1項貨物（本邦使用目的輸入品）の特別返品包括許可に<strong>検査・校正</strong>を追加検討。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="sec2-9">
+        <h2>II-9. （迂回輸出防止）に向けた対応</h2>
+        <p>
+          2025年10月のキャッチオール改正（グループA経由インフォーム）、同年9月の外国ユーザーリスト改正（通常兵器開発等に係る追加）、対ロシア制裁での迂回懸念団体指定（<strong>60団体</strong>）などを継続。日米英EUの優先品目リスト（計50品目）やG7ガイダンス、シンガポール・マレーシア・フィリピン等への能力構築支援、中小企業を含む啓発・インテリジェンス強化を推進する。
+        </p>
+      </section>
+
+      <section class="card" id="sec2-10">
+        <h2>II-10. 国内外の関係者における一層の（理解向上・国際連携）</h2>
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 28%;">対象・領域</th>
+              <th>実績・取組および課題</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>中小企業等</strong></td>
+              <td>説明会346回・延べ6万1,000名超（2025年度約94%が理解深化）、体制構築支援500社超（2019〜2025年度）。「内容が難しい」「追加支援が必要」との声もあり継続強化。</td>
+            </tr>
+            <tr>
+              <td><strong>大学等</strong></td>
+              <td>6都市ワークショップ（年100超大学）、認定アドバイザー26名（年120超大学・360件超相談、利用大学の88%が想定以上〜想定通り進捗、国立全校・理系公私立約9割で体制構築）。一方、懸念ある技術提供事例もあり運用徹底が必要。</td>
+            </tr>
+            <tr>
+              <td><strong>経済安保・技術管理</strong></td>
+              <td>ガイダンス・ハンドブック策定、プッシュ型セミナー約70回・延べ約2,500人（2025〜2026年度11月末時点、2026年度は約96%が重要性理解）。経営層教育やサプライチェーン浸透が課題。</td>
+            </tr>
+            <tr>
+              <td><strong>各国・地域連携</strong></td>
+              <td>ASEAN等インド太平洋の能力構築支援、アジア輸出管理セミナー（1993年〜）、欧米との研修連携、制度整備国との執行連携・合理化。</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card" id="sec3">
+        <h2>III. 中長期的な検討課題等</h2>
+        <ol>
+          <li>機微な貨物・技術の移転経路の多様化・複雑化に対応した現行制度・運用の不断の検証・見直し。</li>
+          <li>AI・量子・バイオテクノロジー等の急速な進展に応じた最新動向の把握と規制対象等の不断の見直し。</li>
+          <li>規制当局のインテリジェンス機能強化と、関係省庁・同盟国・同志国・産業界の知見の横断的統合・還元。</li>
+          <li>国際輸出管理レジームの維持・強化と、新たな国際輸出管理秩序形成への主導的役割。</li>
+          <li>制度・運用の明確化と輸出者の適切な対応に向けた丁寧な情報発信。</li>
+        </ol>
+      </section>
+
+      <footer>
+        出典：産業構造審議会 通商・貿易分科会 安全保障貿易管理小委員会「中間報告」（2026年12月）および「中間報告 概要」
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
